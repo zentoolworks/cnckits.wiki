@@ -2,7 +2,7 @@ Welcome to the Zen Toolworks wiki!
 
 ## CNC Machine Kits
 ### PVC Frame Series
-* 7x7 With Regular Leadscrew
+* [7x7 With Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/7x7-With-Regular-Leadscrew)
 * 7x12 With F8 Leadscrew
 * 12x12 With F8 Leadscrew
 ### Metal Frame Series
