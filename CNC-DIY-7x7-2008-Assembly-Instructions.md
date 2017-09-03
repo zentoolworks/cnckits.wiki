@@ -10,8 +10,11 @@ When you open the package, you will need to count the parts according to the con
 6. Install Z Axis
 
 # Packaged Frame Parts
-
-
+| 1 |  Clamp (Not used in machine construction)  | 2 | 200 | 300 |
+| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
+| X Travel Capacity (mm)  | 200 | 300 | 300 |
+| Y Travel Capacity (mm)  | 200 | 200 | 300 |
+| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
 # Packaged Hardware
 * 3x Step Motor Flex Coupling
 * 4x XY Axis Glide Rod
