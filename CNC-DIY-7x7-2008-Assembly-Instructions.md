@@ -9,6 +9,16 @@ When you open the package, you will need to count the parts according to the con
 5. Install X Axis
 6. Install Z Axis
 
+
+## Overview
+| Features                | 7x7 Regular Leadscrew | 7x12 F8 Leadscrew | 12x12 F8 Leadscrew |
+| ----------------------- | --------------------- | ------------------| -------------------|
+| X Travel Capacity (mm)  | 200 | 300 | 300 |
+| Y Travel Capacity (mm)  | 200 | 200 | 300 |
+| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
+
+
+
 # Packaged Frame Parts
 | 1 |  Clamp (Not used in machine construction)  | 2 | 200 | 300 |
 | Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
