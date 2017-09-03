@@ -7,3 +7,17 @@
 <p>12344
 </div>
 </div>
+<div>
+<table style="width:100%">
+<tr width="100%">
+<td>
+Previous Step
+</td>
+<td>
+</td>
+<td>
+Next Step
+</td>
+</tr>
+</table>
+</div>
