@@ -85,11 +85,11 @@ When you open the package, you will need to count the parts according to the con
 
 ## STEP Y-05 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-05.jpg)
-* A close up on near motor side. 
+* A close up on the near motor side. 
 
 ## STEP Y-06 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-06.jpg)
-The shorter shaft of the lead screw will be pushed into the end ball bearing holder (3). It is a tight fit. Hope you will have a long clamp to do this job. I am using a drill press so that I can align them properly before the push. You need to apply the pressure straight into the hole, be very careful not to bend the lead screw. This probably the most critical part of the entire installation. The longer shaft of the lead screw has a loose fit with the ball bearing.
+* The shorter shaft of the lead screw will be pushed into the end ball bearing holder (3).  It is a tight fit.  Hope you will have a long clamp to do this job. I am using a drill press so that I can align them properly before the push. You need to apply the pressure straight into the hole, be very careful not to bend the lead screw. This probably the most critical part of the entire installation. The longer shaft of the lead screw has a loose fit with the ball bearing.
 
 ## STEP Y-07 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-07.jpg)
