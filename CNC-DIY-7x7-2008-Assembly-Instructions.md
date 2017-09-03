@@ -42,9 +42,9 @@ When you open the package, you will need to count the parts according to the con
 
 # 2. Packaged Hardware
 * 3 x  Step Motor Flex Coupling
-* 4 x  XY Axis Glide Rod
+* 4 x  X/Y Axis Glide Rod
 * 2 x  Z Axis Glide Rod
-* 2 x  XY Axis Lead Screw
+* 2 x  X/Y Axis Lead Screw
 * 1 x  Z Axis Lead Screw
 * 3 x  Anti Backlash Assembly (Front, Rear and Spring Combo)
 * 3 x  Stepper Motor (2 Phase, 6 Wire)
