@@ -63,8 +63,8 @@ When you open the package, you will need to count the parts according to the con
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 * First of all, let's lay out all parts for the Y Axis. 
-* Front and side frame, slide support frams, lead screw, guide rods, linear ball bearings and screws. 
-Screws Used 
+* Front and side frame, slide support frames, lead screw, guide rods, linear ball bearings and screws. 
+* Screws Used: 
 * A - 4 (Motor & #2) 
 * 6 (#3 & #14; #3 & #13, Anti Backlash Nut $ #10) 
 * (Guide Rod & #13, Guide Rod &#14) 
@@ -407,7 +407,7 @@ Before you tighten up all screws, make sure you check the alignment, and you can
 You can attach the cutter plate later after you purchase you cutter. I have included a cutter bracket in the package, which can be used with Fordom Flex Shaft hand piece No. 31. But you can easily make your own with material available to you, like plywood, plastic scraps or even metal.
 
 ## STEP Z-23
-Now, you have completed the most part on X, Y and Z axis. Only a few more steps to put them together. I suggest wait for your driver and cutter to come before you do this. The electrical wiring do challenge us sometime, and leave the mechanical components separately will help to identify the issues later.
+Congratulations!!! Now, you have completed the most part on X, Y and Z axis. Only a few more steps to put them together. I suggest wait for your driver and cutter to come before you do this. The electrical wiring do challenge us sometime, and leave the mechanical components separately will help to identify the issues later.
 
 
 
