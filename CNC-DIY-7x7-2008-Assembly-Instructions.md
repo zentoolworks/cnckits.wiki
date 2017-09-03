@@ -93,6 +93,7 @@ When you open the package, you will need to count the parts according to the con
 
 ## STEP Y-07 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-07.jpg)
+
 Here is how I push the linear ball beaing into the slide support frame. A bench vise will do the job very well. Make sure you push the bearing to the bottom of the hole. Don't use a hammer here, no matter how skillful you are with hammers.
 
 ## STEP Y-08 
