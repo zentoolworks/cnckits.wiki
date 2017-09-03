@@ -11,14 +11,31 @@ When you open the package, you will need to count the parts according to the con
 
 
 ## Overview
-| Features                | 7x7 Regular Leadscrew | 7x12 F8 Leadscrew | 12x12 F8 Leadscrew |
-| ----------------------- | --------------------- | ------------------| -------------------|
-| X Travel Capacity (mm)  | 200 | 300 | 300 |
-| Y Travel Capacity (mm)  | 200 | 200 | 300 |
-| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
-
-
-
+|     Item Number    | Item |     Quantity     |
+| ----------------------- | --------------------- | ------------------| 
+|     1     | Clamp (Not used in Machine construction |     2     |
+| 2  | Motor Support | 3 |
+| 3 | End Ball Bearing Holder  | 4 |
+| 4  | Z Axis Slide Support, Upper | 1 |
+| 5 | Z Axis Slide Support, Lower  | 1 |
+| 6  | X Axis Slide Support, Near Motor Side | 1 |
+| 7 | X Axis Slide Support, Far Motor Side  | 1 |
+| 8  | Z Frame Support, Far Motor Side | 1 |
+| 9 | Z Frame Support, Near Motor Side  | 1 |
+| 10  | Y Axis Slide Support, Near Motor Side | 1 |
+| 11 | Y Axis Slide Support, Far Motor Side  | 1 |
+| 12  | Motor Side Support | 6 |
+| 13 | Y Axis Frame Support, Far Motor Side  | 1 |
+| 14  | Y Axis Frame Support, Near Motor Side | 1 |
+| 15 | Y Axis Side Frame  | 2 |
+| 16  | Cutting Mounting Plate | 1 |
+| 17 | X Axis Vertical Frame, Left Outer  | 1 |
+| 18  | X Axis Vertical Frame, Left Inner | 1 |
+| 19 | X Axis Vertical Frame, Right Outer  | 1 |
+| 20  | X Axis Vertical Frame, Right Outer | 1 |
+| 21 | Z Axis Back Support  | 1 |
+| 22  | X Axis Back Support | 1 |
+| 23 | Working Table  | 1 |
 # Packaged Frame Parts
 | 1 |  Clamp (Not used in machine construction)  | 2 | 200 | 300 |
 | Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
