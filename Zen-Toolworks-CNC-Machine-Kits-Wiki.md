@@ -1,4 +1,11 @@
 Welcome to the Zen Toolworks wiki!
+## Overview
+| Features                | 7x7 Regular Leadscrew | 7x12 F8 Leadscrew | 12x12 F8 Leadscrew |
+| ----------------------- | --------------------- | ------------------| -------------------|
+| X Travel Capacity (mm)  | 200 | 300 | 300 |
+| Y Travel Capacity (mm)  | 200 | 200 | 300 |
+| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
+
 
 ## CNC Machine Kits
 ### PVC Frame Series
