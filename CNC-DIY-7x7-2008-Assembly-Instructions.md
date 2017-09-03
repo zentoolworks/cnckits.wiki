@@ -1,4 +1,4 @@
-After you receive the package, the first thing is to check whether there is any damage to the box during the shipping. If you found any, please inform us as soon as possible. The shipment is insured through UPS.
+After you receive the package, the first thing is to check whether there is any damage to the box during the shipping. If you found any, please inform us as soon as possible. The shipment is insured through Fedex.
 When you open the package, you will need to count the parts according to the content list below. For this model, we have engraved the part number directly on the PVC frame to make it easy for you to identify.
 
 # Contents
@@ -10,7 +10,7 @@ When you open the package, you will need to count the parts according to the con
 6. Install Z Axis
 
 
-## Packaged Frame Parts
+## 1. Packaged Frame Parts
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
 |     1     | Clamp (Not used in Machine construction |     2     |
@@ -39,7 +39,7 @@ When you open the package, you will need to count the parts according to the con
 | 24 | (No longer included in the package) Cutter holder bracket (If you have Fordom Flex Shaft Handpiece, 1 inch diameter, you can use, otherwise, you will need to make you own holder).   |  |
 
 
-# Packaged Hardware
+# 2. Packaged Hardware
 * 3x Step Motor Flex Coupling
 * 4x XY Axis Glide Rod
 * 2x Z Axis Glide Rod
@@ -51,7 +51,7 @@ When you open the package, you will need to count the parts according to the con
 * 6x Lead Screw End Support Ball Bearing
 * 12x Linear Ball Bearing X, Y and Y
 
-# Packaged Screws
+# 3. Packaged Screws
 * M3 x 10 Pan Head Machine Screw (12) (Between Motor Support And Motor)
 * M4 x 20 Hex Machine Screw (see Instruction Below)
 * M6 x 15 Hex Machine Screw (8) (For Y, Z Axis Guide Rod To The Frame) 
@@ -59,7 +59,7 @@ When you open the package, you will need to count the parts according to the con
 * M6 x 30 Hex Machine Screw (4) (For Attach X Axis Assembly To The Base)
 * M3 x 20 Wood Screw (For those small holes you find)
 
-# Install Y Axis
+# 4. Install Y Axis
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 * First of all, let's lay out all parts for the Y Axis. 
@@ -206,7 +206,7 @@ Now let's tighten all screws up, remember, not too tight. Some screw holes on th
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 Time to attach working table to the Y Axis, not much to say here, screw them in. The screws are pretty soft, so make sure do it slowly. You don't need to put the working table on at this time, it will make it easier for your test if you have the access to all moving parts.
 
-# Install Y Axis
+# 5. Install Y Axis
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 Now we can start our X Axis assembly. As before, lay out the parts first. We use two side frames on each side to increase the strength of the machine, the machanism of holding the ballbearings are little different from the Y and Z axis. The ball bearings are directly pushed into one of the side frame, and other frame will close it up. The rest will be pretty much same as the Y Axis. 
@@ -313,7 +313,7 @@ Screw it on to the X Axis slide support frame.
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 Now, you can put X,Y Axis together see whether they will fit. I am sure they will :)
 
-# Install Z Axis
+# 6. Install Z Axis
 ## STEP Z-01 
 ![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
 Here is the lay out of Z Axis parts. 
