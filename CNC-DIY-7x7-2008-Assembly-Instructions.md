@@ -10,7 +10,7 @@ When you open the package, you will need to count the parts according to the con
 6. Install Z Axis
 
 
-## Overview
+## Packaged Frame Parts
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
 |     1     | Clamp (Not used in Machine construction |     2     |
@@ -36,12 +36,9 @@ When you open the package, you will need to count the parts according to the con
 | 21 | Z Axis Back Support  | 1 |
 | 22  | X Axis Back Support | 1 |
 | 23 | Working Table  | 1 |
-# Packaged Frame Parts
-| 1 |  Clamp (Not used in machine construction)  | 2 | 200 | 300 |
-| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
-| X Travel Capacity (mm)  | 200 | 300 | 300 |
-| Y Travel Capacity (mm)  | 200 | 200 | 300 |
-| Z Travel Capacity (mm)  | 50  | 100 | 50 (100 Optional) |
+| 24 | (No longer included in the package) Cutter holder bracket (If you have Fordom Flex Shaft Handpiece, 1 inch diameter, you can use, otherwise, you will need to make you own holder).   |  |
+
+
 # Packaged Hardware
 * 3x Step Motor Flex Coupling
 * 4x XY Axis Glide Rod
@@ -55,8 +52,8 @@ When you open the package, you will need to count the parts according to the con
 * 12x Linear Ball Bearing X, Y and Y
 
 # Packaged Screws
-* M3x 10 Pan Head Machine Screw (12) (Between Motor Support And Motor)
-* M4x 20 Hex Machine Screw (see Instruction Below)
+* M3 x 10 Pan Head Machine Screw (12) (Between Motor Support And Motor)
+* M4 x 20 Hex Machine Screw (see Instruction Below)
 * M6 x 15 Hex Machine Screw (8) (For Y, Z Axis Guide Rod To The Frame) 
 * M6 x 24 Hex Machine Screw (4) (For X Axis Guide Rod Through Double Frames)
 * M6 x 30 Hex Machine Screw (4) (For Attach X Axis Assembly To The Base)
