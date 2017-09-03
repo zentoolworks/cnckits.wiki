@@ -61,7 +61,7 @@ When you open the package, you will need to count the parts according to the con
 
 # 4. Install Y Axis
 ## STEP Y-01 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-01.jpg)
 * First of all, let's lay out all parts for the Y Axis. 
 * Front and side frame, slide support frames, lead screw, guide rods, linear ball bearings and screws. 
 * Screws Used: 
@@ -71,144 +71,144 @@ When you open the package, you will need to count the parts according to the con
 * 16 (#13 & #15, #14 & #15, #14 & #12)
 
 ## STEP Y-02 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-02.jpg)
 * Here is a close up photo of the parts. 
 
 ## STEP Y-03 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-03.jpg)
 * Here is another close up photo. 
 
 ## STEP Y-04 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-04.jpg)
 * A close up on far motor side. 
 
 ## STEP Y-05 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-05.jpg)
 * A close up on near motor side. 
 
 ## STEP Y-06 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-06.jpg)
 The shorter shaft of the lead screw will be pushed into the end ball bearing holder (3). It is a tight fit. Hope you will have a long clamp to do this job. I am using a drill press so that I can align them properly before the push. You need to apply the pressure straight into the hole, be very careful not to bend the lead screw. This probably the most critical part of the entire installation. The longer shaft of the lead screw has a loose fit with the ball bearing.
 
 ## STEP Y-07 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-07.jpg)
 Here is how I push the linear ball beaing into the slide support frame. A bench vise will do the job very well. Make sure you push the bearing to the bottom of the hole. Don't use a hammer here, no matter how skillful you are with hammers.
 
 ## STEP Y-08 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-08.jpg)
 After four linear bearings get installed into the sliding support frame, you can assemble the guide rod. Sorry, this photo came in early, a few more steps before this.
 
 ## STEP Y-09 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-09.jpg)
 This picture shows all linear bearings have been installed onto slide support frame. Notice the orientation of the parts. Two bearings must be on the same side of the frame. Which side does not matter.
 
 ## STEP Y-10 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-10.jpg)
 Now, slide the lead screw through the Y Axis frame support, far motor side, as shown below. No need to install screws at this moment.
 
 ## STEP Y-11 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-11.jpg)
 Get parts aligned now. It is better do this every step. Sometimes mistake you made is not very obvious, and when you find it, you will have to roll back a few critical step. Slow down and check often.
 
 ## STEP Y-12 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-12.jpg)
 Now, let's put anti backlash nut together. First, screw the small end into the lead screw half way. Then put the spring on. After that, put the bigger on and apply some pressure to the spring. How much pressure to apply? Leave the gap between two parts about 1/8 inch will be fine. You need to check whether you can turn the lead screw easily in the nuts. Too much pressure will help remove the backlash, but it will cost the lift time of the lead screw and nuts because of the extensive friction. Apply some lube to the lead screw before you operate the machine.
 
 ## STEP Y-13 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-13.jpg)
 Here is the anti backlash nuts installed on the lead screw.
 
 ## STEP Y-14 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-14.jpg)
 Now you can screw the anti back lash nuts to the slide support frame. Remember, do NOT make the screw too tight at this point, you will need to adjust the alignment later.
 
 ## STEP Y-15
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-15.jpg)
 You need to clean the rod before install. It can be cleaned by putting a little bit of WD-40 on to it, and then wipe it off with a paper towel. The WD-40 can also be used as prime lubrication on lead screw. We are ready to install the guide rod into the linear bearings.
 
 ## STEP Y-16
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-16.jpg)
 During this step, be very gentle when you push the guide rod into the bearings. Adjust the direction and turn the rod slowly during the push. If the little ball come out of the bearing, it is no fun to find them on the floor and even harder to put them back in.
 
 ## STEP Y-17
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-17.jpg)
 Here is when two guide rods have been installed for Y axis.
 
 ## STEP Y-18
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-18.jpg)
 Now, screw the rod and frame together. Remember, not too tight, we will need to adjust the alignment later.
 
 ## STEP Y-19
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-19.jpg)
 The screws are now installed.
 
 ## STEP Y-20
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-20.jpg)
 Now we are ready to install the near motor side frame and side frames. Layout and double check before continue.
 
 ## STEP Y-21
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-21.jpg)
 Slowly ...
 
 ## STEP Y-22
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-22.jpg)
 Here comes the end ball bearing holder(3). On this end the lead screw shaft and ball bearing have a loose fit.
 
 ## STEP Y-23
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-23.jpg)
 At this step, you should check whether you can turn the lead screw easily with your hand. If you feel too much resistance, check the alignment on linear ball bearings and anti backlash nuts assembly.
 
 ## STEP Y-24
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-24.jpg)
 Now you can install side frame.
 
 ## STEP Y-25
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-25.jpg)
 Using a powered screw driver will save you a lot of muscle strength, but be sure, don't make the screw too tight or ruin the screw.
 
 ## STEP Y-26
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-26.jpg)
 Check the squareness often. Out machine usually aligns itself very well. But double check won't hurt.
 
 ## STEP Y-27
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-27.jpg)
 Ready for motor assembly now. Here are two motor side support frame.
 
 ## STEP Y-28
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-28.jpg)
 The motor will be mounted onto a motor support frame (2).
 
 ## STEP Y-29
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-29.jpg)
 Motor mounted onto the motor support(2) frame.
 
 ## STEP Y-30
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-30.jpg)
 HNow, ready for the final motor assembly attachment. Make sure the set screws on the coupling are loosen before put them together.
 
 ## STEP Y-31
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-31.jpg)
 Screw the motor support (2) to motor side support frame.
 
 ## STEP Y-32
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-32.jpg)
 Now the motor is mounted to the frame. Let's finally check the alignments and make sure the lead screw can be turned by hand easily.
 
 ## STEP Y-33
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-33.jpg)
 Here is your Y Axis assembly, just need to put on the working table.
 
 ## STEP Y-34
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-34.jpg)
 Now let's tighten all screws up, remember, not too tight. Some screw holes on the frame are made very tight, you will probably screw the screws into it.
 
 ## STEP Y-35
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Y-35.jpg)
 Time to attach working table to the Y Axis, not much to say here, screw them in. The screws are pretty soft, so make sure do it slowly. You don't need to put the working table on at this time, it will make it easier for your test if you have the access to all moving parts.
 
-# 5. Install Y Axis
-## STEP Y-01 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+# 5. Install X Axis
+## STEP X-01 
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-01.jpg)
 Now we can start our X Axis assembly. As before, lay out the parts first. We use two side frames on each side to increase the strength of the machine, the machanism of holding the ballbearings are little different from the Y and Z axis. The ball bearings are directly pushed into one of the side frame, and other frame will close it up. The rest will be pretty much same as the Y Axis. 
 Screw Used: 
 * 4x (Motor & #2)
@@ -217,105 +217,105 @@ Screw Used:
 * 4x (#17/#18/#19/#20 & #5)
 * 24x (#20/#12; #12/#2; #17; #18/#22; #19; #20/#12)
 
-## STEP Y-02
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-02
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-02.jpg)
 Motor side close up view.
 
-## STEP Y-03
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-03
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-03.jpg)
 Other side close up view.
 
-## STEP Y-04
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-04
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-04.jpg)
 Lead screw, guide rod, linear ball bearing and slide support frames...
 
-## STEP Y-05
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-05
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-05.jpg)
 Here is the method I use to push the lead screw shaft into the ball bearing. The short shaft has a tight fit with ball bearing. You probably don't have this type of equipment, use some other tool you think will do the job. Again, no hammer during the entire process !!.
 
-## STEP Y-06
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-06
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-06.jpg)
 Pushed half way in.
 
-## STEP Y-07
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-07
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-07.jpg)
 Here it is, the short shaft of the lead screw has been installed onto the far motor side frame. If you found the fit is loose, don't worry, use a center punch slightly make a dent on the shaft and that will make the fit tight again.
 
-## STEP Y-08
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-08
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-08.jpg)
 Put other piece of the frame on.
 
-## STEP Y-09
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-09
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-09.jpg)
 Now ready for the slide support installation. Lay out the parts with correct orientation.
 
-## STEP Y-10
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-10
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-10.jpg)
 Slide the left side onto the lead screw.
 
-## STEP Y-11
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-11
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-11.jpg)
 Same as Y Axis, put anti back lash nuts together on the lead screw.
 
-## STEP Y-12
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-12
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-12.jpg)
 Ready to put on other side of the frame for X Axis.
 
-## STEP Y-13
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-13
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-13.jpg)
 Screws the guide rod into the frame. Do make it tight yet, we need a final alignment check before that.
 
-## STEP Y-14
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-14
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-14.jpg)
 The motor willl be attached to this side of the frame.
 
-## STEP Y-15
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-15
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-15.jpg)
 The motor side support (12) will be inserted into those square holes for X Axis.
 
-## STEP Y-16
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-16
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-16.jpg)
 The motor side supports are installed onto the frame.
 
-## STEP Y-17
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-17
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-17.jpg)
 Same as Y Axis, install the motor to the motor support (2).
 
-## STEP Y-18
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-18
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-18.jpg)
 Here you go.
 
-## STEP Y-19
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-19
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-19.jpg)
 Ready for putting on the motor. Remember, loosen the set screws on the flex coupling first. Be careful push the coupling into the shaft, it might tight. Turn it slowly and don't bend it too much.
 
-## STEP Y-20
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-20
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-20.jpg)
 Now ready for putting on the back support (22) of the X Axis.
 
-## STEP Y-21
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-21
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-21.jpg)
 The back support is on now.
 
-## STEP Y-22
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-22
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-22.jpg)
 Now the time to tighten all screws. Leave the anti back lash nut screws the last. Make sure you can turn the lead screw within the nuts easily before you tighten this screws up.
 
-## STEP Y-23
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-23
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-23.jpg)
 Here is the back support of Z Axis (21)
 
-## STEP Y-24
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-24
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-24.jpg)
 Screw it on to the X Axis slide support frame.
 
-## STEP Y-25
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+## STEP X-25
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_X-25.jpg)
 Now, you can put X,Y Axis together see whether they will fit. I am sure they will :)
 
 # 6. Install Z Axis
 ## STEP Z-01 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-01.jpg)
 Here is the lay out of Z Axis parts. 
 Screw Used: 
 * 4x (Motor & #2)
@@ -324,86 +324,87 @@ Screw Used:
 * 8x (#9/#12; #2/#12)
 
 ## STEP Z-02 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-02.jpg)
 First, need to push in the lead screw shorter shaft into the ball bearing, which is already installed into a end ball bearing holder(3).
 
 ## STEP Z-03
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-03.jpg)
 Now, we need to slide the lead screw into the far motor end of the Z Axis frame(8).
 
 ## STEP Z-04
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-04.jpg)
 Lay out the parts again, make sure the orientation of all parts are correct. The ant back lash nuts will be installed on the slide support (4), which is on the motor side.
 
 ## STEP Z-05
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-05.jpg)
 The guide rod linear ball bearing have been pushed into the slide support frame (4,5).
+
 ## STEP Z-06
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-06.jpg)
 First step of installing anti backlash nuts. Put the small nut onto the leadscrew, notice the direction.
 
 ## STEP Z-07
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-07.jpg)
 Put the sprint on.
 
 ## STEP Z-08
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-08.jpg)
 Put the bigger nut onto the shaft.
 
 ## STEP Z-09
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-09.jpg)
 Apply pressure and push in the big nut toward the small nuts. A gap between two nuts should be around 1/8 inch
 
 ## STEP Z-10
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-10.jpg)
 Anti backlash nuts installed onto the slide support frame. The photo didn't show that you should leave the screws loose, prepare for the later alignment adjustment.
 
 ## STEP Z-11
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-11.jpg)
 Guide Rods have been slided in. Be careful, turn the rod slowly and don't push hard if it stucks.
 
 ## STEP Z-12
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-12.jpg)
 Ready for the motor parts, here are the motor side support (12) and motor side Z frame (9).
 
 ## STEP Z-13
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-13.jpg)
 Motor side support frame (12) has been screwed to the Z Axis near motor frame (9).
 
 ## STEP Z-14
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-14.jpg)
 **Attention!!**. In this photo, the orientation of the slide support of motor side is wrong. It is very easy to make this mistake. Fix it now. I didn't do this on purpose, but I want to show you this photo to get your attention.
 
 ## STEP Z-15
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-15.jpg)
 Ready for Z Axis motor.
 
 ## STEP Z-16
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-16.jpg)
 Again, Motor install.
 
 ## STEP Z-17
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-17.jpg)
 Motor mounted. You decide the wire connector orientation based on how you want to connect the machine to your stepper motor driver. For Z Axis, I like to face the connector backwards.
 
 ## STEP Z-18
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-18.jpg)
 More on motor.
 
 ## STEP Z-19
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-19.jpg)
 Now we can put all Z Axis parts together.
 
 ## STEP Z-20
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-20.jpg)
 One more...
 
 ## STEP Z-21
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-21.jpg)
 Before you tighten up all screws, make sure you check the alignment, and you can turn lead screw easily with you hand. Check often will save you trouble when you start test motor and driver.
 
 ## STEP Z-22
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_07.jpg)
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/7x7_STEP_Z-22.jpg)
 You can attach the cutter plate later after you purchase you cutter. I have included a cutter bracket in the package, which can be used with Fordom Flex Shaft hand piece No. 31. But you can easily make your own with material available to you, like plywood, plastic scraps or even metal.
 
 ## STEP Z-23
