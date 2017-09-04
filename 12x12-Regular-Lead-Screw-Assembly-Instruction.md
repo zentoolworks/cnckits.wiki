@@ -88,9 +88,12 @@ This is the list of all the hardware that is used or installed into the CNC fram
 
 
 # Unit Assembly: Step by Step Instructions
+Step 01
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-01.JPG)
 
-#01
-(Step-01) Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
+(Step-01): Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
+
+
 #02
 (Step-02) Clear any debris or fray from the surface of the bearing blocks. We want the bearing to go in as straight as an arrow so it needs to be cleaned for a flat alignment.
 #03
