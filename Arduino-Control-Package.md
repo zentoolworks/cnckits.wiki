@@ -21,25 +21,37 @@ A USB cable is need to connect the Arduino board to your computer. An A Male to 
 
 This is the diagram we will be following in order to use the Arduino to control our stepper drivers. You will use an Arduino Board(UNO) as a controler, 3 stepper motors and drivers, a DC power supply and a laptop computer.
 
+
+
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_001.JPG)
 
 First, attach a power cord to your power supply. Please check your outlet voltage, change the 110 - 220V setting on your PSU if necessary according to PSU you are using.
+
+
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_002.JPG)
 
 Now we need to connect the PSU's DC output (12V) to stepper motor driver. To illustrate this better, we are using red wire for positive and black for negative connections.
 
+
+
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_003.JPG)
 
 We are going to wire positive terminals on all three stepper motor drivers together, and same for negative terminals. Here you can see the positive(red) wire from the PSU as well as another red wire(jumper) to our first stepper driver.
+
+
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_004.JPG)
 
 Here is how the power wires will be connected from PSU to all three stepper drivers when it is done.
 
+
+
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_005.JPG)
 
 Now we will start connecting the stepper singal lines to the Arduino. First we need to connect all "-Dir" and "-Pul" terminals together, these will be connected to the ground pin on the Arduino board.
+
+
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_006.JPG)
 
@@ -82,6 +94,7 @@ Now we need to connect the stepper motors to the driver boards. Detailed informa
 First, we need to identify the two wires that belong to the same loop. A multimeter can be used here. If you have our Unipolar stepper motor(Shinano NEMA17), two center wires will not be used.(black & white)
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_016.JPG)
+
 The motors wires have been connected to stepper driver's "A+", "A-" and "B+" "B-"
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_017.JPG)
