@@ -21,6 +21,11 @@ A USB cable is need to connect the Arduino board to your computer. An A Male to 
 
 This is the diagram we will be following in order to use the Arduino to control our stepper drivers. You will use an Arduino Board(UNO) as a controler, 3 stepper motors and drivers, a DC power supply and a laptop computer.
 
+![](https://github.com/zentoolworks/cnckits/blob/master/640px-ArduinoControl_001.jpg)
+
+
+
+https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg
 Arduino Wire 001.JPG
 
 First, attach a power cord to your power supply. Please check your outlet voltage, change the 110 - 220V setting on your PSU if necessary according to PSU you are using.
