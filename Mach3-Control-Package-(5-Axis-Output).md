@@ -39,67 +39,40 @@ A USB cable is need to give power to the breakout board.It can be connected to a
 ### Decay Setting:
 
 SW1 - OFF, SW2 - OFF - 0% Decay mode off
-
 SW1 - OFF, SW2 - ON - 25% Decat mode
-
 SW1 - ON, SW2 - OFF - 50% Decay mode
-
 SW1 - ON, SW2 - ON - 75% Decay mode
 
 ### Microstep Setting:
-
 SW3 - OFF, SW4 - OFF 1 Microstep setting 200x1 = 200 steps per revolution
-
 SW3 - ON , SW4 - OFF 2 Microstep setting 200x2 = 400 steps per revolution
-
 SW3 - ON , SW4 - ON 8 Microstep setting 200x8 = 1600 steps per revolution (used by us as default settings)
-
 SW3 - OFF, SW4 - ON 16 Microstep setting 200x16 = 3200 steps per revolution
 
 ### Current Settings:
 
 SW5 - ON , SW6 - ON 0.6A Current setting, not enough for our CNC Kit.
-
 SW5 - OFF, SW6 - ON 1.2A Current Setting, recommended for our 7x7, 7x12 model, using NEMA 17 steppers
-
 SW5 - ON , SW6 - OFF 1.5A Current Setting, recommended for our 12x12 model, using NEMA 23 steppers
-
 SW5 - OFF, SW6 - OFF 2.5A Current Setting, use this setting only if you need extra torque. Most cases, check your assembly, whether any alignment issue causing extra friction what requires more torque from the motors.
 
 ## Pin Definitions of 5X Breakout Board
-
 Pin 1 - Enable
-
 Pin 2 - Motor 1 Step
-
 Pin 3 - Motor 1 Dir
-
 Pin 4 - Motor 2 Step
-
 Pin 5 - Motor 2 Dir
-
 Pin 6 - Motor 3 Step
-
 Pin 7 - Motor 3 Dir
-
 Pin 8 - Motor 4 Step
-
 Pin 9 - Motor 4 Dir
-
 Pin 10 - Input Signal, can be used for estop and limit switches
-
 Pin 11 - Input Singal, can be used for X homing
-
 Pin 12 - Input Singal, can be used for Y homing
-
 Pin 13 - Input Singal, can be used for Z homing
-
 Pin 14 - Input Signal, can be used for Spindle on/off control
-
 Pin 15 - Input Signal, can be used for probing
-
 Pin 16 - Motor 5 Step
-
 Pin 17 - Motor 5 Dir
 
 ## Wiring Instruction
