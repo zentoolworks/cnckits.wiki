@@ -23,78 +23,79 @@ This is the diagram we will be following in order to use the Arduino to control 
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_001.JPG)
 
-![](https://github.com/zentoolworks/cnckits/blob/master/640px-ArduinoControl_001.jpg)
-
-
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg)
-
-Arduino Wire 001.JPG
-
 First, attach a power cord to your power supply. Please check your outlet voltage, change the 110 - 220V setting on your PSU if necessary according to PSU you are using.
 
-Arduino Wire 002.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_002.JPG)
 
 Now we need to connect the PSU's DC output (12V) to stepper motor driver. To illustrate this better, we are using red wire for positive and black for negative connections.
 
-Arduino Wire 003.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_003.JPG)
 
 We are going to wire positive terminals on all three stepper motor drivers together, and same for negative terminals. Here you can see the positive(red) wire from the PSU as well as another red wire(jumper) to our first stepper driver.
 
-Arduino Wire 004.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_004.JPG)
 
 Here is how the power wires will be connected from PSU to all three stepper drivers when it is done.
 
-Arduino Wire 005.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_005.JPG)
 
 Now we will start connecting the stepper singal lines to the Arduino. First we need to connect all "-Dir" and "-Pul" terminals together, these will be connected to the ground pin on the Arduino board.
 
-Arduino Wire 006.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_006.JPG)
 
 Now we will connect the signal ground to the Arduino Board ground.
 
-Arduino Wire 007.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_007.JPG)
 
 Here is a closer look at the Arduino board ground pin connection.
 
-Arduino Wire 008.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_008.JPG)
 
 Now the "+Pul" for X axis will be connected to Arduino board pin 2.
 
-Arduino Wire 009.JPG
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_009.JPG)
 
 And the "+Dir" for X axis will be connected to Arduino board pin 5.
 
-Arduino Wire 010.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0010.JPG)
 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0011.JPG)
 
-Arduino Wire 011.JPG
 
 Now let's connect Y axis, "+Pul" will be connected to Arduino Pin3, and "+Dir" need to be connected to Pin6.
 
-Arduino Wire 012.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0012.JPG)
+
 For Z Axis, connect "+Pul" to Pin4, and "+Dir" to Pin7.
 
-Arduino Wire 013.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0013.JPG)
+
 All stepper sigal wires have been connected between the stepper drivers and Arduino Board.
 
-Arduino Wire 014.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0014.JPG)
+
 Now we need to connect the stepper motors to the driver boards. Detailed information on our Shinano Stepper Motors can be found here: http://www.shinano.com/motors/stepper.html
 
-Arduino Wire 015.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0015.JPG)
+
 First, we need to identify the two wires that belong to the same loop. A multimeter can be used here. If you have our Unipolar stepper motor(Shinano NEMA17), two center wires will not be used.(black & white)
 
-Arduino Wire 016.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0016.JPG)
 The motors wires have been connected to stepper driver's "A+", "A-" and "B+" "B-"
 
-Arduino Wire 017.JPG
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0017.JPG)
+
 Stepper Motors for all three axis have been connected to their driver boards.
-Arduino Wire 018.JPG
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0018.JPG)
+
 If you already have installed the software (below), then you are ready to connect the Arduino board to the computer through USB cable.
 
 
 Software Installation
 ArduinoControl 001.jpg
-
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0012.JPG)
 ArduinoControl 001:
 In This tutorial, we will be walking you through one way to control your CNC machine with an Arduino.
 The first thing you will want to do is to navigate to http://arduino.cc in your web browser.
