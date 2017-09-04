@@ -26,7 +26,7 @@ This is the diagram we will be following in order to use the Arduino to control 
 ![](https://github.com/zentoolworks/cnckits/blob/master/640px-ArduinoControl_001.jpg)
 
 
-
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg)
 
 Arduino Wire 001.JPG
 
