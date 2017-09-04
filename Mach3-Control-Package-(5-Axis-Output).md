@@ -3,11 +3,11 @@
 
 This will be used to communicate from your computer to the breakout board via CNC control software.
 # Contents [hide]
-1 Mach3 Sample Configuration File
-2 Features
-3 Single Axis Toshiba 6560 Stepp Driver DIP Setting
-3.1 Decay Setting:
-3.2 Microstep Setting:
+1. Mach3 Sample Configuration File
+2. Features
+3. Single Axis Toshiba 6560 Stepp Driver DIP Setting
+   3.1 Decay Setting:
+   3.2 Microstep Setting:
 3.3 Current Settings:
 4 Pin Definitions of 5X Breakout Board
 5 Wiring Instruction
