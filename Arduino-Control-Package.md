@@ -93,56 +93,68 @@ Stepper Motors for all three axis have been connected to their driver boards.
 If you already have installed the software (below), then you are ready to connect the Arduino board to the computer through USB cable.
 
 
-Software Installation
-ArduinoControl 001.jpg
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0012.JPG)
+
+
+
+## Software Installation
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg)
+
 ArduinoControl 001:
 In This tutorial, we will be walking you through one way to control your CNC machine with an Arduino.
 The first thing you will want to do is to navigate to http://arduino.cc in your web browser.
 
-ArduinoControl 002.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_002.jpg)
 
 ArduinoControl 002:
 Navigate or click on the download tab.
 
-ArduinoControl 003.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_003.jpg)
 
 ArduinoControl 003:
 Choose the proper download for your machine. Note- the software we will be using to send
-G-Code to the arduino is currently only available in Windows.
+G-Code to the Arduino is currently only available in Windows.
 
-ArduinoControl 004.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_004.jpg)
 
 ArduinoControl 004:
 Click open.
 
-ArduinoControl 005.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_005.jpg)
 
 ArduinoControl 005:
 Choose where you would like to download the file.
 
-ArduinoControl 006.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_006.jpg)
 
 ArduinoControl 006:
 Wait for the download to complete.
 
-ArduinoControl 007.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_007.jpg)
 
 ArduinoControl 007:
 Once the download has completed, click open.
 
-ArduinoControl 008.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_008.jpg)
 
 ArduinoControl 008:
 The arduino software downloads as a zip file, so we will need to extract the files.
 
-ArduinoControl 009.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_009.jpg)
 
 ArduinoControl 009:
 Right click on the folder, and choose extract all.
 
-ArduinoControl 010.jpg
 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg)
 ArduinoControl 010:
 Choose the destination where you would like to extract the arduino
 folder and click extract.
