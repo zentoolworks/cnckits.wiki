@@ -209,44 +209,130 @@ STEP 15:
 Once again, our trusty vice to the rescue! Straight, Nice and Flush! Need we say more?
 For longer frames, you switch the pushing side when it is half way in to avoid bending force.
 
-#16
-(Step-16) Notice the small holes on the edge of both pieces are facing the same direction. This is what we were talking about in the previous step.
-#17
-(Step-17) Now we need to build our next brace using parts #28 and #29. This is done in the same way as the last one so I'll spare you the description again. You can refer to the previous if you forgot something.
-#18
-(Step-18) Final inspection and verify the screw holes are on the same side.
 
-#19
-(Step-19) Now let’s put together the Gantry Left and Right A supports (#10 & #11) and the Gantry Left and Right B supports (#30 & #31). It is noteworthy to point out that the part #11 looks like two dotted i's instead of two 1's.
-#20
-(Step-20) In the same manner as before, place part 30 on top of part 10 and line up with the bearings. Do the same with part 31 on top of part 11. Use your trusty vise to set everything in place as before.
+
+### STEP 16 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-16.JPG)
+
+STEP 16:
+Notice the small holes on the edge of both pieces are facing the same direction. This is what we were talking about in the previous step.
+
+
+
+### STEP 17 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-17.JPG)
+
+STEP 17:
+Now we need to build our next brace using parts #28 and #29. This is done in the same way as the last one so I'll spare you the description again. You can refer to the previous if you forgot something.
+
+
+
+### STEP 18 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-18.JPG)
+
+STEP 18:
+Final inspection and verify the screw holes are on the same side.
+
+
+
+
+### STEP 19 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-19.JPG)
+
+STEP 19:
+Now let’s put together the Gantry Left and Right A supports (#10 & #11) and the Gantry Left and Right B supports (#30 & #31). It is noteworthy to point out that the part #11 looks like two dotted i's instead of two 1's.
+
+
+
+
+### STEP 20 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-20.JPG)
+
+STEP 20:
+In the same manner as before, place part 30 on top of part 10 and line up with the bearings. Do the same with part 31 on top of part 11. Use your trusty vise to set everything in place as before.
 The orientation of each piece is made by matching the rounded and Sharp corners together
 
-#21
-(Step-21) Still on the Z-Axis, gather these parts for the next assembly.
+
+
+
+### STEP 21 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-21.JPG)
+
+STEP 21:
+Still on the Z-Axis, gather these parts for the next assembly.
 [Parts #: 4, 5, 6, 7]
 
-#22
-(Step-22) Line them up so the little screw holes on the edge are facing the same direction. Then squeeze them together using... You guessed it – your trusty vice.
-#23
-(Step-23) Review your assembly. Did you remember the important part of this step?
+
+
+### STEP 22 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-22.JPG)
+
+STEP 22:
+Line them up so the little screw holes on the edge are facing the same direction. Then squeeze them together using... You guessed it – your trusty vice.
+
+
+
+
+### STEP 23 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-23.JPG)
+
+STEP 23:
+Review your assembly. Did you remember the important part of this step?
 Straight, Nice and Flush!
 
-#24
-(Step-24) Well Done!
+
+
+
+### STEP 24 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-24.JPG)
+
+STEP 24:
+Well Done!
 You now have a bunch of heavy duty supports that will make up most of your for each axis.
 
-#25
-(Step-25) Remember those little screw holes I was talking about - next to the bearing? It takes one Linear Bearing screw (P-26) and one M4 washer (P-16).
-[Parts: P-16, P26]
-#26
-(Step-26) Put the screw and washer in
-#27
-(Step-27) Notice the washer just covers the outside edge of the bearing? This additional step helps secure the bearing in place.
 
-#28
-(Step-28) You will need to assemble the anti-backlash nut (P-3, P-4, P-5) onto your lead screw (P-09).
+
+
+
+### STEP 25 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-25.JPG)
+
+STEP 25:
+Remember those little screw holes I was talking about - next to the bearing? It takes one Linear Bearing screw (P-26) and one M4 washer (P-16).
+[Parts: P-16, P26]
+
+
+
+
+
+### STEP 26
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-26.JPG)
+
+STEP 26:
+Put the screw and washer in.
+
+
+
+### STEP 27 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-27.JPG)
+
+STEP 27:
+Notice the washer just covers the outside edge of the bearing? This additional step helps secure the bearing in place.
+
+
+
+### STEP 28 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-28.JPG)
+
+STEP 28:
+You will need to assemble the anti-backlash nut (P-3, P-4, P-5) onto your lead screw (P-09).
 Now grab the Anti-Backlash set and screw on the small Falan (P-05) just on the first few threads of your lead screw (P-09). It doesn’t matter which end of the lead screw you use, they are the same shaft size.
+
+
+
+
+
+
 #29
 (Step-29) Slide the large falan (P-04) into the spring and then push it down so it fits into the notch on the small falan. Squeeze them together against the spring while screwing them together..
 NOTE: This may take a few times to get right (it still takes me over 5 tries).
