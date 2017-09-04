@@ -88,46 +88,125 @@ This is the list of all the hardware that is used or installed into the CNC fram
 
 
 # Unit Assembly: Step by Step Instructions
-Step 01
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-01.JPG)
+### STEP 01 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-01.JPG)
 
-(Step-01): Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
+STEP 01:
+Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
+
+### STEP 02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-02.JPG)
+
+STEP 02:
+Clear any debris or fray from the surface of the bearing blocks. We want the bearing to go in as straight as an arrow so it needs to be cleaned for a flat alignment.
 
 
-#02
-(Step-02) Clear any debris or fray from the surface of the bearing blocks. We want the bearing to go in as straight as an arrow so it needs to be cleaned for a flat alignment.
-#03
-(Step-03) Take the bearing and center it on the hole and give it a push. It should stick but it’s too tight to go all the way down. If it doesn't stick, it doesn't matter. You can line it up on the next step...
+### STEP 03 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-03.JPG)
 
-#04
-(Step-04) Use the vise (or equivalent) to push the bearing into the hole. The vise helps keep everything straight as it pushes it in.
-#05
-(Step-05) Check the part. A finished piece will look like this. The bearing should be nice and flush with the surface
-#06
-(Step-06) Finish the remaining pieces in the same way.
+STEP 03:
+Take the bearing and center it on the hole and give it a push. It should stick but it’s too tight to go all the way down. If it doesn't stick, it doesn't matter. You can line it up on the next step...
 
-#07
-(Step-07) Find these parts (#17 and #19) along with 2 more bearings (P-03).
-#08
-(Step-08) Using the same method as the previous bearings, use your vise (or equiv) to push the bearing into place.
-#09
-(Step-09) Again, make sure the bearings are nice and flush with parts 17 and 19
 
-#10
-(Step-10) We are now going to put together the bottom guide plates / Gantry for the Y axis. Identify each part and get them ready. The Z axis uses smaller linear bearings.
+
+### STEP 04 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-04.JPG)
+
+STEP 04:
+Use the vise (or equivalent) to push the bearing into the hole. The vise helps keep everything straight as it pushes it in.
+
+
+
+### STEP 05 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-05.JPG)
+
+STEP 05:
+Check the part. A finished piece will look like this. The bearing should be nice and flush with the surface
+
+
+
+### STEP 06 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-06.JPG)
+
+STEP 06:
+Finish the remaining pieces in the same way.
+
+
+
+### STEP 07 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-07.JPG)
+
+STEP 07:
+Find these parts (#17 and #19) along with 2 more bearings (P-03).
+
+
+
+
+### STEP 08 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-08.JPG)
+
+STEP 08:
+Using the same method as the previous bearings, use your vise (or equiv) to push the bearing into place.
+
+
+
+### STEP 09 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-09.JPG)
+
+STEP 09:
+Again, make sure the bearings are nice and flush with parts 17 and 19
+
+
+
+### STEP 10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-10.JPG)
+
+STEP 10:
+We are now going to put together the bottom guide plates / Gantry for the Y axis. Identify each part and get them ready. The Z axis uses smaller linear bearings.
 [Parts #: 5, 6, 10, 11, 27, 28 and hardware P-24 and P-25]
-#11
-(Step-11) As before, use a vise (or equiv) to push the bearings in straight. Make sure they are going in the correct way – each bearing should be inserted into the side its identifying number is on (see following picture).
-#12
-(Step-12) Complete all the linear bearings and check your work. Remember to make sure bearings are pushed in straight and end up nice and flush with the part it is in.
 
-#13
-(Step-13) The next two pieces to prepare are the Y Axis Rear Support A & B (#26 & #27).
-#14
-(Step-14) Place the part 26 on part 27 and line up the bearings.
+
+
+### STEP 11 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-11.JPG)
+
+STEP 11:
+As before, use a vise (or equiv) to push the bearings in straight. Make sure they are going in the correct way – each bearing should be inserted into the side its identifying number is on (see following picture).
+
+
+
+
+### STEP 12 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-12.JPG)
+
+STEP 12:
+Complete all the linear bearings and check your work. Remember to make sure bearings are pushed in straight and end up nice and flush with the part it is in.
+
+
+
+### STEP 13 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-13.JPG)
+
+STEP 13:
+The next two pieces to prepare are the Y Axis Rear Support A & B (#26 & #27).
+
+
+
+### STEP 14 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-14.JPG)
+
+STEP 14:
+Place the part 26 on part 27 and line up the bearings.
 Notice the corners on each piece. Each has a rounded and a sharp side. Line up the parts so they are the same direction. Also check the screw holes on the edges (see next 2 pictures) and make sure they are on the same side.
-#15
-(Step-15) Once again, our trusty vice to the rescue! Straight, Nice and Flush! Need we say more?
+
+
+
+
+### STEP 15 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_Step-15.JPG)
+
+STEP 15:
+Once again, our trusty vice to the rescue! Straight, Nice and Flush! Need we say more?
 For longer frames, you switch the pushing side when it is half way in to avoid bending force.
 
 #16
