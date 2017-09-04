@@ -60,7 +60,7 @@ And the "+Dir" for X axis will be connected to Arduino board pin 5.
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0010.JPG)
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0011.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_011.JPG)
 
 
 Now let's connect Y axis, "+Pul" will be connected to Arduino Pin3, and "+Dir" need to be connected to Pin6.
@@ -73,22 +73,22 @@ For Z Axis, connect "+Pul" to Pin4, and "+Dir" to Pin7.
 
 All stepper sigal wires have been connected between the stepper drivers and Arduino Board.
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0014.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_014.JPG)
 
 Now we need to connect the stepper motors to the driver boards. Detailed information on our Shinano Stepper Motors can be found here: http://www.shinano.com/motors/stepper.html
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0015.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_015.JPG)
 
 First, we need to identify the two wires that belong to the same loop. A multimeter can be used here. If you have our Unipolar stepper motor(Shinano NEMA17), two center wires will not be used.(black & white)
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0016.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_016.JPG)
 The motors wires have been connected to stepper driver's "A+", "A-" and "B+" "B-"
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0017.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_017.JPG)
 
 Stepper Motors for all three axis have been connected to their driver boards.
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0018.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_018.JPG)
 
 If you already have installed the software (below), then you are ready to connect the Arduino board to the computer through USB cable.
 
