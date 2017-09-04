@@ -154,128 +154,175 @@ ArduinoControl 009:
 Right click on the folder, and choose extract all.
 
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_001.jpg)
-ArduinoControl 010:
-Choose the destination where you would like to extract the arduino
-folder and click extract.
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_010.jpg)
 
-ArduinoControl 011.jpg
+ArduinoControl 010:
+Choose the destination where you would like to extract the arduino folder and click extract.
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_011.jpg)
 
 ArduinoControl 011:
 Let the files extract, it will take a few moments.
 
-ArduinoControl 012.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_012.jpg)
 
 ArduinoControl 012:
 Now that the folder has been extracted, open it.
 
-ArduinoControl 013.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_013.jpg)
 
 ArduinoControl 013:
 Double click the arduino application.
 
-ArduinoControl 014.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_014.jpg)
 
 ArduinoControl 014:
 Next we will have to navigate to our device manager, where you should see your arduino.
 
-ArduinoControl 015.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_015.jpg)
 
 ArduinoControl 015:
 Right click on the arduino device, and choose "update driver software".
 
-ArduinoControl 016.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_016.jpg)
 
 ArduinoControl 016:
 Now we want to choose "Browse my computer" for driver software.
 
-ArduinoControl 017.jpg
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_017.jpg)
 
 ArduinoControl 017:
 Click browse.
 
-ArduinoControl 018.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_018.jpg)
 
 ArduinoControl 018:
 Navigate to your recently extracted Arduino folder and click OK.
 
-ArduinoControl 019.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_019.jpg)
 
 ArduinoControl 019:
 Choose next.
 
-ArduinoControl 020.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_020.jpg)
 
 ArduinoControl 020:
 Your driver will now be updated.
 
-ArduinoControl 021.jpg
+
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_021.jpg)
 
 ArduinoControl 021:
 If windows gives you this security alert- choose "install this driver software anyway".
 
-ArduinoControl 022.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_022.jpg)
 
 ArduinoControl 022:
 The driver should continue installing.
 
-ArduinoControl 023.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_023.jpg)
 
 ArduinoControl 023:
 You should get a window that says the driver was updated successfully. Click close.
 
-ArduinoControl 024.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_024.jpg)
 
 ArduinoControl 024:
 The device should now be shown in your device manager with the correct COM port.
 
-ArduinoControl 025.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_025.jpg)
 
 ArduinoControl 025:
 Now navigate to https://github.com/OttoHermansson/GcodeSender/downloads
 in your web browser. Then click on the GCodeSender.exe download link.
 
-ArduinoControl 026.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_026.jpg)
 
 ArduinoControl 026:
 Choose run when prompted.
 
-ArduinoControl 027.jpg
+
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_027.jpg)
 
 ArduinoControl 027:
 Choose your save destination.
 
-ArduinoControl 028.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_028.jpg)
 
 ArduinoControl 028:
 Once download has completed, select "open folder".
 
-ArduinoControl 029.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_029.jpg)
 
 ArduinoControl 029:
 Now double click the GCodeSender application.
 
-ArduinoControl 030.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_030.jpg)
 
 ArduinoControl 030:
 If prompted with a security warning choose "run".
 
-ArduinoControl 031.jpg
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_031.jpg)
 
 ArduinoControl 031:
 Once in GCodeSender click the "Open" button.
 
-ArduinoControl 032.jpg
+
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_032.jpg)
 
 ArduinoControl 032:
 Be sure the \r\n bubble is selected.
 
-ArduinoControl 033.jpg
+
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_033.jpg)
 
 ArduinoControl 033:
 Type a "$" without the quotes into the command bar and hit enter.
 
-ArduinoControl 034.jpg
+
+
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-ArduinoControl_035.jpg)
 
 ArduinoControl 035:
 You should get a list of settings that you can alter to fit your application. To change the "x" step/mm for example, type $0 = 400 or whatever your steps per mm needs to be, and then hit enter. The same can be done for any of the other settings.
@@ -291,28 +338,3 @@ GRBL controller is useful for workpiece setup and getting a graphical view of th
 Once motion control is verified it is recommended to upgrade the GRBL control software on the Arduino. A tutorial is located at 
 http://wiki.zentoolworks.com/index.php/How_to_upgrade_Arduino_GRBL_software
 
-page discussion view source history
-Log in
-navigation
-Main page
-Community portal
-Current events
-Recent changes
-Random page
-Help
-search
-
- Go   Search
-toolbox
-What links here
-Related changes
-Special pages
-Printable version
-Permanent link
-customer rigs
-Borud Assembly
-Engineerus Prototyping
-Reza Arduino
-Olekvi Assembly
-Powered by MediaWiki
-This page was last modified on 30 April 2014, at 15:48. This page has been accessed 101,919 times. Privacy policy About Zen_Toolworks_Wiki Di
