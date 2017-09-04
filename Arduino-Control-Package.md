@@ -17,7 +17,9 @@ The power supply is used to give the power to stepper motor driver board.
 A USB cable is need to connect the Arduino board to your computer. An A Male to B Male USB cable will be used, the one usually used for printer USB connection. If you really cannot find one, here is the link you can purchase.
 
 Wiring Instruction
-https://github.com/zentoolworks/cnckits/blob/master/640px-ZTW-Arduino-Control-Diagram.jpg
+![](https://github.com/zentoolworks/cnckits/blob/master/640px-ZTW-Arduino-Control-Diagram.jpg)
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
 
 ZTW-Arduino-Control-Diagram.jpg
 
