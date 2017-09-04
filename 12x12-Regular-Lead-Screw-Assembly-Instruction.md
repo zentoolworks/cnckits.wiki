@@ -13,16 +13,6 @@ If you have any problems or find errors on this or any other ZTW web presence, p
 ## CNC Parts List (frame)
 
 This is the list of PVC boards that are used to construct the CNC framework.
-|     1     | Clamp (Not used in Machine construction |     2     |
-| 2  | Motor Support | 3 |
-| 3 | End Ball Bearing Holde
-|#01, Clamping Blocks|2|
-|#02, Stepper Motor Base|3|
-#03, End Bearing Blocks|4|
-
-
-
-
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG)|#01, Clamping Blocks|2|
@@ -57,10 +47,42 @@ This is the list of PVC boards that are used to construct the CNC framework.
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h32.JPG)|#32, Machine Bottom Frame|2|
 
 
-
+## Hardware Parts List
+This is the list of all the hardware that is used or installed into the CNC framework.
 
 https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG
-
+|     Item Number    | Item |     Quantity     |
+| ----------------------- | --------------------- | ------------------| 
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG)|#01, Clamping Blocks|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h02.JPG)|#02, Stepper Motor Base|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h03.JPG)|#03, End Bearing Blocks|4|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h04.JPG)|#04, Z Axis Upper Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h05.JPG)|#05, Z Axis Upper Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h06.JPG)|#06, Z Axis Lower Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h07.JPG)|#07, Z Axis Lower Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h08.JPG)|#08, Z Axis Bottom Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h09.JPG)|#09, Z Axis Top Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h10.JPG)|#10, Gantry Right Support A|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h11.JPG)|#11, Gantry Left Support A|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h12.JPG)|#12, Motor Support Block|6|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h13.JPG)|#13, Y Axis Lower Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h14.JPG)|#14, Y Axis Top Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h15.JPG)|#15, Y Side Frame|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h16.JPG)|#16, Tool Base|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h17.JPG)|#17, Gantry Left Outer Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h18.JPG)|#18, Gantry Left Inner Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h19.JPG)|#19, Gantry Right Outer Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h20.JPG)|#20, Gantry Right Inner Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h21.JPG)|#21, Z Axis Base Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h22.JPG)|#22, Gantry Back Enforce Frame|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h23.JPG)|#23, Working Table|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h26.JPG)|#26, Y Axis Rear Support A|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h27.JPG)|#27, Y Axis Rear Support B|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h28.JPG)|#28, Y Axis Front Support A|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h29.JPG)|#29, Y Axis Front Support B|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h30.JPG)|#30, Gantry Right Support B|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h31.JPG)|#31, Gantry Left Support B|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h32.JPG)|#32, Machine Bottom Frame|2|
 
 #01
 #01, Clamping Blocks
