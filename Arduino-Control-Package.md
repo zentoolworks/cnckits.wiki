@@ -65,11 +65,11 @@ And the "+Dir" for X axis will be connected to Arduino board pin 5.
 
 Now let's connect Y axis, "+Pul" will be connected to Arduino Pin3, and "+Dir" need to be connected to Pin6.
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0012.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_012.JPG)
 
 For Z Axis, connect "+Pul" to Pin4, and "+Dir" to Pin7.
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_0013.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_013.JPG)
 
 All stepper sigal wires have been connected between the stepper drivers and Arduino Board.
 
