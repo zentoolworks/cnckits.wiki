@@ -1,24 +1,19 @@
 # Hardware Preparation
-* Stepper Motor Driver Board
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/TB6560%Front%Orig.jpg)
+* [Stepper Motor Driver Board](https://www.zencnc.com/product/ztw-stepper-driver-tb6560/)
 
 
-* Arduino Board (UNO)
+
+* [Arduino Board (UNO)](https://www.zencnc.com/product/arduino-uno-r3/)
 
 If you have purchased the Arduino Board from ZTW, we have already uploaded the g-code library for you. If you are using your own Arduino Board, you can doawnload grbl Arduino library online and load it to your board using xloader.
 
-* Arduino Breakout Board (UNO)
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino%20Breakout%20Board%20Side.jpg)
+* [Arduino Breakout Board (UNO)](https://www.zencnc.com/product/ztw-arduino-cnc-shield/)
 
+* [Power Supply](https://www.zencnc.com/product/mean-well-12v-driver-power-supply/)
 
-
-
-
-* Power Supply
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/12V-Power-Supply.jpg)
 The power supply is used to give the power to stepper motor driver board.
 
-USB Cable (A Male - B Male/Printer USB Cable)
+* USB Cable (A Male - B Male/Printer USB Cable)
 A USB cable is need to connect the Arduino board to your computer. An A Male to B Male USB cable will be used, the one usually used for printer USB connection. If you really cannot find one, here is the link you can purchase.
 
 Wiring Instruction
