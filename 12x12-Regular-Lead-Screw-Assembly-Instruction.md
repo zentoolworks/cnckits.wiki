@@ -19,6 +19,7 @@ This is the list of PVC boards that are used to construct the CNC framework.
 |     1     | Clamp (Not used in Machine construction |     2     |
 | 2  | Motor Support | 3 |
 | 3 | End Ball Bearing Holde
+https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-01.JPG
 #01
 #01, Clamping Blocks
 #02
