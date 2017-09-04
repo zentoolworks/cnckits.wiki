@@ -13,6 +13,7 @@ If you have any problems or find errors on this or any other ZTW web presence, p
 ## CNC Parts List (frame)
 
 This is the list of PVC boards that are used to construct the CNC framework.
+
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG)|#01, Clamping Blocks|2|
@@ -50,169 +51,43 @@ This is the list of PVC boards that are used to construct the CNC framework.
 ## Hardware Parts List
 This is the list of all the hardware that is used or installed into the CNC framework.
 
-https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG)|#01, Clamping Blocks|2|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h02.JPG)|#02, Stepper Motor Base|3|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h03.JPG)|#03, End Bearing Blocks|4|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h04.JPG)|#04, Z Axis Upper Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h05.JPG)|#05, Z Axis Upper Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h06.JPG)|#06, Z Axis Lower Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h07.JPG)|#07, Z Axis Lower Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h08.JPG)|#08, Z Axis Bottom Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h09.JPG)|#09, Z Axis Top Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h10.JPG)|#10, Gantry Right Support A|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h11.JPG)|#11, Gantry Left Support A|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h12.JPG)|#12, Motor Support Block|6|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h13.JPG)|#13, Y Axis Lower Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h14.JPG)|#14, Y Axis Top Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h15.JPG)|#15, Y Side Frame|2|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h16.JPG)|#16, Tool Base|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h17.JPG)|#17, Gantry Left Outer Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h18.JPG)|#18, Gantry Left Inner Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h19.JPG)|#19, Gantry Right Outer Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h20.JPG)|#20, Gantry Right Inner Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h21.JPG)|#21, Z Axis Base Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h22.JPG)|#22, Gantry Back Enforce Frame|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h23.JPG)|#23, Working Table|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h26.JPG)|#26, Y Axis Rear Support A|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h27.JPG)|#27, Y Axis Rear Support B|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h28.JPG)|#28, Y Axis Front Support A|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h29.JPG)|#29, Y Axis Front Support B|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h30.JPG)|#30, Gantry Right Support B|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h31.JPG)|#31, Gantry Left Support B|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h32.JPG)|#32, Machine Bottom Frame|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-01.JPG)|P-01, Nema 23 Stepper Motor|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-02.JPG)|P-02, Motor Shaft Flex Coupling|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-03.JPG)|P-03, End Support Ball Bearing|5|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-04.JPG)|P-04, Anti Backlash Large Falan|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-05.JPG)|P-05, Anti Backlash Small Falan|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-06.JPG)|P-06, Anti Backlash Spring|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-07.JPG)|P-07, Lead Screw End Holding Nut|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-08.JPG)|P-08, X/Y Guide Rails|4|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-09.JPG)|P-09, X, Y Axis Lead Screw|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-10.JPG)|P-10, Z Axis Guide Rail|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-11.JPG)|P-11, Z Axis Lead Screw|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-12.JPG)|P-12, M3x Screw|6|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-13.JPG)|P-13, M3 Washer|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-14.JPG)|P-14, M3 Machine Screw|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-15.JPG)|P-15, M4x20 Machine Screw
+(Used for Lead .Screw & Motor Mount)|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-16.JPG)|P-16, M4 Washer|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-17.JPG)|P-17, M4 Lock Washer|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-18.JPG)|P-18, M4 Nut|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-19.JPG)|P-19, M6x15 Machine Screw
+(For Y and Z Guide Rails)|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-20.JPG)|P-20, M6 Washer|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-21.JPG)|P-21, M6x20 Machine Screw
+(For X Guide Rails)|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-22.JPG)|P-22, M6x25 Machine Screw
+(Fastens Left & Right Frame to Base)|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-23.JPG)|P-23, M6 Nut|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-24.JPG)|P-24, Linear Bearing 12 mm (4)|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-25.JPG)|P-25, Linear Bearing 16 mm (8)|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-26.JPG)|P-26, Linear Bearing Holding Screw|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-27.JPG)|P-27, M4 wood screw|1|
 
-#01
-#01, Clamping Blocks
-#02
-#02, Stepper Motor Base
-#03
-#03, End Bearing Blocks
-#04
-#04, Z Axis Upper Support
-#05
-#05, Z Axis Upper Support
-#06
-#06, Z Axis Lower Support
-#07
-#07, Z Axis Lower Support
-#08
-#08, Z Axis Bottom Frame
-#09
-#09, Z Axis Top Frame
-#10
-#10, Gantry Right Support A
-#11
-#11, Gantry Left Support A
-#12
-#12, Motor Support Block
-#13
-#13, Y Axis Lower Frame
-#14
-#14, Y Axis Top Frame
-#15
-#15, Y Side Frame
-#16
-#16, Tool Base
-#17
-#17, Gantry Left Outer Frame
-#18
-#18, Gantry Left Inner Frame
-#19
-#19, Gantry Right Outer Frame
-#20
-#20, Gantry Right Inner Frame
-#21
-#21, Z Axis Base Frame
-#22
-#22, Gantry Back Enforce Frame
-#23
-#23, Working Table
-#24
-#24 Not Used
-#25
-#25 Not Used
-#26
-#26, Y Axis Rear Support A
-#27
-#27, Y Axis Rear Support B
-#28
-#28, Y Axis Front Support A
-#29
-29, Y Axis Front Support B
-#30
-#30, Gantry Right Support B
-#31
-#31, Gantry Left Support B
-#32
-#32, Machine Bottom Frame
- 
 
-Hardware Parts List
 
-This is the list of all the hardware that is used or installed into the CNC framework.
-#01
-P-01, Nema 23 Stepper Motor
-#02
-P-02, Motor Shaft Flex Coupling
-#03
-P-03, End Support Ball Bearing
-#04
-P-04, Anti Backlash Large Falan
-#05
-P-05, Anti Backlash Small Falan
-#06
-P-06, Anti Backlash Spring
-#07
-P-07, Lead Screw End Holding Nut
-#08
-P-08, X/Y Guide Rails
-#09
-P-09, X, Y Axis Lead Screw
-#10
-P-10, Z Axis Guide Rail
-#11
-P-11, Z Axis Lead Screw
-#12
-P-12, M3x Screw
-#13
-P-13, M3 Washer
-#14
-P-14, M3 Machine Screw
-#15
-P-15, M4x20 Machine Screw
-(Used for Lead .Screw & Motor Mount)
-#16
-P-16, M4 Washer
-#17
-P-17, M4 Lock Washer
-#18
-P-18, M4 Nut
-#19
-P-19, M6x15 Machine Screw
-(For Y and Z Guide Rails)
-#20
-P-20, M6 Washer
-#21
-P-21, M6x20 Machine Screw
-(For X Guide Rails)
-#22
-P-22, M6x25 Machine Screw
-(Fastens Left & Right Frame to Base)
-#23
-P-23, M6 Nut
-#24
-P-24, Linear Bearing 12mm (4)
-#25
-P-25, Linear Bearing 16 mm (8)
-#26
-P-26, Linear Bearing Holding Screw
-#27
-P-27, M4 wood screw
-
-Unit Assembly: Step by Step Instructions
+# Unit Assembly: Step by Step Instructions
 
 #01
 (Step-01) Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
