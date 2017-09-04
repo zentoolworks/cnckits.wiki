@@ -19,6 +19,7 @@ This will be used to communicate from your computer to the breakout board via CN
 
 ### Mach3 Sample Configuration File
 You can download this file and put it under your Mach3 install folder. Launch Mach3 loader(not Milling or Turning), and select this profile to load the default settings for using ZTW 5X breakout board. This is just a sample configuration to get you started quickly. Please refer to Mach3 online documentation to adjust the settings as needed.
+
 **Sample Configuration file for Mach3**[download]
 
 * The breakout board is powered by a USB Cable (5V) (A Male - A Male USB Cable)
