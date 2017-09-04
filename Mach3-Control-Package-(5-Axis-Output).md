@@ -6,17 +6,15 @@ This will be used to communicate from your computer to the breakout board via CN
 1. Mach3 Sample Configuration File
 2. Features
 3. Single Axis Toshiba 6560 Stepp Driver DIP Setting
-
-   3.1 Decay Setting:
-
-   3.2 Microstep Setting:
-3.3 Current Settings:
-4 Pin Definitions of 5X Breakout Board
-5 Wiring Instruction
-6 Software Installation
-7 Homing Switch Wiring
-8 Emergency and Limit Switch Wiring
-9 Spindle Relay Wiring
+3a.Decay Setting:
+3b.Microstep Setting:
+3c.Current Settings:
+4. Pin Definitions of 5X Breakout Board
+5. Wiring Instruction
+6. Software Installation
+7. Homing Switch Wiring
+8. Emergency and Limit Switch Wiring
+9. Spindle Relay Wiring
 
 
 ### Mach3 Sample Configuration File
