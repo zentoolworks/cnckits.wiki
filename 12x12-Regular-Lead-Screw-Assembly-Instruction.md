@@ -13,6 +13,12 @@ If you have any problems or find errors on this or any other ZTW web presence, p
 CNC Parts List (frame)
 
 This is the list of PVC boards that are used to construct the CNC framework.
+## 1. Packaged Frame Parts
+|     Item Number    | Item |     Quantity     |
+| ----------------------- | --------------------- | ------------------| 
+|     1     | Clamp (Not used in Machine construction |     2     |
+| 2  | Motor Support | 3 |
+| 3 | End Ball Bearing Holde
 #01
 #01, Clamping Blocks
 #02
