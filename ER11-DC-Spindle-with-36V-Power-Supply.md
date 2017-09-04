@@ -1,12 +1,15 @@
-SpindlePackageSteps Step 001
-Step 001
-https://github.com/zentoolworks/cnckits/blob/master/doc/images/.jpeg
-
-
-
+## STEP 1 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/300px-SpindlePackageSteps001.jpg)
 
+STEP 1:
 Unpack the ER11 DC spindle, 36V power supply, and mounting bracket assembly kit. Package contents: (1) ER11 spindle, (1) 36V DC power supply, (1) bag containg 4 M4 bolts, 4 M4 nuts, 4 panhead philips screws, 8 washers, and 4 mounting bracket halves Not included: (1) 115v AC power cord
+
+
+
+
+
+
+
 SpindlePackageSteps Step 002
 Step 002
 Remove the 36V DC power supply from its box, then remove the protective plastic cover that covers the screw terminals.
