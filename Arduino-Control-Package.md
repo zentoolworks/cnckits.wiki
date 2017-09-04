@@ -1,6 +1,6 @@
 # Hardware Preparation
 * Stepper Motor Driver Board
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/TB6560 Front Orig.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/TB6560%Front%Orig.jpg)
 
 
 * Arduino Board (UNO)
@@ -8,7 +8,11 @@
 If you have purchased the Arduino Board from ZTW, we have already uploaded the g-code library for you. If you are using your own Arduino Board, you can doawnload grbl Arduino library online and load it to your board using xloader.
 
 * Arduino Breakout Board (UNO)
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino Breakout Board Side.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino%20Breakout%20Board%20Side.jpg)
+
+
+
+
 
 * Power Supply
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/12V-Power-Supply.jpg)
