@@ -10,10 +10,10 @@ If you have any problems or find errors on this or any other ZTW web presence, p
 2. Hardware Parts List
 3. Unit Assembly: Step by Step Instructions
 
-CNC Parts List (frame)
+## CNC Parts List (frame)
 
 This is the list of PVC boards that are used to construct the CNC framework.
-## 1. Packaged Frame Parts
+
 |     Item Number    | Item |     Quantity     |
 | ----------------------- | --------------------- | ------------------| 
 |     1     | Clamp (Not used in Machine construction |     2     |
