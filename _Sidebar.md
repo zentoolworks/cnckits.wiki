@@ -1,5 +1,6 @@
 * PVC Frame CNC
   * 7x7 or 7x12
+    * F8 Leadscrew
   * 12x12
 * Aluminum Frame
   * 7x7
