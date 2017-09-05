@@ -10,4 +10,4 @@
 * Electronic Control
   * [Arduino Grbl](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Control-Package-(5-Axis-Output))
-* Zen CNC Software
+* [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
