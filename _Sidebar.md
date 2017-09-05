@@ -8,5 +8,5 @@
   * Custom Size
 * Electronic Control
   * Arduino
-  * Mach 3
+  * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Control-Package-(5-Axis-Output))
 * Zen CNC Software
