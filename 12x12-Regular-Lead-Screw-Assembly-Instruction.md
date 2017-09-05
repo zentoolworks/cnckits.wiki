@@ -496,7 +496,8 @@ After slide guide rods into linear bearings and all parts lined up, you are read
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/1212_2010_Step-47.JPG)
 
 STEP 47:
-Take the Y Axis Lower frame (#13) and align the holes with the guide bars and slip the lead screw into the center. ## IMPORTANT: The outer frame screw holes on the side should face the 'opposite' direction as the screw holes on the inner supports.
+Take the Y Axis Lower frame (#13) and align the holes with the guide bars and slip the lead screw into the center. 
+**IMPORTANT:** The outer frame screw holes on the side should face the 'opposite' direction as the screw holes on the inner supports.
 
 Take the machine screws and add a washer to each. Then thread them through the frame and into the guide rail. You can tighten this piece all the way as well.
 
