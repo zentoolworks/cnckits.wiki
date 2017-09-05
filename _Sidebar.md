@@ -10,4 +10,6 @@
 * Electronic Control
   * [Arduino Grbl](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Control-Package-(5-Axis-Output))
+* Spindle & Control
+  * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
