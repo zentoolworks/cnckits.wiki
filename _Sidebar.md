@@ -1,5 +1,6 @@
 * PVC Frame CNC
   * 7x7 or 7x12
+    * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/CNC-DIY-7x7-2008-Assembly-Instructions)
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/7x12-3D)
   * 12x12
 * Aluminum Frame
