@@ -7,6 +7,6 @@
   * 7x7
   * Custom Size
 * Electronic Control
-  * Arduino
+  * [Arduino Grbl](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Control-Package-(5-Axis-Output))
 * Zen CNC Software
