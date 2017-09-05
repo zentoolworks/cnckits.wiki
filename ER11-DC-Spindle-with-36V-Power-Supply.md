@@ -2,17 +2,31 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SpindlePackageSteps001.jpeg)
 
 STEP 1:
-Unpack the ER11 DC spindle, 36V power supply, and mounting bracket assembly kit. Package contents: (1) ER11 spindle, (1) 36V DC power supply, (1) bag containg 4 M4 bolts, 4 M4 nuts, 4 panhead philips screws, 8 washers, and 4 mounting bracket halves Not included: (1) 115v AC power cord
+Unpack the ER11 DC spindle, 36V power supply, and mounting bracket assembly kit. 
+
+**Package contents:** 
+* 1 x 115v AC power cord
+* 1 x ER11 Spindle 
+* 1 x 36V DC Power Supply
+* 1 x Hardware Bag (4 x M4 bolts, 4x M4 nuts, 4 x panhead philips screws, 8 x washers and 4 mounting bracket halves 
 
 
 
 
 
+## STEP 2
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SpindlePackageSteps002.jpeg)
 
-
-SpindlePackageSteps Step 002
-Step 002
+STEP 2:
 Remove the 36V DC power supply from its box, then remove the protective plastic cover that covers the screw terminals.
+
+
+
+
+
+
+
+
 SpindlePackageSteps Step 003
 Step 003
 When the spindle power supply is shipped, the voltage selector is usually set to 230v for European power. Changing this option is simple, using a screwdriver push the switch to the 115v position.
