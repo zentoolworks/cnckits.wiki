@@ -392,8 +392,16 @@ Insert the red wire (positive output) into the (+) terminal and tighten down the
 
 
 
+### STEP 38
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_053.jpg)
+
+STEP 38:
+Now, insert the black (negative) wire into the (-) terminal and tighten down the set screw.
+
+
+
 ### STEP 39
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_055.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_058.jpg)
 
 STEP 39:
 Be sure the switch is in the OFF(center) position.
@@ -403,7 +411,7 @@ Be sure the switch is in the OFF(center) position.
 
 
 ### STEP 40
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_056.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_059.jpg)
 
 STEP 40:
 Be sure the potentiometer is turned to the farthest counter-clockwise position. We want to start with 0 volt when we turn the power on.
@@ -413,7 +421,7 @@ Be sure the potentiometer is turned to the farthest counter-clockwise position. 
 
 
 ### STEP 41
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_057.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_060.jpg)
 
 STEP 41:
 Connect the power supply to the AC plug.
@@ -422,7 +430,7 @@ Connect the power supply to the AC plug.
 
 
 ### STEP 42
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_058.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_061.jpg)
 
 STEP 42:
 Be sure the power supply is set at 12V.
@@ -432,7 +440,7 @@ Be sure the power supply is set at 12V.
 
 
 ### STEP 43
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_059.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_062.jpg)
 
 STEP 43:
 Plug the power supply into your wall outlet.
@@ -442,7 +450,7 @@ Plug the power supply into your wall outlet.
 
 
 ### STEP 44
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_060.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_065.jpg)
 
 STEP 44:
 You can now flip the switch to either of the ON positions.
@@ -451,7 +459,7 @@ You can now flip the switch to either of the ON positions.
 
 
 ### STEP 45
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_061.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_066.jpg)
 
 STEP 45:
 Turning the potentiometer in the clockwise direction will increase the voltage output and therefore increase the temperature of your cutting wire. This temperature will need to be adjusted depending on you feed rate and the type of foam you are using. Meantime, test the temperature by cutting a foam, until the wire can cut through the foam with reasonable feed rate.
@@ -461,7 +469,7 @@ Turning the potentiometer in the clockwise direction will increase the voltage o
 
 
 ### STEP 46
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_062.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_067.jpg)
 
 STEP 46:
 Here is a sample test cut, manually feeding foam into the wire.
@@ -471,7 +479,7 @@ Here is a sample test cut, manually feeding foam into the wire.
 
 
 ### STEP 47
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_063.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_068.jpg)
 
 STEP 47:
 
@@ -480,7 +488,7 @@ STEP 47:
 
 
 ### STEP 48
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_064.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_069.jpg)
 
 STEP 48:
 Here is one option of mounting this kit to your ZTW CNC 7x7 machine. The base (Y Axis) will be fixed faced down, and the gantry (X Axis) will be faced backward. In this case, only Y(base) and X(gantry) movements are used.
@@ -490,7 +498,7 @@ Here is one option of mounting this kit to your ZTW CNC 7x7 machine. The base (Y
 
 
 ### STEP 49
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_065.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_070.jpg)
 
 STEP 49:
 Adapters plates such as these can be easily made using the material of your choice to fix the aluminum adapter blocks in place. We utilized the existing spindle adapter plate and holes.
