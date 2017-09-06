@@ -392,103 +392,129 @@ Here are the following connections you’ll need to make. We will not be using t
 
 
 
-6-wires
-4-wires
-Stepper Motor Ports
-red
-red
-A+
-brown
-black
-B+
-yellow
-green
-A-
-pink
-white
-B-
+### STEP 20 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_020.jpg)
 
-
-- 
-Preassembled Mach3 Setup 021.jpg
-
-20. Cover the soldered joints with insulation. Here, we have added heat wrap to protect the joints.
-
-
-- 
-Preassembled Arduino 023.jpg
-
-21. Attach the other end of the 4-wires to the drivers. In this configuration, the green wire is attached to the B- port, red to B+, white to A-, and black to A+.
-
-
-- 
-Preassembled Mach3 Setup 023.jpg
-
-22. Connect the plug holding the 6-wires together into the port on the appropriate motor on the CNC machine.
-
-
-- 
-Preassembled Mach3 Setup 024.jpg
-
-23. To connect the control pack to a computer, you will need a 25 pin D-sub (DB-25) parallel cable and a double USB cord. Both the DB-25 cable and USB cord must be connected BEFORE plugging in the PSU cord to a power outlet. 
-
-IMPORTANT: To prevent damage to your control pack, the power must be OFF before connecting/disconnecting the breakout board to the computer.
+STEP 20:
+Cover the soldered joints with insulation. Here, we have added heat wrap to protect the joints.
 
 
 
 
-How to Set Up the Mach3 Program
+
+### STEP 21 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_023.jpg)
+
+STEP 21:
+Attach the other end of the 4-wires to the drivers. In this configuration, the green wire is attached to the B- port, red to B+, white to A-, and black to A+.
 
 
--
-Preassembled Mach3 Setup 25.jpg
-
-24. Start up Mach3.
 
 
-- 
- Preassembled Mach3 Setup 26.jpg
 
-25. If you have a profile already, you can select it here. Otherwise, you can create a new profile (with the settings in the following steps).
+### STEP 22 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_023.jpg)
 
-
-- 
- Preassembled Mach3 Setup 27.jpg
-
-26. This is the main Mach3 page.
+STEP 22:
+Connect the plug holding the 6-wires together into the port on the appropriate motor on the CNC machine.
 
 
-- 
- Preassembled Mach3 Setup 28.jpg
-
-27. In the upper left hand corner, click the Config tab, and select Ports and Pins.
 
 
-- 
- Preassembled Mach3 Setup 29.jpg
 
-28. Select the Motor Outputs tab, and copy the above settings. Later on, if your motors move in the opposite direction, you can return to this page and click on the Dir LowActive check mark or x for the axis that is moving in the wrong direction.
+### STEP 23 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_024.jpg)
 
+STEP 23:
+To connect the control pack to a computer, you will need a 25 pin D-sub (DB-25) parallel cable and a double USB cord. Both the DB-25 cable and USB cord must be connected BEFORE plugging in the PSU cord to a power outlet. 
 
-- 
- Preassembled Mach3 Setup 30.jpg
-
-29. Now select the Input Signals tab and verify that your settings match the ones in screenshot.
+**IMPORTANT: To prevent damage to your control pack, the power must be OFF before connecting/disconnecting the breakout board to the computer.**
 
 
-- 
-Preassembled Mach3 Setup 31.jpg
-
-30. Scroll down until you see the E-stop signal and copy the above settings for it.
 
 
-- 
- Preassembled Mach3 Setup 32.jpg
+**How to Set Up the Mach3 Program**
+### STEP 24 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_025.jpg)
 
-31. Finally, select the Output Signals tab and copy the above settings. Then you can click Apply and OK. Now you should have the proper settings for running Mach3. 
+STEP 24:
+Start up Mach3.
 
-About EStop (Mushroom button) Installation
+
+
+
+### STEP 25 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_026.jpg)
+
+STEP 25:
+If you have a profile already, you can select it here. Otherwise, you can create a new profile (with the settings in the following steps).
+
+
+
+
+
+### STEP 26 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_027.jpg)
+
+STEP 26:
+This is the main Mach3 page.
+
+
+
+
+
+### STEP 27 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_028.jpg)
+
+STEP 27:
+In the upper left hand corner, click the Config tab, and select Ports and Pins.
+
+
+
+
+
+### STEP 28 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_029.jpg)
+
+STEP 28:
+Select the Motor Outputs tab, and copy the above settings. Later on, if your motors move in the opposite direction, you can return to this page and click on the Dir LowActive check mark or x for the axis that is moving in the wrong direction.
+
+
+
+
+
+### STEP 29 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_030.jpg)
+
+STEP 29:
+Now select the Input Signals tab and verify that your settings match the ones in screenshot.
+
+
+
+
+
+### STEP 30 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_031.jpg)
+
+STEP 30:
+Scroll down until you see the E-stop signal and copy the above settings for it.
+
+
+
+
+
+### STEP 31 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_032.jpg)
+
+STEP 31:
+Finally, select the Output Signals tab and copy the above settings. Then you can click Apply and OK. Now you should have the proper settings for running Mach3. 
+
+
+
+**About EStop (Mushroom button) Installation**
 We leave the E-Stop button not wired. You will have a few options to use E-Stop in your particular case.
+
 Option One: Use EStop to cut off the main 12V DC power to all stepper driver board. In this case, you will need to add the E-Stop as a switch between the power supply unit 12V positive terminal and all stepper driver power input positive terminals. You will need some extra wires to make the connection easier.
-Option Two: You can also use EStop as a button to give breakout board a estop signal. For example, you have pin 10 on the breakout board defined as estop in Mach3 config. You can put estop switch between breakout ground pin and Pin 10.
+
+Option Two: You can also use EStop as a button to give breakout board a EStop signal. For example, you have pin 10 on the breakout board defined as EStop in Mach3 config. You can put EStop switch between breakout ground pin and Pin 10.
 We will suggest using EStop switch to cut off the 12V DC power to drivers, so that it will for sure to stop any motor movement instantly.
