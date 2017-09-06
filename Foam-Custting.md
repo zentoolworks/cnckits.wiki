@@ -272,7 +272,7 @@ Next, attach the other crimp connector to the other end following the same steps
 
 
 ### STEP 26
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_042.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_045.jpg)
 
 STEP 26:
 Crimp the connector just as before.
@@ -282,7 +282,7 @@ Crimp the connector just as before.
 
 
 ### STEP 27
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_043.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_046.jpg)
 
 STEP 27:
 Now, you can attach the wire connector to the spring so that the cone covers the crimp connector like shown.
@@ -293,7 +293,7 @@ Now, you can attach the wire connector to the spring so that the cone covers the
 
 
 ### STEP 28
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_044.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_047.jpg)
 
 STEP 28:
 Attach the other side of the wire to the other spring. Some adjustment may now be necessary in the positioning of the steel rods in order to put some tension in the wire.
@@ -303,7 +303,7 @@ Attach the other side of the wire to the other spring. Some adjustment may now b
 
 
 ### STEP 29
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_045.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_048.jpg)
 
 STEP 29:
 Connect the negative alligator clip to one of the end connectors like shown.
@@ -313,7 +313,7 @@ Connect the negative alligator clip to one of the end connectors like shown.
 
 
 ### STEP 30
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_046.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_049.jpg)
 
 STEP 30:
 Connect the positive to the other.
