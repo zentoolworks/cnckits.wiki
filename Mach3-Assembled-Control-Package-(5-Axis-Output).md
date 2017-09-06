@@ -1,5 +1,9 @@
 https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg
+### STEP 1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg)
 
+STEP 1:
+These are the parts to the Mach3 control pack. (2 white plastic spacers, 2 smaller bolts, and 1 smaller nut not shown).
 
 
 Pre-Assembled Mach3 Breakout Control Instructions
@@ -70,45 +74,46 @@ Your control pack should include the following parts:
 * 1 x power supply unit (PSU)
 * 1 x power supply cord
 * 1 x emergency stop button
-1 Mach3 breakout board (brand: Songle)
-3 stepper motor drivers
-3 lengths of double wire (red and brown)
-3 sets of 4 separate wires (red, blue, green, black)
-10 larger white plastic bolts
-10 larger white plastic nuts
-6 white plastic spacers
-2 smaller white plastic bolts (or 2 3/32" metal hex bolts)
-1 smaller white plastic nut (or 1 metal nut) 
-- 
-### STEP 1 
+* 1 x Mach3 breakout board (brand: Songle)
+* 3 x stepper motor drivers
+* 3 x lengths of double wire (red and brown)
+* 3 x sets of 4 separate wires (red, blue, green, black)
+* 10 x larger white plastic bolts
+* 10 x larger white plastic nuts
+* 6 x white plastic spacers
+* 2 x smaller white plastic bolts (or 2 3/32" metal hex bolts)
+* 1 x smaller white plastic nut (or 1 metal nut) 
+### Control Pack Contents 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg)
 
-STEP 1:
+Control Pack Contents:
 These are the parts to the Mach3 control pack. (2 white plastic spacers, 2 smaller bolts, and 1 smaller nut not shown).
 
 
-- 
-Other Required Parts
-1 printer parallel cable, male to female, 25 pins D-sub (DB-25)
-This is for data transmission between your computer and control pack.
-1 USB cable, 5V, male to male
-This is for powering your breakout board, either from your computer or some external power source.
 
-- 
-Mach3 Sample Configuration File
+## Other Required Parts
+* 1 printer parallel cable, male to female, 25 pins D-sub (DB-25)
+    * This is for data transmission between your computer and control pack.
+* 1 USB cable, 5V, male to male
+    * This is for powering your breakout board, either from your computer or some external power source.
+
+
+**Mach3 Sample Configuration File**
 You can downloard this file and put it in your Mach3 installation folder. Launch the Mach3 Loader and select this profile to load the default settings for using the breakout board. This is just a sample configuration to get you started, and may be modified. Please refer to Mach3 online documentation to adjust the settings as needed. 
-Sample Configuration file for Mach3[download]
+
+**Sample Configuration file for Mach3**[download]
 
 
-- 
-Stepper Motor Driver DIP Settings
+ 
+**Stepper Motor Driver DIP Settings**
 Decay Settings
 SW1	SW2	
 OFF	OFF	0% Decay mode (off)
 OFF	ON	25% Decay mode
 ON	OFF	50% Decay mode
 ON	ON	75% Decay mode
--
+
+
 Microstep Settings
 SW3	SW4	
 OFF	OFF	1 Microstep setting, 200x1 = 200 steps per revolution
