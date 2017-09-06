@@ -6,6 +6,17 @@ STEP 1:
 These are the parts to the Mach3 control pack. (2 white plastic spacers, 2 smaller bolts, and 1 smaller nut not shown).
 
 
+This is the list of all the hardware that is used or installed into the CNC framework.
+
+|     Item Number    | Item |     Quantity     |
+| ----------------------- | --------------------- | ------------------| 
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-01.JPG)|P-01, Nema 23 Stepper Motor|3|
+
+
+
+
+
+
 Pre-Assembled Mach3 Breakout Control Instructions
 Thank you for purchasing our Mach3 control pack (and hopefully one of our machines)! Congratulations! Now, we will guide you step-by-step from opening your new purchase to machining your first project. 
 
@@ -103,15 +114,26 @@ You can downloard this file and put it in your Mach3 installation folder. Launch
 
 **Sample Configuration file for Mach3**[download]
 
+### Stepper Motor Driver DIP Settings
+|     **Decay Setting**   |  |          |
+| ----------------------- | --------------------- | ------------------| 
+|**SW1**|**SW2**||
+|OFF|OFF|0% Decay Mode (Off)|
+|OFF|ON|25% Decay Mode |
+|ON|OFF|50% Decay Mode |
+|ON|ON|75% Decay Mode |
 
+
+
+|     **Micro step Settings**   |  |          |
+| ----------------------- | --------------------- | ------------------| 
+|**SW3**|**SW4**||
+|OFF|OFF|1 Microstep setting, 200 x 1 = 200 steps per revolution |
+|ON|OFF|2 Microstep setting, 200 x 2 = 400 steps per revolution |
+|ON|ON|8 Microstep setting, 200 x 8 = 1600 steps per revolution (our default setting) |
+|OFF|ON|16 Microstep setting, 200 x 16 = 3200 steps per revolution |
  
-**Stepper Motor Driver DIP Settings**
-Decay Settings
-SW1	SW2	
-OFF	OFF	0% Decay mode (off)
-OFF	ON	25% Decay mode
-ON	OFF	50% Decay mode
-ON	ON	75% Decay mode
+
 
 
 Microstep Settings
