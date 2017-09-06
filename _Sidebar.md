@@ -5,7 +5,7 @@
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/7x12-3D)
   * 12x12
     * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-Regular-Lead-Screw-Assembly-Instruction)
-    * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
+    * [3D F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
 * Aluminum Frame
   * 7x7
   * Custom Size
