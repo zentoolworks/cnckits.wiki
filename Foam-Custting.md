@@ -323,7 +323,7 @@ Connect the positive to the other.
 
 
 ### STEP 31
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_047.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_050.jpg)
 
 STEP 31:
 Now, cut the plug off the opposite end of the alligator connecting wire.
@@ -333,7 +333,7 @@ Now, cut the plug off the opposite end of the alligator connecting wire.
 
 
 ### STEP 32
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_048.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_051.jpg)
 
 STEP 32:
 Separate and strip the insulation from the ends of the red and the black wires.
@@ -343,7 +343,7 @@ Separate and strip the insulation from the ends of the red and the black wires.
 
 
 ### STEP 33
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_049.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_052.jpg)
 
 STEP 33:
 We are now ready to connect the alligator connecting wires to the variable voltage output board.
@@ -353,7 +353,7 @@ We are now ready to connect the alligator connecting wires to the variable volta
 
 
 ### STEP 34
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_050.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_053.jpg)
 
 STEP 34:
 Insert the one wire into the “M1” terminal and tighten down the set screw.
@@ -363,7 +363,7 @@ Insert the one wire into the “M1” terminal and tighten down the set screw.
 
 
 ### STEP 35
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_051.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_054.jpg)
 
 STEP 35:
 Insert the second wire into the “M2” terminal and tighten the set screw.
@@ -373,7 +373,7 @@ Insert the second wire into the “M2” terminal and tighten the set screw.
 
 
 ### STEP 36
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_052.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_055.jpg)
 
 STEP 36:
 Now, prepare your 12 V power supply by stripping the insulation to expose about ¼” of the black wire and the red wire.
@@ -383,7 +383,7 @@ Now, prepare your 12 V power supply by stripping the insulation to expose about 
 
 
 ### STEP 37
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_053.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_056.jpg)
 
 STEP 37:
 Insert the red wire (positive output) into the (+) terminal and tighten down the set screw.
@@ -393,7 +393,7 @@ Insert the red wire (positive output) into the (+) terminal and tighten down the
 
 
 ### STEP 38
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_053.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_057.jpg)
 
 STEP 38:
 Now, insert the black (negative) wire into the (-) terminal and tighten down the set screw.
