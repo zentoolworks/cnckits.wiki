@@ -249,66 +249,104 @@ STEP 6:
 Attach the breakout board to the clear plastic base using 4 larger white plastic bolts, 4 white plastic spacers, and 4 larger white plastic nuts.
 
 
-- 
-Preassembled Mach3 Setup 007.jpg
-
-7. Position each driver between each set of two holes and thread the double wires through the plactic base.
 
 
-- 
-Preassembled Mach3 Setup 008.jpg
+
+### STEP 7 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_007.jpg)
+
+STEP 7:
+Position each driver between each set of two holes and thread the double wires through the plastic base.
 
 
-8. Fasten the three drivers securely to the plastic base, using 2 larger white plastic bolts and 2 larger white plastic nuts for each driver.
 
 
-- 
-Preassembled Mach3 Setup 009.jpg
 
-9. Fasten the PSU to the plastic base using 2 smaller white plastic bolts (or metal hex bolts), 2 white plastic spacers, and 1 smaller white plastic nut (or metal nut).
+### STEP 8 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_008.jpg)
 
-
-- 
-Preassembled Mach3 Setup 010.jpg
-
-10. Connect the red and brown double wires to the PSU. All the positive red wires go to the ports labeled +V, and the negative brown wires to the ports labeled -V. Which specific port (given four +V and four -V ports) taht each driver's wires go into does not matter.
+STEP 8:
+Fasten the three drivers securely to the plastic base, using 2 larger white plastic bolts and 2 larger white plastic nuts for each driver.
 
 
-- 
-Preassembled Mach3 Setup 011.jpg
-
-11. The power cord will have a wall plug on one end and two extension ports on the other.
 
 
-- 
-Preassembled Mach3 Setup 012.jpg
 
-12. Cut the two ports off, separate the two wires a few inches, and strip off about a centimeter of the insulation from each wire.
+### STEP 9 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_009.jpg)
 
-
-- 
-Preassembled Mach3 Setup 013.jpg
-
-13. Thread the stripped end of the power cord through the plastic base.
+STEP 9:
+Fasten the PSU to the plastic base using 2 smaller white plastic bolts (or metal hex bolts), 2 white plastic spacers, and 1 smaller white plastic nut (or metal nut).
 
 
-- 
-Preassembled Mach3 Setup 014.jpg
-
-14. Attach the two power cord wires to the two AC ports on the PSU, one wire for each port.
 
 
-- 
-Preassembled Mach3 setup 015.jpg
 
-15. Attach the red emergency stop button to the keyhole on the plastic base. The main button slides in from the top after positioning the key correctly, and then the square metal ring and collar thread on from the bottom.
+### STEP 10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_010.jpg)
+
+STEP 10:
+Connect the red and brown double wires to the PSU. All the positive red wires go to the ports labeled +V, and the negative brown wires to the ports labeled -V. Which specific port (given four +V and four -V ports) that each driver's wires go into does not matter.
 
 
-- 
-Preassembled Mach3 Setup 016.jpg
-Preassembled Mach3 Setup 017.jpg
 
-16. Check that your PSU is set to 115 V. (Use a small screwdriver to poke through the grate and flip the switch.) If set to 230 V, all green LEDs in the assembly will flicker when powered, and your setup will not function properly.
+
+
+### STEP 11 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_011.jpg)
+
+STEP 11:
+The power cord will have a wall plug on one end and two extension ports on the other.
+
+
+
+
+
+### STEP 12 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_012.jpg)
+
+STEP 12:
+Cut the two ports off, separate the two wires a few inches, and strip off about a centimeter of the insulation from each wire.
+
+
+
+
+
+### STEP 13 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_013.jpg)
+
+STEP 13:
+Thread the stripped end of the power cord through the plastic base.
+
+
+
+
+
+### STEP 14 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_014.jpg)
+
+STEP 14:
+Attach the two power cord wires to the two AC ports on the PSU, one wire for each port.
+
+
+
+
+
+### STEP 15 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_015.jpg)
+
+STEP 15:
+Attach the red emergency stop button to the keyhole on the plastic base. The main button slides in from the top after positioning the key correctly, and then the square metal ring and collar thread on from the bottom.
+
+
+
+
+
+### STEP 16 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_016.jpg)
+
+STEP 16:
+Check that your PSU is set to 115 V. (Use a small screwdriver to poke through the grate and flip the switch.) If set to 230 V, all green LEDs in the assembly will flicker when powered, and your setup will not function properly.
 
 
 
