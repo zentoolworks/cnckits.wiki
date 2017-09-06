@@ -29,6 +29,123 @@ We will first begin by attaching the nylon machine screws and nuts to the spring
 
 
 
+
+
+### STEP 2 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_017.jpg)
+
+STEP 2:
+Thread one of the nuts onto the machine screw about ¾ of the way on.
+
+
+
+
+
+### STEP 3 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_018.jpg)
+
+STEP 3:
+Now slide the end of the spring over the machine screw all the way to the nut.
+
+
+
+
+
+### STEP 4 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_019.jpg)
+
+STEP 4:
+Next, we will thread on the second nut, sandwiching the spring between the two nuts.
+
+
+
+
+
+### STEP 5 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_020.jpg)
+
+STEP 5:
+This is now what both springs should look like.
+
+
+
+
+
+### STEP 6 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_021.jpg)
+
+STEP 6:
+Now we will attach the springs to the steel rods by threading the nylon machine screws into the end of each rod.
+
+
+
+
+
+### STEP 7 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_022.jpg)
+
+STEP 7:
+There is a threaded hole on one end of each steel rod. Threading the nylon machine screws into the steel rods.
+
+
+
+
+
+### STEP 8 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_023.jpg)
+
+STEP 8:
+Completed.
+
+
+
+
+
+### STEP 9 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_024.jpg)
+
+STEP 9:
+Now lets prepare the mounting adapters by starting the set screw into the threaded hole on the side as shown. Don’t tighten it just yet, just get it started.
+
+
+
+### STEP 10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_025.jpg)
+
+STEP 10:
+Now slide the steel rods into the mounting adapters.
+
+
+
+### STEP 11
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_026.jpg)
+
+STEP 11:
+Slide them in about 1” past the threads like shown. This distance will be fine tuned later on.
+
+
+
+### STEP 12
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_027.jpg)
+
+STEP 12:
+Now tighten up those set screws with the hex key. (just snug for now)
+
+
+
+
+### STEP 13
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_028.jpg)
+
+STEP 13:
+Both rods are ready.
+
+
+
+Thread one of the nuts onto the machine screw about ¾ of the way on.
+
+Thread one of the nuts onto the machine screw about ¾ of the way on.
+
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_017.jpg)|We will first begin by attaching the nylon machine screws and nuts to the springs.|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_018.jpg)|Thread one of the nuts onto the machine screw about ¾ of the way on.|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_019.jpg)||Now slide the end of the spring over the machine screw all the way to the nut.
