@@ -1,3 +1,9 @@
+https://github.com/zentoolworks/cnckits/blob/master/doc/images/image00.png
+
+
+
+
+
 Tutorial on Machining a Circuit Board Using a CNC Machine.
 Introduction:
 For this tutorial we are going to take a design that we made from EAGLE, use PCB-GCode and Autoleveler software to load it into our ZEN Toolworks Mach 3 machine.  
