@@ -177,50 +177,76 @@ You can downloard this file and put it in your Mach3 installation folder. Launch
 This is the assembled Mach3 control pack.
 
 
-
-Preassembled Mach3 Connected.jpg
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Connected.jpg)
 
 This is an example of the Mach3 control pack connected to a CNC machine and a computer.
 
 
 
-How to Assemble the Mach3 Control Pack
 
 
-- 
-Preassembled Mach3 Setup 001.jpg
-
-1. Separate each end of the double wires and strip about 1 cm. from each wire. The wires are colored such that the red wire is positive and the brown wire is negative.
 
 
-- 
-Preassembled Mach3 Setup 002.jpg
-
-2. Using a small flat-end screwdriver, connect a double wire to each of the three stepper motor drivers. The positive wire connects to the outer-most port, and the negative wire connects to the port next to it. When inserting stripped wires into their appropriate ports, insert them all the way so that there is no copper exposed.
 
 
-- 
-Preassembled Mach3 Setup 003.jpg
-
-3. Strip 1 cm. of insulation from each of the 3 sets of 4 separate wires. Connect each set of 4 wires to a stepper motor driver. The wires should be connected to the set of 6 ports on the driver as follows: black to the port closest to the LED light (-Pull), red to the port next to that (+Pull), blue to the port three away from the red (-DIR), and green to the last port in the set (+DIR).
 
 
-- 
-Preassembled Mach3 Setup 004.jpg
+**How to Assemble the Mach3 Control Pack**
+### STEP 1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_001.jpg)
 
-4. Connect each set of 4 wires to the Mach3 breakout board. The set with shorter wire lengths should be connected to the ports on the breakout board labeled with a "C". This driver will now be responsible for moving the Z-axis motor. Wiring should be done as follows, from closest to the corner inward: blue to the second port, black to the third port, and both red and green in the last port.
-
-
-- 
-Preassembled Mach3 Setup 005.jpg
-
-5. Connect the last two drivers to the breakout board in the same way. The driver connected to the ports labeled "B" will move the Y-axis motor, and the driver connected to the ports labeled "A" will move the X-axis motor.
+STEP 1:
+Separate each end of the double wires and strip about 1 cm. from each wire. The wires are colored such that the red wire is positive and the brown or black wire is negative.
 
 
-- 
-Preassembled Mach3 Setup 006.jpg
 
-6. Attach the breakout board to the clear plastic base using 4 larger white plastic bolts, 4 white plastic spacers, and 4 larger white plastic nuts.
+
+
+### STEP 2 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_002.jpg)
+
+STEP 2:
+Using a small flat-end screwdriver, connect a double wire to each of the three stepper motor drivers. The positive wire connects to the outer-most port, and the negative wire connects to the port next to it. When inserting stripped wires into their appropriate ports, insert them all the way so that there is no copper exposed.
+
+
+
+
+
+### STEP 3 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_003.jpg)
+
+STEP 3:
+Strip 1 cm. of insulation from each of the 3 sets of 4 separate wires. Connect each set of 4 wires to a stepper motor driver. The wires should be connected to the set of 6 ports on the driver as follows: black to the port closest to the LED light (-Pull), red to the port next to that (+Pull), blue to the port three away from the red (-DIR), and green to the last port in the set (+DIR).
+
+
+
+
+
+### STEP 4 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_004.jpg)
+
+STEP 4:
+Connect each set of 4 wires to the Mach3 breakout board. The set with shorter wire lengths should be connected to the ports on the breakout board labeled with a "C". This driver will now be responsible for moving the Z-axis motor. Wiring should be done as follows, from closest to the corner inward: blue to the second port, black to the third port, and both red and green in the last port.
+
+
+
+
+
+### STEP 5 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_005.jpg)
+
+STEP 5:
+Connect the last two drivers to the breakout board in the same way. The driver connected to the ports labeled "B" will move the Y-axis motor, and the driver connected to the ports labeled "A" will move the X-axis motor.
+
+
+
+
+
+### STEP 6 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_006.jpg)
+
+STEP 6:
+Attach the breakout board to the clear plastic base using 4 larger white plastic bolts, 4 white plastic spacers, and 4 larger white plastic nuts.
 
 
 - 
