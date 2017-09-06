@@ -344,34 +344,52 @@ Attach the red emergency stop button to the keyhole on the plastic base. The mai
 
 ### STEP 16 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_016.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_017.jpg)
 
 STEP 16:
 Check that your PSU is set to 115 V. (Use a small screwdriver to poke through the grate and flip the switch.) If set to 230 V, all green LEDs in the assembly will flicker when powered, and your setup will not function properly.
 
 
 
-How to Connect the Mach3 Control Pack to the CNC Machine
+## How to Connect the Mach3 Control Pack to the CNC Machine
+### STEP 17 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_017.jpg)
+
+STEP 17:
+Three grouped sets of 6-wires (left) and three long lengths of 4-wires (right) will be necessary to connect the Mach3 control pack to the three motors on the CNC machine. (You may cut this long length to fit your needs.)
 
 
-- 
-Preassembled Mach3 Setup 018.jpg
-
-17. Three grouped sets of 6-wires (left) and three long lengths of 4-wires (right) will be necessary to connect the Mach3 control pack to the three motors on the CNC machine. (You may cut this long length to fit your needs.)
 
 
-- 
-Preassembled Mach3 Setup 019.jpg
 
-18. Strip each end of the 4-wires, and also remove a few inches of the outer white insulation so that you can maneuver each wire separately. Also, strip the ends of the red, yellow, brown, and pink wires in the groups of 6-wires.
+### STEP 18 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_018.jpg)
+
+STEP 18:
+Strip each end of the 4-wires, and also remove a few inches of the outer white insulation so that you can maneuver each wire separately. Also, strip the ends of the red, yellow, brown, and pink wires in the groups of 6-wires.
 
 
-- 
-Preassembled Mach3 Setup 020.jpg
 
-19. Now, you will need to do some slightly more dangerous work. Solder the set of 6-wires to the 4-wires. Remember to wear safety glasses and to clear your work area of possibly flammable materials.
+
+
+### STEP 19 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Setup_019.jpg)
+
+STEP 19:
+Now, you will need to do some slightly more dangerous work. Solder the set of 6-wires to the 4-wires. Remember to wear safety glasses and to clear your work area of possibly flammable materials.
 
 
 Here are the following connections you’ll need to make. We will not be using the black and white wires on the 6-wire (motor) side.
+
+|     **6-Wires**   |**4-Wires**  |  **Stepper Motor Ports**        |
+| ----------------------- | --------------------- | ------------------| 
+|Red|Red|A+|
+|Brown|Black|B+|
+|Yellow|Green|A-|
+|Pink|White|B-|
+
+
+
 
 
 6-wires
