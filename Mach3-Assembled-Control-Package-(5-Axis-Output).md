@@ -133,57 +133,51 @@ You can downloard this file and put it in your Mach3 installation folder. Launch
 |ON|ON|8 Microstep setting, 200 x 8 = 1600 steps per revolution (our default setting) |
 |OFF|ON|16 Microstep setting, 200 x 16 = 3200 steps per revolution |
  
+|     **Current Settings**   |  |          |
+| ----------------------- | --------------------- | ------------------| 
+|**SW5**|**SW6**||
+|ON|ON| 0.6 A, not enough for our CNC kit |
+|OFF|ON| 1.2 A, recommended for our 7x7 and 7x12 models, using NEMA 17 steppers |
+|ON|OFF| 1.5 A, recommended for our 12x12 model, using NEMA 23 steppers |
+|OFF|OFF|2.5 A, use this setting only if you need extra torque. In most cases, check your assembly to see whether any alignment problems are causing the extra friction that's requiring more torque from the motors.|
+
+|     **Ext./Int. Pulse**   |  |          |
+| ----------------------- | --------------------- | ------------------| 
+|**SW7**|-||
+|OFF|-| TO REMAIN "OFF" FOR OUR PURPOSES |
+
+**Breakout Board Pin Key** 
+|**Pin No.**|  |     |     
+| ----------------------- | --------------------- | --------------------- |
 
 
-
-Microstep Settings
-SW3	SW4	
-OFF	OFF	1 Microstep setting, 200x1 = 200 steps per revolution
-ON	OFF	2 Microstep setting, 200x2 = 400 steps per revolution
-ON	ON	8 Microstep setting, 200x8 = 1600 steps per revolution (our default setting)
-OFF	ON	16 Microstep setting, 200x16 = 3200 steps per revolution
--
-Current Settings
-SW5	SW6	
-ON	ON	0.6 A, not enough for our CNC kit
-OFF	ON	1.2 A, recommended for our 7x7 and 7x12 models, using NEMA 17 steppers
-ON	OFF	1.5 A, recommended for our 12x12 model, using NEMA 23 steppers
-OFF	OFF	2.5 A, use this setting only if you need extra torque. In most cases, check your assembly to see whether any alignment problems are causing the extra friction that's requiring more torque from the motors.
--
-Ext./Int. Pulse
-SW7	-	
-OFF	-	TO REMAIN "OFF" FOR OUR PURPOSES
-
-
-- 
-Breakout Board Pin Key
-Pin No.
-1	Enable
-2	Motor 1 STEP
-3	Motor 1 DIR
-4	Motor 2 STEP
-5	Motor 2 DIR
-6	Motor 3 STEP
-7	Motor 3 DIR
-8	Motor 4 STEP
-9	Motor 4 DIR
-10	INPUT, can be used for E-stop and limit switches
-11	INPUT, can be used for X-axis homing
-12	INPUT, can be used for Y-axis homing
-13	INPUT, can be used for Z-axis homing
-14	INPUT, can be used for spindle on/off control
-15	INPUT, can be used for probing
-16	Motor 5 STEP
-17	Motor 5 DIR
+|     **Pin No.**   |  |         
+| ----------------------- | --------------------- |  
+|1|Enable|
+|2|Motor 1 STEP|
+|3|Motor 1 DIR|
+|4|Motor 2 STEP|
+|5|Motor 2 DIR|
+|6|Motor 3 STEP|
+|7|Motor 3 DIR|
+|8|Motor 4 STEP|
+|9|Motor 4 DIR|
+|10|INPUT, can be used for E-stop and limit switches|
+|11|INPUT, can be used for X-axis homing|
+|12|INPUT, can be used for Y-axis homing|
+|13|INPUT, can be used for Z-axis homing|
+|14|INPUT, can be used for spindle on/off control|
+|15|INPUT, can be used for probing|
+|16|Motor 5 STEP|
+|17|Motor 5 DIR|
 
 
-- 
-Preassembled Mach3 Assembled.jpg
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg)
 
 This is the assembled Mach3 control pack.
 
 
-- 
+
 Preassembled Mach3 Connected.jpg
 
 This is an example of the Mach3 control pack connected to a CNC machine and a computer.
