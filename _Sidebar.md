@@ -17,4 +17,5 @@
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
 * Tutorials and Projects
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
+  * [Foam Cutting] 
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
