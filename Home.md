@@ -2,22 +2,22 @@
 
 ### Table Of Content:
 * [Home (This Page)](https://github.com/zentoolworks/cnckits/wiki)
-* __PVC Frame CNC__ - (Zen Toolworks PVC Frame CNC Series)
-  * __7x7 or 7x12__ - (Desktop CNC with small foot print, perfect for small shop and classroom)
+* __PVC Frame CNC__ - *(Zen Toolworks PVC Frame CNC Series)*
+  * __7x7 or 7x12__ - *(Desktop CNC with small foot print, perfect for small shop and classroom)*
     * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/CNC-DIY-7x7-2008-Assembly-Instructions)
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/7x12-3D)
-  * __12x12__ - (Decent size for small project with stronger structure)
+  * __12x12__ - *(Decent size for small project with stronger structure)*
     * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-Regular-Lead-Screw-Assembly-Instruction)
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
-* __Aluminum Frame__ - (Zen Toolworks Metal Frame CNC Series)
-  * __7x7__ (Perfect for light metal milling and use with Router)
-  * __Custom Size__ (Please contact us with your requirement)
-* __Electronic Control__ - (Control Components for your CNC Machine)
+* __Aluminum Frame__ - *(Zen Toolworks Metal Frame CNC Series)*
+  * __7x7__ *(Perfect for light metal milling and use with Router)*
+  * __Custom Size__ *(Please contact us with your requirement)*
+* __Electronic Control__ - *(Control Components for your CNC Machine)*
   * [Arduino Grbl](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
-* __Spindle & Control__ - (Use and Control of Spindle Motor)
+* __Spindle & Control__ - *(Use and Control of Spindle Motor)*
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
-* __Tutorials and Projects__ - (Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)
+* __Tutorials and Projects__ - *(Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)*
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
 * __[Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)__
