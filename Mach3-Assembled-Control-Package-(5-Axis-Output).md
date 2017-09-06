@@ -1,72 +1,52 @@
-https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg
-### STEP 1 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg)
-
-STEP 1:
-These are the parts to the Mach3 control pack. (2 white plastic spacers, 2 smaller bolts, and 1 smaller nut not shown).
-
-
-This is the list of all the hardware that is used or installed into the CNC framework.
-
-|     Item Number    | Item |     Quantity     |
-| ----------------------- | --------------------- | ------------------| 
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-01.JPG)|P-01, Nema 23 Stepper Motor|3|
-
-
-
-
-
-
-Pre-Assembled Mach3 Breakout Control Instructions
 Thank you for purchasing our Mach3 control pack (and hopefully one of our machines)! Congratulations! Now, we will guide you step-by-step from opening your new purchase to machining your first project. 
 
-**NOTE: Typically steps 1-16 are performed by Zen Toolworks and the control pack is tested prior to shipment. If this is the case for you, please start at step 17.**
-- 
-Table of Contents:
+### NOTE: Typically steps 1-16 are performed by Zen Toolworks and the control pack is tested prior to shipment. If this is the case for you, please start at step 17.
+
+### Table of Contents:
 About this Product:
-Product features
-Control pack contents
-Other required parts
-Mach3 sample configuration file
-Stepper motor driver DIP settings
-Breakout board pin key
-The final assembly
+* Product features
+* Control pack contents
+* Other required parts
+* Mach3 sample configuration file
+* Stepper motor driver DIP settings
+* Breakout board pin key
+* The final assembly
 
 
 **Assembling the Control Pack:**
-Step 1: Stripping the drivers' power wires and color key
-Step 2: Connecting the drivers' power wires to the drivers
-Step 3: Color key for connecting the drivers-to-breakout-board wires to the drivers
-Step 4: Color key for connecting the drivers to the breakout board
-Step 5: Connecting the drivers to the breakout board
-Step 6: Attaching the breakout board to the plastic base
-Step 7: Positioning the drivers onto the plastic base
-Step 8: Fastening the drivers onto the plastic base
-Step 9: Fastening the power supply unit (PSU) to the plastic base
-Step 10: Color key for connecting the drivers' power wires to the PSU
-Step 11: The power supply cord with extra ports
-Step 12: The power supply cord with extra ports removed and stripped
-Step 13: Threading the power supply cord through the plastic cord
-Step 14: Connecting the power supply cord to the PSU
-Step 15: Attaching the E-stop button to the plastic cord
-Step 16: The correct PSU voltage setting
+* Step 1: Stripping the drivers' power wires and color key
+* Step 2: Connecting the drivers' power wires to the drivers
+* Step 3: Color key for connecting the drivers-to-breakout-board wires to the drivers
+* Step 4: Color key for connecting the drivers to the breakout board
+* Step 5: Connecting the drivers to the breakout board
+* Step 6: Attaching the breakout board to the plastic base
+* Step 7: Positioning the drivers onto the plastic base
+* Step 8: Fastening the drivers onto the plastic base
+* Step 9: Fastening the power supply unit (PSU) to the plastic base
+* Step 10: Color key for connecting the drivers' power wires to the PSU
+* Step 11: The power supply cord with extra ports
+* Step 12: The power supply cord with extra ports removed and stripped
+* Step 13: Threading the power supply cord through the plastic cord
+* Step 14: Connecting the power supply cord to the PSU
+* Step 15: Attaching the E-stop button to the plastic cord
+* Step 16: The correct PSU voltage setting
 **Connecting the Control Pack to the Machine:**
-Step 17: The grouped 6-wires and the lengths of 4-wires
-Step 18: Stripping the 6-wires and the 4-wires
-Step 19: Color key for soldering the 6-wires to the 4-wires
-Step 20: Covering the soldered joints
-Step 21: Color key for connecting the 4-wires to the drivers
-Step 22: Connecting the drivers to the motors
-Step 23: Connecting the control pack to a computer
+* Step 17: The grouped 6-wires and the lengths of 4-wires
+* Step 18: Stripping the 6-wires and the 4-wires
+* Step 19: Color key for soldering the 6-wires to the 4-wires
+* Step 20: Covering the soldered joints
+* Step 21: Color key for connecting the 4-wires to the drivers
+* Step 22: Connecting the drivers to the motors
+* Step 23: Connecting the control pack to a computer
 **Setting up the Mach3 Program:**
-Step 24: Starting up Mach3
-Step 25: Selecting or creating a profile
-Step 26: The Mach3 main page
-Step 27: Opening the Ports and Pins window
-Step 28: The Motor Output settings
-Step 29: The Input Signals settings
-Step 30: The E-stop settings
-Step 31: The Output Signals settings
+* Step 24: Starting up Mach3
+* Step 25: Selecting or creating a profile
+* Step 26: The Mach3 main page
+* Step 27: Opening the Ports and Pins window
+* Step 28: The Motor Output settings
+* Step 29: The Input Signals settings
+* Step 30: The E-stop settings
+* Step 31: The Output Signals settings
 
 
 
@@ -78,7 +58,7 @@ Step 31: The Output Signals settings
 * Uses USB for signal processing 5V power supply
 * Parallel port communication between the driver board and desktop computer
 
-- 
+
 **Control Pack Contents**
 Your control pack should include the following parts:
 * 1 x clear plastic base
@@ -146,9 +126,7 @@ You can downloard this file and put it in your Mach3 installation folder. Launch
 |**SW7**|-||
 |OFF|-| TO REMAIN "OFF" FOR OUR PURPOSES |
 
-**Breakout Board Pin Key** 
-|**Pin No.**|  |     |     
-| ----------------------- | --------------------- | --------------------- |
+
 
 
 |     **Pin No.**   |  |         
