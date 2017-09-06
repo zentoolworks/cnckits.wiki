@@ -4,14 +4,21 @@ This kit contains the necessary components to allow you to cut foam with a hot w
 
 
 https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_003.jpg
-## Parts
+
+#1. Foam Cutting Parts# 
 ### STEP 1 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_003.jpg)
 
 STEP 1:
-
-#01
 All included components.
+
+
+
+
+### STEP 2 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_004.jpg)
+
+STEP 2:
 #02
 Steel rods/arms to hold the wire.
 #03
