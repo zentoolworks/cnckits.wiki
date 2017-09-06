@@ -3,7 +3,7 @@ This page is under the construction ...
 This kit contains the necessary components to allow you to cut foam with a hot wire. The kit was designed with the ability to be adapted to an existing CNC machine or as a stand alone, stationary unit. This is an ideal addition for sculpting and crafting foam for a variety of hobbies and projects. As a standalone unit, this kit can be mounted to a table and give you the ability to cut foam manually by hand. It can also be adapted to your CNC machine for precision cutting and shaping. The variable voltage device allows you to easily control the heat of the wire depending on the application.
 
 
-https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_003.jpg
+
 
 #1. Foam Cutting Parts# 
 ### STEP 1 
@@ -19,22 +19,79 @@ All included components.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_004.jpg)
 
 STEP 2:
-#02
 Steel rods/arms to hold the wire.
-#03
+
+
+
+
+### STEP 3 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_005.jpg)
+
+STEP 3:
 Aluminum mounting adapters for the steel rods with single rubber washer.
-#01
+
+
+
+
+
+### STEP 4 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_006.jpg)
+
+STEP 4:
 Set screws for mounting adapters.
-#02
+
+
+
+
+### STEP 5 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_007.jpg)
+
+STEP 5:
 Non conductive nylon (M6)machine screws with nuts.
-#03
+
+
+
+
+### STEP 6 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_008.jpg)
+
+STEP 6:
 Foam cutting hot wire with crimp end connections.
-#01
+
+
+
+
+### STEP 7 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_009.jpg)
+
+STEP 7:
 Zip-ties for wire cleanup.
-#02
+
+
+
+
+### STEP 8 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_010.jpg)
+
+STEP 8:
 Alligator clip connections for powering the hot wire.
-#03
+
+
+
+
+### STEP 9 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_011.jpg)
+
+STEP 9:
 Connector springs to keep proper tension of hot wire.
+
+
+
+
+### STEP 10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_012.jpg)
+
+STEP 10:
 #01
 M6 machine screws (4), M6 flat washers (8), M6 lock washers (4), M6 nuts (2)
 #02
