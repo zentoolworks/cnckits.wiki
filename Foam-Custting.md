@@ -17,7 +17,7 @@ This kit contains the necessary components to allow you to cut foam with a hot w
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_013.jpg)|M6 machine screws (4), M6 flat washers (8), M6 lock washers (4), M6 nuts (2)|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_014.jpg)|M10 nuts(2), M10 washers(2)|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_015.jpg)|Included hex keys|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_016.jpg)|Variable voltage output controller. (To control the heat of the wire, and on/off)|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_015.jpg)|Variable voltage output controller. (To control the heat of the wire, and on/off)|
 
 
 ### Assembly Steps
