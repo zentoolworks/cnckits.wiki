@@ -80,8 +80,10 @@ Your control pack should include the following parts:
 2 smaller white plastic bolts (or 2 3/32" metal hex bolts)
 1 smaller white plastic nut (or 1 metal nut) 
 - 
-Preassembled Mach3 Disassembled.jpg
+### STEP 1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Preassembled_Mach3_Assembled.jpg)
 
+STEP 1:
 These are the parts to the Mach3 control pack. (2 white plastic spacers, 2 smaller bolts, and 1 smaller nut not shown).
 
 
