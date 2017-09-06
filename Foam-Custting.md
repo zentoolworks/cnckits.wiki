@@ -8,15 +8,14 @@ This kit contains the necessary components to allow you to cut foam with a hot w
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_004.jpg)|Steel rods/arms to hold the wire.|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_005.jpg)|Aluminum mounting adapters for the steel rods with single rubber washer.|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_006.jpg)|Set screws for mounting adapters.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_007.jpg)|Steel rods/arms to hold the wire.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_008.jpg)|Non conductive nylon (M6) machine screws with nuts.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_009.jpg)|Foam cutting hot wire with crimp end connections.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_010.jpg)|Zip-ties for wire cleanup.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_011.jpg)|Alligator clip connections for powering the hot wire.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_012.jpg)|Connector springs to keep proper tension of hot wire.|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_013.jpg)|M6 machine screws (4), M6 flat washers (8), M6 lock washers (4), M6 nuts (2)|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_014.jpg)|M10 nuts(2), M10 washers(2)|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_015.jpg)|Included hex keys|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_007.jpg)|Non conductive nylon (M6) machine screws with nuts.|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_008.jpg)|Foam cutting hot wire with crimp end connections.|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_009.jpg)|Zip-ties for wire cleanup.|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_010.jpg)|Alligator clip connections for powering the hot wire.|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_011.jpg)|Connector springs to keep proper tension of hot wire.|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_012.jpg)|M6 machine screws (4), M6 flat washers (8), M6 lock washers (4), M6 nuts (2)|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_013.jpg)|M10 nuts(2), M10 washers(2)|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_014.jpg)|Included hex keys|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Hot_Wire_Foam_Cutter_015.jpg)|Variable voltage output controller. (To control the heat of the wire, and on/off)|
 
 
