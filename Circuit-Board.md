@@ -1,5 +1,9 @@
-https://github.com/zentoolworks/cnckits/blob/master/doc/images/image00.png
 
+### STEP 1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/image00.png)
+
+STEP 1:
+First, we will prepare the side of the Gantry. Begin with parts #19, 17, and two bearings.
 
 
 
