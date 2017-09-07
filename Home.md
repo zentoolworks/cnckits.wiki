@@ -18,6 +18,7 @@
   * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
 * __Spindle & Control__ - *(Use and Control of Spindle Motor)*
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
+  * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
 * __Tutorials and Projects__ - *(Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)*
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
 * __[Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)__
