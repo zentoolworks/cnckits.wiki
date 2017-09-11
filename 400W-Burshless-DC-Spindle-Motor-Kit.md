@@ -2,7 +2,7 @@
 | ----------------------- | --------------------- | ------------------| 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h01.JPG)|#16|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2003.jpg)|Arcylic Board|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|Spindle Holder (Top)|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2005.jpg)|Spindle Holder (Top)|2|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2004.jpg)|Spindle Holder (Bottom)|2|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|Control Box|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2002.jpg)|Brushless Spindle|1|
