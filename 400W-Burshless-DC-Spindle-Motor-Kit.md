@@ -7,7 +7,7 @@
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|Control Box|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2002.jpg)|Brushless Spindle|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|48V Power Supply|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 x 12 Nut|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2010.jpg)|M4 x 12 Nut|2|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 x 30|4|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 Nut|6|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 Washer|8|
