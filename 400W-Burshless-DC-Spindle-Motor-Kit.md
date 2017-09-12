@@ -30,3 +30,12 @@ Clear any debris or fray from the surface of the bearing blocks. We want the bea
 
 STEP 02:
 Prepare 1x Acrylic board, 1 #16, 2x Spindle Holder (Bottom), 4x M4x30, 4x M4 Nut and 8x M4 Washer for assembly.  Place two washers on each of the four bolts. 
+
+
+
+
+### STEP 02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2009.jpg)
+
+STEP 02:
+Prepare 2x M4x12, 2x M4 Nut and Spindle Control. Tighten it up.
