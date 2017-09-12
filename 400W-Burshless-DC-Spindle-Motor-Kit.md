@@ -9,7 +9,7 @@
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2020.jpg)|48V Power Supply|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2024.jpg)|M4 x 12 |2|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2021.jpg)|M4 x 30|4|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2023.jpg)|M4 Nut|8|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2023.jpg)|M4 Nut|6|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2022.jpg)|M4 Washer|8|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2018.jpg)|M6 x 40|4|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2019.jpg)|M6 Nut|4|
