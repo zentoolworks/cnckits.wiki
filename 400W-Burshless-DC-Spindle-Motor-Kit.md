@@ -39,3 +39,12 @@ Prepare 1x Acrylic board, 1 #16, 2x Spindle Holder (Bottom), 4x M4x30, 4x M4 Nut
 
 STEP 02:
 Prepare 2x M4x12, 2x M4 Nut and Spindle Control. Tighten it up.
+
+
+
+
+### STEP 02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2012.jpg)
+
+STEP 02:
+Wire up spindle control socket.
