@@ -71,7 +71,7 @@ Be sure to verify that the voltage selector switch located on the side of the sp
 
 
 ### STEP 02 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2015.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2016.jpg)
 
 STEP 02:
 Prepare 4x M6x40 and 4x M6 Nut.  Tighten up the spindle holder (top).
@@ -83,4 +83,4 @@ Prepare 4x M6x40 and 4x M6 Nut.  Tighten up the spindle holder (top).
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2015.jpg)
 
 STEP 02:
-Be sure to verify that the voltage selector switch located on the side of the spindle power supply is set to the 115v setting for the United States
+Assembled.
