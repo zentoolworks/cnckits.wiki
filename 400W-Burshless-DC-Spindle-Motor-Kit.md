@@ -20,10 +20,10 @@
 
 
 ### STEP 01 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/1212_2010_Step-02.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2009.jpg)
 
 STEP 01:
-Clear any debris or fray from the surface of the bearing blocks. We want the bearing to go in as straight as an arrow so it needs to be cleaned for a flat alignment.
+Prepare 1x #16, 1x Acrylic board, 4x M4x30, 8x M4 Nut, 4x M4 Washer for assembly.  Place two washers on each of the four bolts.
 
 
 
