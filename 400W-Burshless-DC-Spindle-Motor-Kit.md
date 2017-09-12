@@ -84,3 +84,12 @@ Prepare 4x M6x40 and 4x M6 Nut.  Tighten up the spindle holder (top).
 
 STEP 02:
 Assembled.
+
+
+
+
+### STEP 02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2017.jpg)
+
+STEP 02:
+Completely Assembled.
