@@ -48,3 +48,12 @@ Prepare 2x M4x12, 2x M4 Nut and Spindle Control. Tighten it up.
 
 STEP 02:
 Wire up spindle control socket.
+
+
+
+
+### STEP 02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2013.jpg)
+
+STEP 02:
+Wire up Power Supply.
