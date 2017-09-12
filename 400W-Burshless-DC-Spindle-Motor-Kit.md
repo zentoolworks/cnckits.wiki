@@ -11,8 +11,8 @@
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2016.jpg)|M4 x 30|4|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 Nut|6|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M4 Washer|8|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2016.jpg)|M6 x 40|4|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2001.jpg)|M6 Nut|4|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2018.jpg)|M6 x 40|4|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2019.jpg)|M6 Nut|4|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2008.jpg)|10MM Wrench|1|
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Brushless%2007.jpg)|12MM Wrench|1|
 
