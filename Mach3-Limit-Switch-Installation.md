@@ -20,6 +20,8 @@ How to Install Limit Switches and E-stop Button
 
 
 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/373px-Arduino_Limit_005.jpg)
+
 
 
 
