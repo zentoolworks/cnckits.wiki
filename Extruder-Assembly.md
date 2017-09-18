@@ -58,18 +58,15 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_12.JPG)
 
 
-**M4 Board Mount Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_13.JPG)
-
 
 **M3 Crimp Gear Set Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_14.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_13.JPG)
 
 
 
 
 **Extruder Stepper Motor**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_15.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_14.JPG)
 
 
 
