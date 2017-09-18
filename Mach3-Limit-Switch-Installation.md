@@ -12,6 +12,7 @@ Installing the Limit Switches and E-stop Button
 * Step 6: Connecting the homing switches to the breakout board
 * Step 7: Connecting the limit switches and E-stop button to the breakout board
 * Step 8: Wiring the switches
+
 Note: Continuing after triggering a limit switch
 
 
