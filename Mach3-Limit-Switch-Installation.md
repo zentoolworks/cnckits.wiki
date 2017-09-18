@@ -1,4 +1,3 @@
-Mach3 Limit Switch Installation Instructions
 After installing your Mach3 controls and setting up your machine, you can also install limit switches to stop the machine from moving past its limits, and/or an emergency stop button to immediately shut off power to the machine.
 - 
 Table of Contents:
@@ -15,9 +14,6 @@ Note: Continuing after triggering a limit switch
 
 
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_Limit_E-stop_008.jpg)
-
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_003.jpg)
 - 
 How to Install Limit Switches and E-stop Button
 ## STEP Y-01 
