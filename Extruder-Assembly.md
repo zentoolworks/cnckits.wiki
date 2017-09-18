@@ -4,115 +4,115 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.JPG)
 
 
-Extruder Mount Board
+**Extruder Mount Board**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_02.JPG)
 
 
-Extruder Main Body
+**Extruder Main Body**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_03.JPG)
 
 
-Extruder Motor Side
+**Extruder Motor Side**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_04.JPG)
 
 
-Crimp Bearing Door
+**Crimp Bearing Door**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_05.JPG)
 
 
-Extruder Clamp Side
+**Extruder Clamp Side**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_06.JPG)
 
 
-Stepper Motor Wiring Harness
+**Stepper Motor Wiring Harness**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_07.JPG)
 
 
-Stepper Motor Connector
+**Stepper Motor Connector**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_08.JPG)
 
 
-Crimp Gear
+**Crimp Gear**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_09.JPG)
 
 
-Extruder Gear
+**Extruder Gear**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_10.JPG)
 
 
-Thumb Screw
+**Thumb Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_11.JPG)
 
 
-M4 Thumb Screw
+**M4 Thumb Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_12.JPG)
 
 
-Door Spring
+**Door Spring**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_13.JPG)
 
 
-Spring
+**Spring**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_14.JPG)
 
 
-Bearing Center Pin
+**Bearing Center Pin**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_15.JPG)
 
 
-Ball Bearing Center Pin
+**Ball Bearing Center Pin**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_16.JPG)
 
 
-Crimp Bearing
+**Crimp Bearing**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_17.JPG)
 
 
-Ball Bearing
+**Ball Bearing**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_18.JPG)
 
 
-M4 Dowel Nuts
+**M4 Dowel Nuts**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_19.JPG)
 
 
-Cross Dowel Nut M4
+**Cross Dowel Nut M4**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_20.JPG)
 
 
-M3 Stepper Mount Screws
+**M3 Stepper Mount Screws**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_21.JPG)
 
 
-M3 Motor Mount Screw
+**M3 Motor Mount Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_22.JPG)
 
 
-M4 Mounting Plate Screws
+**M4 Mounting Plate Screws**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_23.JPG)
 
 
-M4 Board Mount Screw
+**M4 Board Mount Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_24.JPG)
 
 
-M3 Crimp Gear Set Screw
+**M3 Crimp Gear Set Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_25.JPG)
 
 
-M3 Gear Set Screw
+**M3 Gear Set Screw**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_26.JPG)
 
 
-Extruder Stepper Motor
+**Extruder Stepper Motor**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_27.JPG)
 
 
-Extruder Stepper Motor
+**Extruder Stepper Motor**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_28.JPG)
 
 
-ZTW Extruder Assembly
+# ZTW Extruder Assembly
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_29.JPG)
 
