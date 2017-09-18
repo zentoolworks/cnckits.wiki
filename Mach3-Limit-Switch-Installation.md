@@ -24,7 +24,7 @@ How to Install Limit Switches and E-stop Button
 
 
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/120px-EXT_ASSEM_01.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.jpg
 STEP Y-02:
 Here is a close up photo of the parts. 
 
