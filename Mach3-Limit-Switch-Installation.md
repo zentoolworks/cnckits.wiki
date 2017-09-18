@@ -12,20 +12,12 @@ Installing the Limit Switches and E-stop Button
 * Step 6: Connecting the homing switches to the breakout board
 * Step 7: Connecting the limit switches and E-stop button to the breakout board
 * Step 8: Wiring the switches
-Step 1: The overall setup
-Step 2: X-axis switches locations
-Step 3: Y-axis switches locations
-Step 4: Z-axis switches locations
-Step 5: Tripping the Z-axis switches
-Step 6: Connecting the homing switches to the breakout board
-Step 7: Connecting the limit switches and E-stop button to the breakout board
-Step 8: Wiring the switches
 Note: Continuing after triggering a limit switch
 
 
 
 
-**How to Install Limit Switches and E-stop Button**
+### How to Install Limit Switches and E-stop Button
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_001.jpg)
 
