@@ -1,7 +1,4 @@
-ZTW Extruder Assembly
-ZTW Extruder Parts
-
-
+## ZTW Extruder Parts
 
 Extruder Mount Plate
 Extruder Mount Board
@@ -49,7 +46,12 @@ Extruder Stepper Motor
 
 
 ZTW Extruder Assembly
+## STEP Y-01 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-01.jpg)
 
+STEP Y-01:
+* First of all, let's lay out all parts for the Y Axis. 
+* Front and side frame, slide support frames, lead screw, guide rods, linear ball bearings and screws. 
 
 Slide crimp bearing into the bearing slot in the crimp door
 EXT ASSEM 15.JPG
