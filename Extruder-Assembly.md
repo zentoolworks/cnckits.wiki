@@ -1,7 +1,7 @@
 ## ZTW Extruder Parts
 
 Extruder Mount Plate
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-01.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.jpg)
 Extruder Mount Board
 
 Extruder Main Body
