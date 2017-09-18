@@ -15,7 +15,11 @@ Note: Continuing after triggering a limit switch
 
 - 
 How to Install Limit Switches and E-stop Button
+## STEP Y-02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
 
+STEP Y-02:
+Here is a close up photo of the parts. 
 
 - 
 Arduino Limit 001.jpg
