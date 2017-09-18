@@ -73,7 +73,7 @@
 
 # ZTW Extruder Assembly
 ## STEP Y-01 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_17.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_15.JPG)
 
 STEP Y-01:
 Slide crimp bearing into the bearing slot in the crimp door
@@ -83,7 +83,7 @@ Slide crimp bearing into the bearing slot in the crimp door
 
 
 ## STEP Y-02 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_30.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_16.JPG)
 
 STEP Y-02:
 Align bearing with bearing pin holes, and insert bearing pin
@@ -93,7 +93,7 @@ Align bearing with bearing pin holes, and insert bearing pin
 
 
 ## STEP Y-03 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_31.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_17.JPG)
 
 STEP Y-03:
 Press the pin through the bearing till flush with the door
@@ -103,7 +103,7 @@ Press the pin through the bearing till flush with the door
 
 
 ## STEP Y-04 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_32.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_18.JPG)
 
 STEP Y-04:
 Slide crimp gear onto motor shaft, aligning set screw with flat on the shaft
@@ -113,7 +113,7 @@ Slide crimp gear onto motor shaft, aligning set screw with flat on the shaft
 
 
 ## STEP Y-05 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_33.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_19.JPG)
 
 STEP Y-05:
 Tighten set screw
@@ -123,7 +123,7 @@ Tighten set screw
 
 
 ## STEP Y-06 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_34.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_20.JPG)
 
 STEP Y-06:
 Using 2, M3 screws, mount extruder body to the stepper motor
@@ -133,7 +133,7 @@ Using 2, M3 screws, mount extruder body to the stepper motor
 
 
 ## STEP Y-07 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_20.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_21.JPG)
 
 STEP Y-07:
 Insert crimp door into slot on main body. Fasten with 3rd M3 Screw.
@@ -144,7 +144,7 @@ DO NOT OVER TIGHTEN...!!
 
 
 ## STEP Y-08 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_21.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_22.JPG)
 
 STEP Y-08:
 Insert a M4 dowel nut into the special hole in main body
@@ -154,7 +154,7 @@ Insert a M4 dowel nut into the special hole in main body
 
 
 ## STEP Y-09 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_22.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_23.JPG)
 
 STEP Y-09:
 Slide Thumb screw spring onto the thumb screw
@@ -164,7 +164,7 @@ Slide Thumb screw spring onto the thumb screw
 
 
 ## STEP Y-10 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_23.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_24.JPG)
 
 STEP Y-10:
 Align dowel nut with the thumb screw
@@ -174,7 +174,7 @@ Align dowel nut with the thumb screw
 
 
 ## STEP Y-11 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_24.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_25.JPG)
 
 STEP Y-11:
 Inset last two dowel nuts onto the special holes in main body, and align for M4 mounting screws
@@ -184,7 +184,7 @@ Inset last two dowel nuts onto the special holes in main body, and align for M4 
 
 
 ## STEP Y-12
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_25.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_26.JPG)
 
 STEP Y-12:
 Using the M4 screws, mount the completed assembly to the mounting back plate
@@ -194,7 +194,7 @@ Using the M4 screws, mount the completed assembly to the mounting back plate
 
 
 ## STEP Y-13
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_26.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_27.JPG)
 
 STEP Y-13:
 Completed Assembly
@@ -204,7 +204,7 @@ Completed Assembly
 
 
 ## STEP Y-14
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_27.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_28.JPG)
 
 STEP Y-14:
 Wiring Harness attached to stepper motor
@@ -214,7 +214,7 @@ Wiring Harness attached to stepper motor
 
 
 ## STEP Y-15
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_28.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_29.JPG)
 
 STEP Y-15:
 To load filament,remove Crimp Door Thumb Screw and swing door open
