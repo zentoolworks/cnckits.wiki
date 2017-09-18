@@ -12,101 +12,72 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_03.JPG)
 
 
-**Extruder Clamp Side**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_06.JPG)
-
 
 **Stepper Motor Wiring Harness**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_07.JPG)
-
-
-**Stepper Motor Connector**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_08.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_04.JPG)
 
 
 **Crimp Gear**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_09.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_05.JPG)
 
-
-**Extruder Gear**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_10.JPG)
 
 
 **Thumb Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_11.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_06.JPG)
 
 
 **M4 Thumb Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_12.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_07.JPG)
 
 
 **Door Spring**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_13.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_08.JPG)
 
-
-**Spring**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_14.JPG)
 
 
 **Bearing Center Pin**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_15.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_09.JPG)
 
-
-**Ball Bearing Center Pin**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_16.JPG)
 
 
 **Crimp Bearing**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_17.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_10.JPG)
 
 
-**Ball Bearing**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_18.JPG)
 
 
 **M4 Dowel Nuts**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_19.JPG)
-
-
-**Cross Dowel Nut M4**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_20.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_11.JPG)
 
 
 **M3 Stepper Mount Screws**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_21.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_12.JPG)
 
-
-**M3 Motor Mount Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_22.JPG)
 
 
 **M4 Mounting Plate Screws**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_23.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_13.JPG)
 
 
 **M4 Board Mount Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_24.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_14.JPG)
 
 
 **M3 Crimp Gear Set Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_25.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_15.JPG)
 
 
-**M3 Gear Set Screw**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_26.JPG)
-
-
-**Extruder Stepper Motor**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_27.JPG)
 
 
 **Extruder Stepper Motor**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_28.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_16.JPG)
+
+
 
 
 # ZTW Extruder Assembly
 ## STEP Y-01 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_29.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_17.JPG)
 
 STEP Y-01:
 Slide crimp bearing into the bearing slot in the crimp door
