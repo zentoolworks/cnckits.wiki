@@ -4,7 +4,7 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.JPG)
 
 
-**Extruder Mount Board**
+**Extruder Main Body**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_02.JPG)
 
 
