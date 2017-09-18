@@ -1,7 +1,7 @@
 ## ZTW Extruder Parts
 
 Extruder Mount Plate
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.JPG)
 
 
 Extruder Mount Board
