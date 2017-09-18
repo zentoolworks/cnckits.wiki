@@ -16,6 +16,9 @@ Note: Continuing after triggering a limit switch
 - 
 How to Install Limit Switches and E-stop Button
 ## STEP Y-02 
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_Limit_E-stop_008.jpg)
+
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_003.jpg)
 
 
