@@ -1,0 +1,137 @@
+Hardware Install Instruction
+
+This kit contains the necessary components to allow you to cut foam with a hot wire. The kit was designed with the ability to be adapted to an existing CNC machine or as a stand alone, stationary unit. This is an ideal addition for sculpting and crafting foam for a variety of hobbies and projects. As a standalone unit, this kit can be mounted to a table and give you the ability to cut foam manually by hand. It can also be adapted to your CNC machine for precision cutting and shaping. The variable voltage device allows you to easily control the heat of the wire depending on the application.
+#01
+All included components.
+#02
+Steel rods/arms to hold the wire.
+#03
+Aluminum mounting adapters for the steel rods with single rubber washer.
+#01
+Set screws for mounting adapters.
+#02
+Non conductive nylon (M6)machine screws with nuts.
+#03
+Foam cutting hot wire with crimp end connections.
+#01
+Zip-ties for wire cleanup.
+#02
+Alligator clip connections for powering the hot wire.
+#03
+Connector springs to keep proper tension of hot wire.
+#01
+M6 machine screws (4), M6 flat washers (8), M6 lock washers (4), M6 nuts (2)
+#02
+M10 nuts(2), M10 washers(2)
+#03
+Included hex keys
+#01
+Variable voltage output controller. (To control the heat of the wire, and on/off)
+#02
+We will first begin by attaching the nylon machine screws and nuts to the springs.
+#03
+Thread one of the nuts onto the machine screw about ¾ of the way on.
+#01
+Now slide the end of the spring over the machine screw all the way to the nut.
+#02
+Next, we will thread on the second nut, sandwiching the spring between the two nuts.
+#03
+This is now what both springs should look like.
+#01
+Now we will attach the springs to the steel rods by threading the nylon machine screws into the end of each rod.
+#02
+There is a threaded hole on one end of each steel rod. Threading the nylon machine screws into the steel rods.
+#03
+Completed.
+#01
+Now lets prepare the mounting adapters by starting the set screw into the threaded hole on the side as shown. Don’t tighten it just yet, just get it started.
+#02
+Now slide the steel rods into the mounting adapters.
+#03
+Slide them in about 1” past the threads like shown. This distance will be fine tuned later on.
+#01
+Now tighten up those set screws with the hex key. (just snug for now)
+#02
+Both rods are ready.
+#03
+Now we will straighten out our wire.
+#01
+Begin by cutting off the heavily kinked end (about 3-5”)
+#02
+Now wrap the wire around the rod. With one hand, pinch the wire tight against the rod and with the other hand, pull the wire slowly. Keep good tension in the wire during this process in order to straighten out the wire as best as possible. You may need to do this more than once to get all the kinks out.
+#03
+Second time around.
+#01
+We are now ready to install the crimp end connectors. Parts: Crimp end connectors (2),
+          Wire (cut approx. 1-2 inch longer than needed length,),
+         Ceramic cone (1) 
+#034
+To attach the wire to the crimp end connector, begin by feeding the wire through from the bottom of the connector. Feed through about 2-3” to start with.
+#035
+Now, loop the short end of the wire around the base of the connector and feed it back down through the crimp section.
+#036
+Pull on both the long and short end of the wire until there is no slack left in the “loop” that was created.
+#037
+There should now be only about ½” of the short end sticking through.
+#038
+Crimp down on the crimp section with a pair of pliers. Make sure to get a good, tight connection.
+#039
+Completed.
+#040
+Next, feed the end of the wire through the ceramic cone as shown. This step is only necessary when you want to make a stationary unit. Otherwise, you can skip this step.
+#041
+Next, attach the other crimp connector to the other end following the same steps as before.
+#045
+Crimp the connector just as before.
+#046
+Now, you can attach the wire connector to the spring so that the cone covers the crimp connector like shown.
+#047
+Attach the other side of the wire to the other spring. Some adjustment may now be necessary in the positioning of the steel rods in order to put some tension in the wire.
+#045
+Connect the negative alligator clip to one of the end connectors like shown.
+#046
+Connect the positive to the other.
+#047
+Now, cut the plug off the opposite end of the alligator connecting wire.
+#045
+Separate and strip the insulation from the ends of the red and the black wires.
+#046
+'We are now ready to connect the alligator connecting wires to the variable voltage output board.
+#047
+Insert the one wire into the “M1” terminal and tighten down the set screw.
+#045
+'Insert the second wire into the “M2” terminal and tighten the set screw.
+#046
+Now, prepare your 12V power supply by stripping the insulation to expose about ¼” of the black wire and the red wire.
+#047
+Insert the red wire (positive output) into the (+) terminal and tighten down the set screw.
+#045
+Now, insert the black (negative) wire into the (-) terminal and tighten down the set screw.
+#046
+Be sure the switch is in the OFF(center) position.
+#047
+Be sure the potentiometer is turned to the farthest counter-clockwise position. We want to start with 0 volt when we turn the power on.
+#045
+Connect the power supply to the AC plug.
+#046
+Be sure the power supply is set at 12V.
+#047
+Plug the power supply into your wall outlet.
+#045
+You can now flip the switch to either of the ON positions.
+#046
+Turning the potentiometer in the clockwise direction will increase the voltage output and therefore increase the temperature of your cutting wire. This temperature will need to be adjusted depending on you feed rate and the type of foam you are using. Meantime, test the temperature by cutting a foam, until the wire can cut through the foam with reasonable feed rate.
+#047
+Here is a sample test cut, manually feeding foam into the wire.
+#045
+'
+#046
+Here is one option of mounting this kit to your ZTW CNC 7x7 machine. The base (Y Axis) will be fixed faced down, and the gantry (X Axis) will be faced backward. In this case, only Y(base) and X(gantry) movements are used.
+#047
+Adapters plates such as these can be easily made using the material of your choice to fix the aluminum adapter blocks in place. We utilized the existing spindle adapter plate and holes.
+#045
+As you can see here, the Y-axis cutting table has been flipped and bolted to the wood board underneath it.
+#046
+'
+#072
+'
