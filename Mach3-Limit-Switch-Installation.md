@@ -17,8 +17,8 @@ Note: Continuing after triggering a limit switch
 
 
 
-### How to Install Limit Switches and E-stop Button
-## STEP Y-01 
+## How to Install Limit Switches and E-stop Button
+### STEP Y-01 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_001.jpg)
 
 
@@ -29,7 +29,7 @@ You will need to install 6 limit switches on your machine, 2 switches for each a
 
 
 
-## STEP Y-02 
+### STEP Y-02 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_002.jpg)
 
 
@@ -40,7 +40,7 @@ The X-axis switches should be installed so that the bearing on the lever will co
 
 
 
-## STEP Y-03 
+### STEP Y-03 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_003_new.jpg)
 
 
@@ -51,7 +51,7 @@ The same principle applies for the Y-axis switches, which should be installed so
 
 
 
-## STEP Y-04 
+### STEP Y-04 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_004.jpg)
 
 
@@ -62,7 +62,7 @@ STEP Y-04:
 
 
 
-## STEP Y-05 
+### STEP Y-05 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_005.jpg)
 
 
@@ -73,7 +73,7 @@ For the Z-axis switches, you will have to add tabs to be able to press the switc
 
 
 
-## STEP Y-06 
+### STEP Y-06 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_Home_Switch_Wiring.jpg)
 
 
@@ -84,7 +84,7 @@ Connect your three homing switches to their respective ports on the breakout boa
 
 
 
-## STEP Y-07 
+### STEP Y-07 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_Limit_Switch_and_E-stop_Wiring.jpg)
 
 
@@ -95,7 +95,7 @@ Connect all three limit switches to the two ports as in the photo, positive wire
 
 
 
-## STEP Y-08
+### STEP Y-08
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_Limit_E-stop_008.jpg)
 
 
@@ -108,7 +108,7 @@ Make sure that all your wires are not in the way of any moving parts on your mac
 
 
 
-## STEP Y-09 
+### STEP Y-09 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_limit_triggered.jpg)
 
 
