@@ -8,16 +8,8 @@
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_02.JPG)
 
 
-**Extruder Main Body**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_03.JPG)
-
-
-**Extruder Motor Side**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_04.JPG)
-
-
 **Crimp Bearing Door**
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_05.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_03.JPG)
 
 
 **Extruder Clamp Side**
