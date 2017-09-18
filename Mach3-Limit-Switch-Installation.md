@@ -3,7 +3,15 @@ After installing your Mach3 controls and setting up your machine, you can also i
 
 
 ## Table of Contents:
-Installling the Limit Switches and E-stop Button
+Installing the Limit Switches and E-stop Button
+* Step 1: The Overall Setup
+* Step 2: X-axis switches locations
+* Step 3: Y-axis switches locations
+* Step 4: Z-axis switches locations
+* Step 5: Tripping the Z-axis switches
+* Step 6: Connecting the homing switches to the breakout board
+* Step 7: Connecting the limit switches and E-stop button to the breakout board
+* Step 8: Wiring the switches
 Step 1: The overall setup
 Step 2: X-axis switches locations
 Step 3: Y-axis switches locations
