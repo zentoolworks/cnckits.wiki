@@ -8,8 +8,11 @@ General Information
 (some details may not apply to the new Shinano motor. Please double check where you can and let us know if you see anything in error)
 
 Model #	: 42BYGH47-401A (Single Shaft)
+
 Step Angle	: 1.8°
+
 Voltage	: 2.8VDC
+
 Amperage	: 1.68A
 Phase Resistance	: 1.65Ω(ohms)
 Imductance	: 2.8mH
