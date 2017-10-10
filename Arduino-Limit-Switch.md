@@ -24,7 +24,7 @@ Step 5: How the whole assembly looks when the E-stop is engaged
 
 - 
 How to Install Limit Switches
-
+Arduino_Limit_001.jpg
 
 - 
 Arduino Limit 001.jpg
