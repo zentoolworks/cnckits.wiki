@@ -1,4 +1,9 @@
-## ZTW Extruder Parts
+## Making Makita RT0700C Mount
+
+If you already have Zen Toolworks CNC machine up and running, it is very easy to create
+mounts for other type of spindles. Here is an example, mount frame for Makita RT0700C
+router(Palm trim router).
+
 
 **Extruder Mount Plate**
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/EXT_ASSEM_01.JPG)
