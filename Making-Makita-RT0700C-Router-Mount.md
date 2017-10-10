@@ -8,6 +8,7 @@ router(Palm trim router).
 
 STEP Y-01:
 Create the mount shape in CAM software, here we are using VCarvePro. 
+
 Makita_00A:
 After the router being installed on the Z Axis.
 
@@ -20,6 +21,7 @@ After the router being installed on the Z Axis.
 
 STEP Y-02:
 Select tool dimension. Here we choose 1/8 end mill. 
+
 Makita_00A:
 A closeup look. 
 
