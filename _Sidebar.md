@@ -17,7 +17,7 @@
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
 * Limit Switch Installation
-  * [Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Mach3-Limit-Switch-Installation)
+  * [Mach3 Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Mach3-Limit-Switch-Installation)
 * Extruder Assembly
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
