@@ -8,15 +8,14 @@
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/7x12-3D)
   * __12x12__ - *(Decent size for small project with stronger structure)*
     * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-Regular-Lead-Screw-Assembly-Instruction)
-    * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
-    * [3D F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
+    * [(3D) F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
 * __Aluminum Frame__ - *(Zen Toolworks Metal Frame CNC Series)*
   * __7x7__ *(Perfect for light metal milling and use with Router)*
   * __Custom Size__ *(Please contact us with your requirement)*
 * __Electronic Control__ - *(Control Components for your CNC Machine)*
-  * [Arduino Grbl](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
-  * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
-  * [Mach3](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
+  * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
+  * [Mach3 Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
+  * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
 * __Spindle & Control__ - *(Use and Control of Spindle Motor)*
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
