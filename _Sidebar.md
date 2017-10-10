@@ -16,6 +16,8 @@
 * Spindle & Control
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
+* Limit Switch
+  * [Limit Switch] (https://github.com/zentoolworks/cnckits/wiki/Mach3-Limit-Switch-Installation)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Hot-Wire-Foam-Cutter/_edit)
