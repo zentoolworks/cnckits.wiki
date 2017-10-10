@@ -1,4 +1,4 @@
-The Nema17 Stepper motor is sold as part of the Zen Toolworks CNC DIY 7x7" kits
+The Nema17 Stepper motor is sold as part of the Zen Toolworks CNC DIY 7x7 and 7x12 kits
 
 (Jan 01, 2012) Notice: We have started using the new Shinano Nema 17 motor...
 The Shinano NEMA 17 (all Zen 7" Models)
@@ -24,7 +24,7 @@ GREEN - Phase B
 BLACK - Phase B Return
 
 Technical Details
-
+Nema17_42BYGH47-401A_Specs
 Technical details apply to the Single Shaft 42BYGH47-401
 Image Source: (Unknown)
 External Links
