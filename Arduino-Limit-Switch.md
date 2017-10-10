@@ -31,7 +31,7 @@ Arduino_Limit_001.jpg
 
 
 ### STEP Y-01 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino Limit 001.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_001.jpg)
 
 
 STEP Y-01:
