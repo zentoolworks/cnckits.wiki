@@ -8,14 +8,14 @@ General Information
 (some details may not apply to the new Shinano motor. Please double check where you can and let us know if you see anything in error)
 
 
-|     Item Number    | Item |     Quantity     |
+|     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_P-01.JPG)|P-01, Nema 23 Stepper Motor|3|
 
 
-|     Item Number    | Item |     Quantity     |
+|     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
-|![](Model#)|SST43D2121|SST59D321|
+|Model#|SST43D2121|SST59D321|
 |![](Shaft)|Double|Double|
 |![](Step Angle/°)|1.8|1.8|
 |![](Voltage/V)|4.0|3.4|
