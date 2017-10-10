@@ -12,7 +12,7 @@
 * __Aluminum Frame__ - *(Zen Toolworks Metal Frame CNC Series)*
   * __7x7__ *(Perfect for light metal milling and use with Router)*
   * __Custom Size__ *(Please contact us with your requirement)*
-* __Electronic Control__ - *(Control Components for your CNC Machine)*
+* Electronic Control *(Control Components for your CNC Machine)*
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
@@ -26,7 +26,7 @@
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 * E-Stop
   * [E-Stop](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
-* Tutorials and Projects__ - *(Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)
+* Tutorials and Projects*(Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)*
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Foam-Cutting)
 * Router Adapter
