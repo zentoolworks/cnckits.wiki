@@ -10,7 +10,7 @@
   * 7x7
   * Custom Size
 * Electronic Control
-  * [Arduino Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
+  * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
 * Spindle & Control
