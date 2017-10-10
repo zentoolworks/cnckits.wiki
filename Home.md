@@ -9,6 +9,7 @@
   * __12x12__ - *(Decent size for small project with stronger structure)*
     * [Regular Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-Regular-Lead-Screw-Assembly-Instruction)
     * [F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
+    * [3D F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D)
 * __Aluminum Frame__ - *(Zen Toolworks Metal Frame CNC Series)*
   * __7x7__ *(Perfect for light metal milling and use with Router)*
   * __Custom Size__ *(Please contact us with your requirement)*
