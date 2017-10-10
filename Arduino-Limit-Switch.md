@@ -132,8 +132,8 @@ Now that the switches have been installed, you will need to configure your Ardui
 
 
 ### STEP Y-10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_0102.jpg)
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_011.jpg)
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_012.jpg)
 
 STEP Y-10:
 When your limit switch has been engaged, you will need to reset it by pressing the brown RESET button on your Arduino before you can move the spindle again.
