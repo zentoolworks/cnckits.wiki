@@ -23,10 +23,15 @@ BLUE - Phase A Return
 GREEN - Phase B
 BLACK - Phase B Return
 
-Technical Details
-Nema17_42BYGH47-401A_Specs
-Technical details apply to the Single Shaft 42BYGH47-401
-Image Source: (Unknown)
+
+### Technical Details
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17_42BYGH47-401A_Specs.JPG)
+
+Technical Details apply to the Single Shaft 42BYGH47-401
+
+
+
+
 External Links
 
 www.aliexpress.com - Ali Express Wholesalers is the only website found referencing this particular model #.
