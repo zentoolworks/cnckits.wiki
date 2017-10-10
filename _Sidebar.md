@@ -21,6 +21,8 @@
   * [Arduino Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * Extruder Assembly
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
+* E-Stop
+  * [E-Stop](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Foam-Cutting)
