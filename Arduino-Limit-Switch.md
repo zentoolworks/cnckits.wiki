@@ -53,7 +53,7 @@ The X-axis switches should be installed so that the bearing on the lever will co
 
 
 ### STEP Y-03 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_003.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_003_new.jpg)
 
 
 STEP Y-03:
