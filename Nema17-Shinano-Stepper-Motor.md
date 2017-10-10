@@ -15,7 +15,7 @@ General Information
 
 |     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
-|Model#|SST43D2121|SST59D321|
+|Model#|SST43D2121|SST59D3211|
 |![](Shaft)|Double|Double|
 |![](Step Angle/°)|1.8|1.8|
 |![](Voltage/V)|4.0|3.4|
