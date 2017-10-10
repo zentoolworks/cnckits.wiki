@@ -21,6 +21,7 @@
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
 * Limit Switch Installation
   * [Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Mach3-Limit-Switch-Installation)
+  * [Arduino Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * Extruder Assembly
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 * __Tutorials and Projects__ - *(Howtos on many kinds of projects, woodworking, jewelry making, electronic prototyping)
