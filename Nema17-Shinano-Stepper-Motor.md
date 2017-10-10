@@ -25,7 +25,7 @@ BLACK - Phase B Return
 
 
 ### Technical Details
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17_42BYGH47-401A_Specs.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17_42BYGH47-401A_Specs.jpg)
 
 Technical Details apply to the Single Shaft 42BYGH47-401
 
