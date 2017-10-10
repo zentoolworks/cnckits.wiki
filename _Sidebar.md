@@ -18,5 +18,5 @@
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
-  * [Foam Cutting] 
+  * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Hot-Wire-Foam-Cutter/_edit)
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
