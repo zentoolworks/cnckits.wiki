@@ -7,18 +7,41 @@ Data Sheet: View PDF Document
 General Information
 (some details may not apply to the new Shinano motor. Please double check where you can and let us know if you see anything in error)
 
-Model #	: 42BYGH47-401A (Single Shaft)
 
-Step Angle	: 1.8°
+|     Item Number    | Item |     Quantity     |
+| ----------------------- | --------------------- | ------------------| 
+|![](Model#|SST43D2121|SST59D321|
+|![](Shaft|Double|Double|
+|![](Step Angle/°|1.8|1.8|
+|![](Voltage/V|4.0|3.4|
+|![](Amperage/A|1.2|2.0|
+|![](Resistance/Ω(ohms)|3.3|1.70|
+|![](Inductance/mH|3.6|3.0|
+|![](Torque/mN-m|341 |1106|
+|![](Inertia/g-cm2|56|245|
+|![](Leads/pin|6|6|
+|![](Weight/g|290|710|
+|![](Body Height/mm|40|54.5|
 
-Voltage	: 2.8VDC
 
-Amperage	: 1.68A
-Phase Resistance	: 1.65Ω(ohms)
-Imductance	: 2.8mH
-Holding Torque	: 62 oz/in. | 4400 gf/cm.
-Leads (Wires)	: 4
-Inertia	: 68 g/cm2
+
+
+
+
+
+
+
+
+
+
+
+
+(Step Angle|1.8°|2|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h02.JPG)|#02, Stepper Motor Base|3|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h03.JPG)|#03, End Bearing Blocks|4|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h04.JPG)|#04, Z Axis Upper Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h05.JPG)|#05, Z Axis Upper Support|1|
+|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h06.JPG)|#06, Z Axis Lower Support|1|
 
 The wiring of the 4 leads are ordered as:
 RED - Phase A
