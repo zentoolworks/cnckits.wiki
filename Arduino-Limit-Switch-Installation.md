@@ -1,20 +1,8 @@
-Arduino Limit Switch Installation Instructions
 After installing your Arduino controls and setting up your machine, you can also install limit switches to stop the machine from moving past its limits, and/or an emergency stop button to immediately shut off power to the machine.
 
 PLEASE NOTE: The limit switch mounting brackets shown in the photos below are not included with the Zen Toolworks CNC Kits. You can make similar brackets, search the forums for other examples, or mount them directly to the CNC frame.
 - 
-Table of Contents:
-Installling the Limit Switches
-Step 1: The overall setup
-Step 2: X-axis switches locations
-Step 3: Y-axis switches locations
-Step 4: Z-axis switches locations
-Step 5: Tripping the Z-axis switches
-Step 6: Arduino shield ports for the limit switches
-Step 7: Connecting the switches to the Arduino shield
-Step 8: How the wires should be soldered to the switches
-Step 9: Configuring the Arduino to work with the switches
-Note: Resetting the Arduino after tripping the switches
+
 Installing the Emergency Stop Button
 Step 1: Attaching the E-stop button to the driver base
 Step 2: Finding the Normally Closed connection on the E-stop
@@ -23,12 +11,6 @@ Step 4: How the whole assembly looks when the E-stop not pressed
 Step 5: How the whole assembly looks when the E-stop is engaged
 
 - 
-How to Install Limit Switches
-Arduino_Limit_001.jpg
-
-- 
-
-
 
 ### STEP Y-01 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino_Limit_001.jpg)
