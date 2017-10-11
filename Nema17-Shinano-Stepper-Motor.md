@@ -8,10 +8,12 @@ General Information
 (some details may not apply to the new Shinano motor. Please double check where you can and let us know if you see anything in error)
 
 
-Nema17 
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.png)|P-01, Nema 23 Stepper Motor|3|
 
-||![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SHINANO_NEMA23_s.jpg)|P-01, Nema 23 Stepper Motor|
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.png)
+**Nema 17 Stepper Motor**
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SHINANO_NEMA23_s.jpg)
+**Nema 23 Stepper Motor**
 
 
 
