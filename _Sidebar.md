@@ -21,6 +21,8 @@
   * [Arduino Limit Switch Installation](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * Extruder Assembly
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
+* Stepper Motor
+  * [Stepper Motor](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * E-Stop
   * [E-Stop](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
