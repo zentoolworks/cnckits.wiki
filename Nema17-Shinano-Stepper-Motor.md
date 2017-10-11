@@ -17,18 +17,18 @@ Nema17
 
 |     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
-|Model#|SST43D2121|SST59D3201|
+|Model #|SST43D2121|SST59D3201|
 |Shaft|Dual|Dual|
 |Step Angle/°|1.8|1.8|
-|Voltage/V|4.0|3.4|
-|Amperage/A|1.2|2.0|
-|Resistance/Ω(ohms)|3.3|1.70|
-|Inductance/mH|3.6|3.0|
-|Torque/mN-m|341 |1106|
-|Inertia/g-cm2|56|245|
-|Leads/pin|6|6|
-|Weight/g|290|710|
-|Body Height/mm|40|54.5|
+|Voltage / V|4.0|3.4|
+|Amperage / A|1.2|2.0|
+|Resistance / Ω (ohms)|3.3|1.70|
+|Inductance / mH|3.6|3.0|
+|Torque / mN-m|341 |1106|
+|Inertia /g-cm2|56|245|
+|Leads / pin|6|6|
+|Weight / g|290|710|
+|Body Height / mm|40|54.5|
 
 
 
