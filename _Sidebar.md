@@ -31,4 +31,6 @@
 * Router Adapter
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
+* FAQ
+  * [Figure Out the Stepper Motor Wiring Phases](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
