@@ -9,7 +9,7 @@ General Information
 
 
 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.png)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.JPG)
 **Nema 17 Stepper Motor**
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SHINANO_NEMA23_s.jpg)
