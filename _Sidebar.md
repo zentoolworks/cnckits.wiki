@@ -22,7 +22,7 @@
 * Extruder Assembly
   * [Extruder Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 * Stepper Motor
-  * [Stepper Motor](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
+  * [Stepper Motor](https://github.com/zentoolworks/cnckits/wiki/Shinano-Stepper-Motor)
 * E-Stop
   * [E-Stop](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
 * [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
