@@ -34,4 +34,5 @@
 * FAQ
   * [Figure Out the Stepper Motor Wiring Phases](https://github.com/zentoolworks/cnckits/wiki/Figuring-out-the-Stepper-Motor-Wiring-Phases)
   * [How do I figure out the "Steps Per" in the Mach3 configuration?](https://github.com/zentoolworks/cnckits/wiki/How-do-I-figure-out-the-%22Steps-Per%22-in-the-Mach3-configuration%3F)
+    * [Supported Materials](https://github.com/zentoolworks/cnckits/wiki/How-do-I-figure-out-the-%22Steps-Per%22-in-the-Mach3-configuration%3F)
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
