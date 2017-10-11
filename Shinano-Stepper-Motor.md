@@ -33,25 +33,6 @@ General Information
 |Body Height / mm|40|54.5|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-(Step Angle|1.8°|2|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h02.JPG)|#02, Stepper Motor Base|3|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h03.JPG)|#03, End Bearing Blocks|4|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h04.JPG)|#04, Z Axis Upper Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h05.JPG)|#05, Z Axis Upper Support|1|
-|![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/220px-1212_2010_h06.JPG)|#06, Z Axis Lower Support|1|
-
 The wiring of the 4 leads are ordered as:
 RED - Phase A
 BLUE - Phase A Return
