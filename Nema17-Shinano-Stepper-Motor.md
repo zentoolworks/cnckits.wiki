@@ -12,6 +12,9 @@ General Information
 | ----------------------- | --------------------- | ------------------| 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.png)|P-01, Nema 23 Stepper Motor|3|
 
+||![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SHINANO_NEMA23_s.jpg)|P-01, Nema 23 Stepper Motor|
+
+
 
 |     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
