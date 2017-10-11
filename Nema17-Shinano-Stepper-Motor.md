@@ -8,8 +8,7 @@ General Information
 (some details may not apply to the new Shinano motor. Please double check where you can and let us know if you see anything in error)
 
 
-|     Item Number    | Nema17 |     Nema23     |
-| ----------------------- | --------------------- | ------------------| 
+Nema17 
 |![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Nema17 Stepper Motor Front.png)|P-01, Nema 23 Stepper Motor|3|
 
 ||![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/SHINANO_NEMA23_s.jpg)|P-01, Nema 23 Stepper Motor|
@@ -19,17 +18,17 @@ General Information
 |     Item Number    | Nema17 |     Nema23     |
 | ----------------------- | --------------------- | ------------------| 
 |Model#|SST43D2121|SST59D3201|
-|![](Shaft)|Double|Double|
-|![](Step Angle/°)|1.8|1.8|
-|![](Voltage/V)|4.0|3.4|
-|![](Amperage/A)|1.2|2.0|
-|![](Resistance/Ω(ohms))|3.3|1.70|
-|![](Inductance/mH)|3.6|3.0|
-|![](Torque/mN-m)|341 |1106|
-|![](Inertia/g-cm2)|56|245|
-|![](Leads/pin)|6|6|
-|![](Weight/g)|290|710|
-|![](Body Height/mm)|40|54.5|
+|Shaft|Dual|Dual|
+|Step Angle/°|1.8|1.8|
+|Voltage/V|4.0|3.4|
+|Amperage/A|1.2|2.0|
+|Resistance/Ω(ohms)|3.3|1.70|
+|Inductance/mH|3.6|3.0|
+|Torque/mN-m|341 |1106|
+|Inertia/g-cm2|56|245|
+|Leads/pin|6|6|
+|Weight/g|290|710|
+|Body Height/mm|40|54.5|
 
 
 
