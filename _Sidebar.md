@@ -28,6 +28,7 @@
 * Tutorials And Projects
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Foam-Cutting)
+  * [Pronterface Installation and Initial Testing](https://github.com/zentoolworks/cnckits/wiki/Pronterface-Installation-and-Initial-Testing)
 * Router Adapter
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
