@@ -31,6 +31,7 @@
   * [Pronterface Installation and Initial Testing](https://github.com/zentoolworks/cnckits/wiki/Pronterface-Installation-and-Initial-Testing)
   * [3D Printing Using Zen Toolworks CNC](https://github.com/zentoolworks/cnckits/wiki/Introduction)
   * [Stone Carving With CNC DIY 7x7" Kit](https://github.com/zentoolworks/cnckits/wiki/Stone-Carving-W--CNC-DIY-7x7%22-Kit)
+  * [Customer Videos Using ZTW Kit](https://github.com/zentoolworks/cnckits/wiki/Customer-Videos-Using-ZTW-Kit)
 * Router Adapter
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
