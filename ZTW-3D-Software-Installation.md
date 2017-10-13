@@ -1,6 +1,14 @@
-
 This instruction is created based on Windows7 operation system.
 instruction
+
+## STEP Y-02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
+
+STEP Y-02:
+Here is a close up photo of the parts. 
+
+## STEP Y-02 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
 
 Step 1-1: First, we need to download the Arduino software, in order to upload the firmware. Go to website "http://Arduino.cc"
 instruction
