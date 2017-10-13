@@ -1,0 +1,117 @@
+
+This instruction is created based on Windows7 operation system.
+instruction
+
+Step 1-1: First, we need to download the Arduino software, in order to upload the firmware. Go to website "http://Arduino.cc"
+instruction
+
+Step 1-2: Click on "Download" tap to go to download section of the page.
+instruction
+
+Step 1-3: Download Arduino 1.0.5 Windows Installer. You can also download the zip version. But with Windows Install version, it will guide you through the install process.
+instruction
+
+Step 1-4: Save the .exe file to a temp location you want on your computer
+instruction
+
+Step 1-5: Depending on the browser you are using, you will see the download process started.
+instruction
+
+Step 1-6: After the completion of download, you will see this exe file in your temp folder. Run it with double click.
+instruction
+
+Step 1-7: Click on "OK" to confirm the run
+instruction
+
+Step 1-8: Agree the license agreement
+instruction
+
+Step 1-9: Click on "Next"
+instruction
+
+Step 1-10: Select the Arduino installation folder
+instruction
+
+Step 1-11: The install will unzip program files first
+instruction
+
+Step 1-12: Click "Install" button to continue
+instruction
+
+Step 1-13: Close this window to complete the install process.
+Now we need to download and install Marlin firmware. It can be considered as a operating system that runs Sanguinololu control board. You will need to use the Arduino software we just download to compile and upload Marlin to Sanguinololu board.
+instruction
+
+Step 2-1: Go to Marlin website https://github.com/ErikZalm/Marlin
+instruction
+
+Step 2-2: You can find "download zip" link on the page.
+instruction
+
+Step 2-3: Save the zip file to a location on your computer
+instruction
+
+Step 2-4: Wait until the download is completed
+instruction
+
+Step 2-5: unzip it to a folder, for example c:/users/you/marlin
+instruction
+
+Step 2-6: After you unzip the Marlin files, go to ArduinoAddons under marlin folder
+instruction
+
+Step 2-7: Go to Arduino1.x.x folder
+instruction
+
+Step 2-8: Copy the Sanguinololu folder
+instruction
+
+Step 2-9: Paste the Sanguinololu folder under ArduinoInstallFolder/Hardware
+instruction
+
+Step 2-10: Confirm the action
+instruction
+
+Step 2-11: Sanguinololu folder is copied over to Arduino hardware folder
+instruction
+
+Step 2-12: Go to Arduino install folder and run Arduino.exe file.
+instruction
+
+Step 2-13: Arduino interface will popup.
+instruction
+
+Step 2-14: To verify that Marlin and Sanguinololu board definition have been installed correctly, in Arduino window, go to "tool/boards", and you should see "Sanguinololu" board definitions show up
+instruction
+
+Step 2-15: Now, we need to open Marlin project and compile it. Go to "File/Open"
+instruction
+
+Step 2-16: Browse to your Marlin folder, select "Marlin.pde" file. This is the project file, it will bring in all necessary files for this project.
+instruction
+
+Step 2-17: Marlin.pde is opened in Arduino
+instruction
+
+Step 2-18:Click on the "Configurations.h" tab, we will need to change something here before we can compile the program.
+instruction
+
+Step 2-19: By default, the Marline configuration is not using Sanguinololu board. Here you can find the code for Sanguinololu board, currently, it is 62.
+instruction
+
+Step 2-20: Change the board code to 62, which is for Sanguinololu, from previous step.
+instruction
+
+Step 2-21:Go to File/Save to save the change you just made.
+instruction
+
+Step 2-22:Click "OK". The Arduino 1.x will use .ino file extension as Arduino project file. From now on, if you want to reopen Marlin to make modification, you will need to look for Marlin.ino file, instead of .pde. If you have downloaded the newer version of Marlin, you have a good chance that the project file has been already changed to .ino.
+instruction
+
+Step 2-23:Click on "Verify" button on the top.
+instruction
+
+Step 2-24:Arduino will compile the Marlin software.
+instruction
+
+Step 2-25:This messsage in the bottom message box, indicating there was no error during the compile. At this point, we have just confirmed that our environment for uploading Marlin to Sanguinololu board is ready. Before we can do the actual upload, we need to make a few more configuration changes, to make it work with Zen Toolworks CNC Kits.
