@@ -14,6 +14,9 @@ Last edit by CAlexander (talk · contrib)
 4. Read the Getting Started Guide
 5. Stepper Motor Driver Board Wiring
 6. Configure EMC2 Software
+
+EMC2-Step01.jpg
+
 EMC2-Step01.jpg
 EMC2-Step02.jpg
 EMC2-Step03.jpg
