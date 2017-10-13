@@ -2,6 +2,12 @@ These are my current settings in EMC2. This is the first time I've set it up so 
 
 Screenshot-EMC2 Stepper Mill Configuration-1.jpg
 
+### STEP 01 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/1212_2010_Step-01.JPG)
+
+STEP 01:
+Find the four circular End Bearing Blocks (#3). Also find four End Support Ball Bearings (P-03) that is in your hardware bag.
+
 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-1.jpg)
 
