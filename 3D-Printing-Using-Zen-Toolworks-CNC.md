@@ -3,7 +3,7 @@ Contents [hide]
 1 [Introduction](https://github.com/zentoolworks/cnckits/wiki/Introduction)
 2 [ZTW Extruder and Nozzle Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 3 [Sanguinololu Control Board](https://github.com/zentoolworks/cnckits/wiki/Sanguinololu-Control-Board)
-4 Arduino Software Install
+4 [Arduino Software Install](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
 5 Firmware Upload
 6 Control User Interface
 7 Slicing Software
