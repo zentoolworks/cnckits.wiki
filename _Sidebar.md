@@ -29,7 +29,7 @@
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Foam-Cutting)
   * [Pronterface Installation and Initial Testing](https://github.com/zentoolworks/cnckits/wiki/Pronterface-Installation-and-Initial-Testing)
-  * [3D Printing Using Zen Toolworks CNC](https://github.com/zentoolworks/cnckits/wiki/Introduction)
+  * [3D Printing Using Zen Toolworks CNC](https://github.com/zentoolworks/cnckits/wiki/3D-Printing-Using-Zen-Toolworks-CNC)
   * [Stone Carving With CNC DIY 7x7" Kit](https://github.com/zentoolworks/cnckits/wiki/Stone-Carving-W--CNC-DIY-7x7%22-Kit)
   * [Customer Videos Using ZTW Kit](https://github.com/zentoolworks/cnckits/wiki/Customer-Videos-Using-ZTW-Kit)
 * Router Adapter
