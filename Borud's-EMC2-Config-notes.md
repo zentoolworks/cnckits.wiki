@@ -3,4 +3,13 @@ These are my current settings in EMC2. This is the first time I've set it up so 
 Screenshot-EMC2 Stepper Mill Configuration-1.jpg
 
 
-Screenshot-EMC2%20Stepper%20Mill%20Configuration-1.png Screenshot-EMC2%20Stepper%20Mill%20Configuration-2.png Screenshot-EMC2%20Stepper%20Mill%20Configuration-3.png Screenshot-EMC2%20Stepper%20Mill%20Configuration-4.png Screenshot-EMC2%20Stepper%20Mill%20Configuration-5.png
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-1.jpg)
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-2.jpg)
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-3.jpg)
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-4.jpg)
+
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Screenshot-EMC2 Stepper Mill Configuration-5.jpg)
+
