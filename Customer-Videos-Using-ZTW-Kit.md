@@ -1,6 +1,7 @@
 [Customer Videos Using ZTW Kit](https://github.com/zentoolworks/cnckits/wiki/Stone-Carving-W--CNC-DIY-7x7%22-Kit)
 
 **Machine Assembly**
+
 7x7 Zen Toolworks CNC Assembly Time Lapse
 
 **Control**
