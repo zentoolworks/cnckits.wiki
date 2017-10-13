@@ -1,9 +1,12 @@
 [Customer Videos Using ZTW Kit](https://github.com/zentoolworks/cnckits/wiki/Stone-Carving-W--CNC-DIY-7x7%22-Kit)
 
-Machine Assembly
-7x7 Zen Toolworks CNC assembly time lapse
-Control
-Calibration
+**Machine Assembly**
+7x7 Zen Toolworks CNC Assembly Time Lapse
+
+**Control**
+
+**Calibration**
+
 [Zen Toolworks - TinyG Slow Line Accuracy Test](https://www.youtube.com/watch?v=rfwDujspxZA)
 
 [Testing Plotter Code On Zen Toolworks 7x7 CNC Mill](https://www.youtube.com/watch?v=84rd7RvY1pU)
