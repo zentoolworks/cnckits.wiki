@@ -1,5 +1,3 @@
-This page is under construction ...
-Contents [hide]
 1. [Introduction](https://github.com/zentoolworks/cnckits/wiki/Introduction)
 
 2. [ZTW Extruder and Nozzle Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
