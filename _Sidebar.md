@@ -36,7 +36,7 @@
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
 * ZTW 3D Software Installation
-  * [ZTW 3D Software Installation](https://github.com/zentoolworks/cnckits/wiki/ZTW-3D-Software-Installation)
+  * [ZTW 3D Software Installation]()
 * FAQ
   * [Figure Out the Stepper Motor Wiring Phases](https://github.com/zentoolworks/cnckits/wiki/Figuring-out-the-Stepper-Motor-Wiring-Phases)
   * [How do I figure out the "Steps Per" in the Mach3 configuration?](https://github.com/zentoolworks/cnckits/wiki/How-do-I-figure-out-the-%22Steps-Per%22-in-the-Mach3-configuration%3F)
