@@ -79,6 +79,7 @@ Step 1-8: Agree the license agreement.
 
 ## STEP 1-9 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_09.jpg)
+
 Step 1-9: Click on "Next".
 
 
