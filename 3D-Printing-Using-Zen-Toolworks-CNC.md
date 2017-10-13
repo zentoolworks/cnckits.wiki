@@ -11,7 +11,7 @@ Contents [hide]
 8.1 HEATED BED
 8.2 STEPPER MOTORS
 9 [Dry Run Test](https://github.com/zentoolworks/cnckits/wiki/Dry-Run-Test)
-10 Print !!!
+10 [Print !!!](https://github.com/zentoolworks/cnckits/wiki/Print-!!!)
 Introduction
 
 Zen Toolworks CNC Kit can not only let you use it as a milling or carving machine(subtractive manufacturing), it is also capable of letting you do 3D printing (additive manufacturing). By using a 3D printing head (Typically filament extruder and heated nozzle) with a proper control hardware and firmware, you can do 3D printing with astonishing quality with fine resolution. This wiki article will explain what you need, and how to make it happen.
