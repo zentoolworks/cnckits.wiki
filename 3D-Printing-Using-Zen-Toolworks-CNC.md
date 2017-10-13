@@ -1,27 +1,27 @@
 This page is under construction ...
 Contents [hide]
-1 [Introduction](https://github.com/zentoolworks/cnckits/wiki/Introduction)
+1. [Introduction](https://github.com/zentoolworks/cnckits/wiki/Introduction)
 
-2 [ZTW Extruder and Nozzle Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
+2. [ZTW Extruder and Nozzle Assembly](https://github.com/zentoolworks/cnckits/wiki/Extruder-Assembly)
 
-3 [Sanguinololu Control Board](https://github.com/zentoolworks/cnckits/wiki/Sanguinololu-Control-Board)
+3. [Sanguinololu Control Board](https://github.com/zentoolworks/cnckits/wiki/Sanguinololu-Control-Board)
 
-4 [Arduino Software Install](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
+4. [Arduino Software Install](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
 
-5 Firmware Upload
+5. Firmware Upload
 
-6 Control User Interface
+6. Control User Interface
 
-7 Slicing Software
+7. Slicing Software
 
-8 Wiring
+8. Wiring
 
 8.1 HEATED BED
 8.2 STEPPER MOTORS
 
-9 [Dry Run Test](https://github.com/zentoolworks/cnckits/wiki/Dry-Run-Test)
+9. [Dry Run Test](https://github.com/zentoolworks/cnckits/wiki/Dry-Run-Test)
 
-10 [Print !!!](https://github.com/zentoolworks/cnckits/wiki/Print-!!!)
+10. [Print !!!](https://github.com/zentoolworks/cnckits/wiki/Print-!!!)
 Introduction
 
 Zen Toolworks CNC Kit can not only let you use it as a milling or carving machine(subtractive manufacturing), it is also capable of letting you do 3D printing (additive manufacturing). By using a 3D printing head (Typically filament extruder and heated nozzle) with a proper control hardware and firmware, you can do 3D printing with astonishing quality with fine resolution. This wiki article will explain what you need, and how to make it happen.
