@@ -1,0 +1,1 @@
+We choose Sanguinololu board as our default control board for 3D printing on Zen Toolworks CNC. It is opensource, easy to config and operate. We carry fully assembly Sanguinololu[[2]] board if you don't want to solder all components and test it by your own.
