@@ -1,55 +1,144 @@
 This instruction is created based on Windows7 operation system.
 instruction
 
-## STEP Y-02 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
+## STEP 1-1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_01.jpg)
 
-STEP Y-02:
-Here is a close up photo of the parts. 
+Step 1-1: First, we need to download the Arduino software, in order to upload the firmware. Go to website "http://Arduino.cc" instruction
 
-## STEP Y-02 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
 
-Step 1-1: First, we need to download the Arduino software, in order to upload the firmware. Go to website "http://Arduino.cc"
-instruction
+
+
+
+## STEP 1-1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_01.jpg)
+
+Step 1-1: First, we need to download the Arduino software, in order to upload the firmware. Go to website "http://Arduino.cc" instruction
+
+
+
+
+
+## STEP 1-2 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_02.jpg)
 
 Step 1-2: Click on "Download" tap to go to download section of the page.
 instruction
 
+
+
+
+
+## STEP 1-3 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_03.jpg)
+
 Step 1-3: Download Arduino 1.0.5 Windows Installer. You can also download the zip version. But with Windows Install version, it will guide you through the install process.
 instruction
+
+
+
+
+
+## STEP 1-4 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_04.jpg)
 
 Step 1-4: Save the .exe file to a temp location you want on your computer
 instruction
 
+
+
+
+
+## STEP 1-5
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_05.jpg)
+
 Step 1-5: Depending on the browser you are using, you will see the download process started.
 instruction
+
+
+
+
+
+## STEP 1-6 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_06.jpg)
 
 Step 1-6: After the completion of download, you will see this exe file in your temp folder. Run it with double click.
 instruction
 
-Step 1-7: Click on "OK" to confirm the run
-instruction
 
-Step 1-8: Agree the license agreement
-instruction
 
+
+
+## STEP 1-7 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_07.jpg)
+
+Step 1-7: Click on "OK" to confirm the run instruction
+
+
+
+
+
+## STEP 1-8 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_08.jpg)
+
+Step 1-8: Agree the license agreement instruction
+
+
+
+
+
+## STEP 1-9 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_09.jpg)
 Step 1-9: Click on "Next"
 instruction
+
+
+
+
+
+## STEP 1-10 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_10.jpg)
 
 Step 1-10: Select the Arduino installation folder
 instruction
 
+
+
+
+
+## STEP 1-11 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_11.jpg)
+
 Step 1-11: The install will unzip program files first
 instruction
 
+
+
+
+
+## STEP 1-12 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_12.jpg)
+
 Step 1-12: Click "Install" button to continue
 instruction
+
+
+
+
+
+## STEP 1-13 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_13.jpg)
 
 Step 1-13: Close this window to complete the install process.
 Now we need to download and install Marlin firmware. It can be considered as a operating system that runs Sanguinololu control board. You will need to use the Arduino software we just download to compile and upload Marlin to Sanguinololu board.
 instruction
 
+
+
+
+
+## STEP 2-1 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/001_download_arduino_02.jpg)
 Step 2-1: Go to Marlin website https://github.com/ErikZalm/Marlin
 instruction
 
