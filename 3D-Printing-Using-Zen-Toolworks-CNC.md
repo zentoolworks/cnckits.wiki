@@ -1,6 +1,6 @@
 This page is under construction ...
 Contents [hide]
-1 Introduction
+1 [Introduction](https://github.com/zentoolworks/cnckits/wiki/Introduction)
 2 ZTW Extruder and Nozzle Assembly
 3 Sanguinololu Control Board
 4 Arduino Software Install
