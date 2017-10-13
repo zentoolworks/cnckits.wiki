@@ -125,7 +125,7 @@ Now we need to download and install Marlin firmware. It can be considered as a o
 
 
 
-
+**Now we need to download and install Marlin firmware. It can be considered as a operating system that runs Sanguinololu control board. You will need to use the Arduino software we just download to compile and upload Marlin to Sanguinololu board.**
 
 
 ## STEP 2-1 
