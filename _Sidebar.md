@@ -25,7 +25,7 @@
   * [Stepper Motor](https://github.com/zentoolworks/cnckits/wiki/Shinano-Stepper-Motor)
 * E-Stop
   * [E-Stop](https://github.com/zentoolworks/cnckits/wiki/Emergency-Stop-Button-Installation)
-* [Tutorials And Projects](https://github.com/zentoolworks/cnckits/wiki/Tutorials-and-Projects)
+* Tutorials And Projects
   * [PCB (Circuit Board) Milling](https://github.com/zentoolworks/cnckits/wiki/Circuit-Board)
   * [Foam Cutting](https://github.com/zentoolworks/cnckits/wiki/Foam-Cutting)
 * Router Adapter
