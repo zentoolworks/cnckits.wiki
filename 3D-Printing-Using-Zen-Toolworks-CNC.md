@@ -10,7 +10,7 @@ Contents [hide]
 8 Wiring
 8.1 HEATED BED
 8.2 STEPPER MOTORS
-9 Dry Run Test
+9 [Dry Run Test](https://github.com/zentoolworks/cnckits/wiki/Dry-Run-Test)
 10 Print !!!
 Introduction
 
