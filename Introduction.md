@@ -1,3 +1,0 @@
-[3D Printing Using Zen Toolworks CNC ](https://github.com/zentoolworks/cnckits/wiki/3D-Printing-Using-Zen-Toolworks-CNC)
-
-Zen Toolworks CNC Kit can not only let you use it as a milling or carving machine(subtractive manufacturing), it is also capable of letting you do 3D printing (additive manufacturing). By using a 3D printing head (Typically filament extruder and heated nozzle) with a proper control hardware and firmware, you can do 3D printing with astonishing quality with fine resolution. This wiki article will explain what you need, and how to make it happen.
