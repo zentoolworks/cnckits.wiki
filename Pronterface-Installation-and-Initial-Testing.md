@@ -1,5 +1,3 @@
-003_Printrun_01.jpg
-
 ## STEP 1 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/003_Printrun_01.jpg)
 
