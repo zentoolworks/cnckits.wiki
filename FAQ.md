@@ -10,7 +10,7 @@ We try to provide all documentation for assembly and operation online. If you st
 
 ### Does this machine have the ability to probe PCBs on its own or does this need to be done with additional hardware that is not included?
 additional hardware that is not included?
-The hardware itself with proper probe wiring, the machine is capable of doing probing, and the collected data can also be used for AutoLevel post processing. The AutoLevel is critical for PCB milling, especially for small scale boards. Suggested software you can use is ChiliPepper, which is fully compatible with our Arduino Control Package, the default control package in our Vison One 
+The hardware itself with proper probe wiring, the machine is capable of doing probing, and the collected data can also be used for AutoLevel post processing. The AutoLevel is critical for PCB milling, especially for small scale boards. Suggested software you can use is [Chilipepper](http://chilipeppr.com/grbl), which is fully compatible with our Arduino Control Package, the default control package in our Vison One 
 
 ### The runout that your mill is rated at?
 
