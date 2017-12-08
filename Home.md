@@ -11,6 +11,7 @@
     * [(3D) F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D-F8)
 * __Aluminum Frame__ - *(Zen Toolworks Metal Frame CNC Series)*
   * __7x7__ *(Perfect for light metal milling and use with Router)*
+  * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * __Custom Size__ *(Please contact us with your requirement)*
 * Electronic Control *(Control Components for your CNC Machine)*
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
