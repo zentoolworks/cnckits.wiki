@@ -30,4 +30,18 @@ Install 3x driver board.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_04.jpg)
 
 STEP Y-04:
-3x M3x6 screws, 3x M3 nuts and 3x spacer for installing Arduino.
+3x M3x6 screws, 3x M3 nuts and 3x spacer for installing Arduino Uno board.
+
+
+
+
+
+## STEP Y-05
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_007.JPG)
+
+STEP Y-05:
+Arduino Uno board.
+
+
+
+
