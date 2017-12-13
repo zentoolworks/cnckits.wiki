@@ -1,6 +1,14 @@
 Coming soon.
 ## STEP Y-01 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-02.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_01.jpg)
 
-STEP Y-02:
-Here is a close up photo of the parts. 
+STEP Y-01:
+Here is the acrylic board. 
+
+
+
+## STEP Y-01 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_02.jpg)
+
+STEP Y-01:
+6x M3x6 screws and 6x M3 nuts. 
