@@ -68,7 +68,7 @@ Assemble ardrino board with arduino shield.
 
 
 ## STEP Y-08
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_008.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_08.jpg)
 
 STEP Y-08:
 Assemble ardrino board with arduino shield.
