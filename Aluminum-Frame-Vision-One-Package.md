@@ -45,3 +45,33 @@ Arduino Uno board.
 
 
 
+
+## STEP Y-06
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_007.JPG)
+
+STEP Y-06:
+1x Arduino Shield with 3x hardness wires.
+
+
+
+
+
+
+## STEP Y-07
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_007.JPG)
+
+STEP Y-07:
+Assemble ardrino board with arduino shield.
+
+
+
+
+
+## STEP Y-08
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_008.JPG)
+
+STEP Y-08:
+Assemble ardrino board with arduino shield.
+
+
+
