@@ -97,4 +97,13 @@ DC Spindle Control.
 
 
 
+## STEP Y-11
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_11.jpg)
+
+STEP Y-11:
+Assembled DC Spindle set.
+
+
+
+
 
