@@ -133,8 +133,6 @@ Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
 
 STEP Y-14:
-Bundle 3x driver board red wires together and connect it in V+.  Black wires are in V-.  
-Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L. 
-
+Black and red wires position.  Arduino wires position (black, red, blue, green)
 
 
