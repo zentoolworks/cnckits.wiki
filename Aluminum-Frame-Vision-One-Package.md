@@ -122,8 +122,19 @@ Switch to 115V on Mean Well LRS-350-48 power supply.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_13.jpg)
 
 STEP Y-13:
-Switch to 115V on Mean Well LRS-350-48 power supply.   
+Bundle 3x driver board red wires together and connect it in V+.  Black wires are in V-.  
+Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L. 
 
+
+
+
+
+## STEP Y-14 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
+
+STEP Y-14:
+Bundle 3x driver board red wires together and connect it in V+.  Black wires are in V-.  
+Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L. 
 
 
 
