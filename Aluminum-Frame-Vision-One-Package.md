@@ -107,3 +107,13 @@ Assembled DC Spindle set.
 
 
 
+
+## STEP Y-12 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_12.jpg)
+
+STEP Y-12:
+Switch to 115V on Mean Well LRS-350-48 power supply.   
+
+
+
+
