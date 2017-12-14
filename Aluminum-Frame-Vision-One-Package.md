@@ -21,7 +21,7 @@ STEP Y-02:
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_03.jpg)
 
 STEP Y-03:
-3x TB6560 Driver Board. 
+. 
 
 
 
@@ -31,7 +31,7 @@ STEP Y-03:
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_03.jpg)
 
 STEP Y-03:
-. 
+3x TB6560 Driver Board. 
 
 
 
