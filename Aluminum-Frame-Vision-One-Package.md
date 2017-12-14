@@ -84,3 +84,17 @@ STEP Y-09:
 2x M3x6 screws and 2x M3 nuts for installing DC Spindle Control.
 
 
+
+
+
+## STEP Y-10
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_10.jpg)
+
+STEP Y-10:
+DC Spindle Control.
+
+
+
+
+
+
