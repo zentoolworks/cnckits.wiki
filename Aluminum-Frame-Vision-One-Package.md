@@ -56,7 +56,7 @@ Arduino Uno board.
 
 
 ## STEP Y-07
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino-Breakout-Board-Wire.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_04.jpg)
 
 STEP Y-07:
 Installed Arduino Board.
