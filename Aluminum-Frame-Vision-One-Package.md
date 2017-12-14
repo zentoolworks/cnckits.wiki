@@ -28,7 +28,7 @@ STEP Y-03:
 
 
 ## STEP Y-04
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_03.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_04.jpg)
 
 STEP Y-04:
 Installed 3x TB6560 Driver Board. 
@@ -36,7 +36,7 @@ Installed 3x TB6560 Driver Board.
 
 
 ## STEP Y-05
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_04.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_05.jpg)
 
 STEP Y-05:
 3x M3x6 screws, 3x M3 nuts and 3x spacer for installing Arduino Uno board.
@@ -56,7 +56,7 @@ Arduino Uno board.
 
 
 ## STEP Y-07
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_7.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_07.jpg)
 
 STEP Y-07:
 Installed Arduino Board.
@@ -77,7 +77,7 @@ STEP Y-08:
 
 
 ## STEP Y-09
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/640px-Arduino_Wire_007.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_08.jpg)
 
 STEP Y-09:
 Assemble ardrino board with arduino shield.
@@ -87,17 +87,17 @@ Assemble ardrino board with arduino shield.
 
 
 ## STEP Y-10
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_08.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_09.jpg)
 
 STEP Y-10:
-Hardness wire plugs into arduino shield.
+Hardness wire (black, green, blue, and red) plugs into arduino shield.
 
 
 
 
 
 ## STEP Y-11
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_08.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_19.jpg)
 
 STEP Y-11:
 Wire up the 6-holes plug on driver board with wire color (black, red, blue, and green).
@@ -106,7 +106,7 @@ Wire up the 6-holes plug on driver board with wire color (black, red, blue, and 
 
 
 ## STEP Y-12
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_09.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_10.jpg)
 
 STEP Y-12:
 2x M3x6 screws and 2x M3 nuts for installing DC Spindle Control.
@@ -116,7 +116,7 @@ STEP Y-12:
 
 
 ## STEP Y-13
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_10.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_11.jpg)
 
 STEP Y-13:
 DC Spindle Control.
@@ -126,7 +126,7 @@ DC Spindle Control.
 
 
 ## STEP Y-14
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_11.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_12.jpg)
 
 STEP Y-14:
 Assembled DC Spindle Control.
@@ -137,7 +137,7 @@ Assembled DC Spindle Control.
 
 
 ## STEP Y-15 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_12.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
 
 STEP Y-15:
 Switch to 115V on Mean Well LRS-350-48 power supply of DC Spindle.   
