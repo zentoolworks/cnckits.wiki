@@ -31,7 +31,7 @@ STEP Y-03:
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_03.jpg)
 
 STEP Y-03:
-Install 3x driver board. 
+. 
 
 
 
@@ -61,6 +61,16 @@ Arduino Uno board.
 STEP Y-06:
 1x Arduino Shield with 3x hardness wires.
 
+
+
+
+
+
+## STEP Y-06
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino-Breakout-Board-Wire.jpg)
+
+STEP Y-06:
+1x Arduino Shield with 3x hardness wires.
 
 
 
