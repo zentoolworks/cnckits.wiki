@@ -59,7 +59,7 @@ Arduino Uno board.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino-Breakout-Board-Wire.jpg)
 
 STEP Y-06:
-1x Arduino Shield with 3x hardness wires.
+.
 
 
 
