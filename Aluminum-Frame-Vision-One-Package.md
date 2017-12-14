@@ -117,3 +117,13 @@ Switch to 115V on Mean Well LRS-350-48 power supply.
 
 
 
+
+## STEP Y-13 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_13.jpg)
+
+STEP Y-13:
+Switch to 115V on Mean Well LRS-350-48 power supply.   
+
+
+
+
