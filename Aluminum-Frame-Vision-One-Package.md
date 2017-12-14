@@ -75,3 +75,12 @@ Assemble ardrino board with arduino shield.
 
 
 
+
+
+## STEP Y-09
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_09.jpg)
+
+STEP Y-09:
+2x M3x6 screws and 2x M3 nuts for installing DC Spindle Control.
+
+
