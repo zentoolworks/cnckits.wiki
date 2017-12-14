@@ -112,7 +112,7 @@ Assembled DC Spindle set.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_12.jpg)
 
 STEP Y-12:
-Switch to 115V on Mean Well LRS-350-48 power supply.   
+Switch to 115V on Mean Well LRS-350-48 power supply of DC Spindle.   
 
 
 
@@ -135,4 +135,13 @@ Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L.
 STEP Y-14:
 Black and red wires position.  Arduino wires position (black, red, blue, green)
 
+
+
+
+
+## STEP Y-15 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_15.jpg)
+
+STEP Y-15:
+Wire up Mean Well Power Cord LRS-350-48 of DC Spindle (L-Brown, N-Blue)
 
