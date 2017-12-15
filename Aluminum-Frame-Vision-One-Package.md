@@ -216,7 +216,7 @@ Blue wire of Power Cord connects in N.  Brown wire of power cord connects in L.
 
 
 ## STEP Y-23 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_19.jpg)
 
 STEP Y-23:
 Wire up the 2-holes plug on driver board with wire (black and red).
