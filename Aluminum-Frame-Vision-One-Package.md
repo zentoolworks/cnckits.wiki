@@ -177,7 +177,7 @@ Wire up the 3-holes plug on spindle control with wire (yellow, blue and green).
 
 
 ## STEP Y-19
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_29.jpg)
 
 STEP Y-19:
 Plug both 2-hole (DC Spindle) and 3-hole (Spindle power supply) in spindle control board.
@@ -186,7 +186,7 @@ Plug both 2-hole (DC Spindle) and 3-hole (Spindle power supply) in spindle contr
 
 
 ## STEP Y-20 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_14.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_13.jpg)
 
 STEP Y-20:
 Switch to 115V on Mean Well 12V power supply of control package.
@@ -196,7 +196,7 @@ Switch to 115V on Mean Well 12V power supply of control package.
 
 
 ## STEP Y-21
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_09.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_10.jpg)
 
 STEP Y-21:
 2x M3x6 screws and 2x M3 nuts for installing DC Spindle Control.
@@ -206,7 +206,7 @@ STEP Y-21:
 
 
 ## STEP Y-22 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_13.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_23.jpg)
 
 STEP Y-22:
 Bundle 3x driver board red wires together and connect it in V+.  Black wires are in V-.  
