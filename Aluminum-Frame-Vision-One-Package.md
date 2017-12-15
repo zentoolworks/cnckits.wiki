@@ -157,7 +157,7 @@ Wire up Mean Well Power Cord LRS-350-48 of DC Spindle (L-Brown, N-Blue)
 
 
 ## STEP Y-17 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_15.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_21.jpg)
 
 STEP Y-17:
 Wire up the 2-holes plug on spindle control with wire (black and red).
