@@ -167,7 +167,7 @@ Wire up the 2-holes plug on spindle control with wire (black and red).
 
 
 ## STEP Y-18 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_15.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_21.jpg)
 
 STEP Y-18:
 Wire up the 3-holes plug on spindle control with wire (yellow, blue and green).
