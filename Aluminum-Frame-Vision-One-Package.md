@@ -225,6 +225,15 @@ Wire up the 2-holes plug on driver board with wire (black and red).
 
 
 
+## STEP Y-24
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_28.jpg)
+
+STEP Y-24:
+Finished.
+
+
+
+
 
 
 
