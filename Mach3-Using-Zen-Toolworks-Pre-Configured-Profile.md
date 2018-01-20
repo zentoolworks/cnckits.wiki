@@ -1,7 +1,7 @@
 
 #Mach3 CNC Setup For ZenToolworks
 ## Steps
-* [Load Predefined Configuration File](Load-Predefined-Configuration-File)
+* [Load Predefined Configuration File](#Load-Predefined-Configuration-File)
 ## Load Predefined Configuration File
 
 |Step Number|Image|Description|
