@@ -5,7 +5,12 @@
 
 * [Arduino Board (UNO)](https://www.zencnc.com/product/arduino-uno-r3/)
 
+## Driver Board Label
+3A Stepper Driver Label.jpg
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/3A Stepper Driver Label.jpg)
+
+
+
 
 If you have purchased the Arduino Board from ZTW, we have already uploaded the g-code library for you. If you are using your own Arduino Board, you can doawnload grbl Arduino library online and load it to your board using xloader.
 
