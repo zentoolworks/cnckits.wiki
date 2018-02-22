@@ -6,8 +6,7 @@
 * [Arduino Board (UNO)](https://www.zencnc.com/product/arduino-uno-r3/)
 
 ## Driver Board Label
-3A Stepper Driver Label.jpg
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/3A Stepper Driver Label.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/3A_Stepper_Driver_Label.jpg)
 
 
 
