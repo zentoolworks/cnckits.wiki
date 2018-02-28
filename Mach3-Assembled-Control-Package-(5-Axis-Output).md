@@ -94,6 +94,10 @@ You can downloard this file and put it in your Mach3 installation folder. Launch
 
 **Sample Configuration file for Mach3**[download]
 
+## Driver Board Label
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/3A_Stepper_Driver_Label.jpg)
+
+
 ### Stepper Motor Driver DIP Settings
 |     **Decay Setting**   |  |          |
 | ----------------------- | --------------------- | ------------------| 
