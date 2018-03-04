@@ -236,6 +236,7 @@ Finished assembly.
 
 
 ## STEP Y-25
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7AlumModify.jpg)
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewModify.jpg)
 
 STEP Y-25:
