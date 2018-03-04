@@ -229,16 +229,16 @@ Wire up the 2-holes plug on driver board with wire (black and red).
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_28.jpg)
 
 STEP Y-24:
-Finished.
+Finished assembly.
 
 
 
 
 
-## STEP Y-24
+## STEP Y-25
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewModify.jpg)
 
-STEP Y-24:
+STEP Y-25:
 When you receive the package of Vision one and control package, there's a bag of 12x M4 Screw.
 
 
