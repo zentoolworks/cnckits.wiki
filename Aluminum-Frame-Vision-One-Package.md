@@ -280,6 +280,26 @@ Tighten M4 screw and washer on those two gantry.
 
 
 
+## STEP Y-29
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4SideModify.jpg)
+
+
+STEP Y-29:
+8x M6 Screw & 8x M6 Washer.
+
+
+
+
+
+## STEP Y-29
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4SideModify.jpg)
+
+
+STEP Y-29:
+Tighten M6 screw and washer on those two gantry.
+
+
+
 
 
 
