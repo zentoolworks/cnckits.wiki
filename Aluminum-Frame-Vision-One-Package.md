@@ -237,11 +237,23 @@ Finished assembly.
 
 ## STEP Y-25
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7AlumModify.jpg)
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewModify.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/BoardModify.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4HexModify.jpg)
 
 STEP Y-25:
 When you receive the package of Vision one and control package, there's a bag of 12x M4 Screw.
 
+
+
+
+
+## STEP Y-26
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7AlumModify.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/BoardModify.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4HexModify.jpg)
+
+STEP Y-26:
+When you receive the package of Vision one and control package, there's a bag of 12x M4 Screw.
 
 
 
