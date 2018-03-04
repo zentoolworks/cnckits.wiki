@@ -248,7 +248,7 @@ When you receive the package of Vision one and control package, there's a bag of
 
 
 ## STEP Y-26
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewBackOrig.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewBackModify.jpg)
 
 
 STEP Y-26:
