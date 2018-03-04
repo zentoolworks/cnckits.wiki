@@ -239,7 +239,7 @@ Finished.
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_28.jpg)
 
 STEP Y-24:
-When you receive the package of Vision one and control package, you will .
+When you receive the package of Vision one and control package, there's a bag of 12x M4 Screw.
 
 
 
