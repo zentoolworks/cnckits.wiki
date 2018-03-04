@@ -236,7 +236,7 @@ Finished.
 
 
 ## STEP Y-24
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Alu7x7_28.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewModify.jpg)
 
 STEP Y-24:
 When you receive the package of Vision one and control package, there's a bag of 12x M4 Screw.
