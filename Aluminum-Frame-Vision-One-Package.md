@@ -258,6 +258,16 @@ Installed control package board.
 
 
 
+## STEP Y-27
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4ScrewModify.jpg)
+
+
+STEP Y-27:
+12x M4 Screw & 12x M4 washer.
+
+
+
+
 
 
 
