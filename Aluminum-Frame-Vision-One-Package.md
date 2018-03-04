@@ -291,12 +291,23 @@ STEP Y-29:
 
 
 
-## STEP Y-29
+## STEP Y-30
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4SideModify.jpg)
 
 
-STEP Y-29:
+STEP Y-30:
 Tighten M6 screw and washer on those two gantry.
+
+
+
+
+
+## STEP Y-31
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7AluminumModify.jpg)
+
+
+STEP Y-31:
+Completed.
 
 
 
