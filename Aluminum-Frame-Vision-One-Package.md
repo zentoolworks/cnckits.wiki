@@ -269,6 +269,17 @@ STEP Y-27:
 
 
 
+## STEP Y-28
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/M4SideModify.jpg)
+
+
+STEP Y-28:
+Tighten M4 screw and washer on those two gantry.
+
+
+
+
+
 
 
 
