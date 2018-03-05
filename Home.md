@@ -41,4 +41,6 @@
   * [ZTW 3D Software Installation](https://github.com/zentoolworks/cnckits/wiki/ZTW-3D-Software-Installation)
 * FAQ
   * [Figuring Out the Stepper Motor Wiring Phases](https://github.com/zentoolworks/cnckits/wiki/Shinano-Stepper-Motor)
+  * [Figuring Out the Mach3 Configuration](https://github.com/zentoolworks/cnckits/wiki/Shinano-Stepper-Motor)
+https://github.com/zentoolworks/cnckits/wiki/How-do-I-figure-out-the-%22Steps-Per%22-in-the-Mach3-configuration%3F
 * [Zen CNC Software](https://github.com/zentoolworks/zencnc/wiki)
