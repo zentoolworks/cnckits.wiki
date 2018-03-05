@@ -36,6 +36,8 @@
   * [Customer Videos Using ZTW Kit](https://github.com/zentoolworks/cnckits/wiki/Customer-Videos-Using-ZTW-Kit)
 * ArtCam Tutorial Youtube
   * [ArtCam Tutorial Youtube](https://github.com/zentoolworks/cnckits/wiki/ArtCAM-Tutorial-Youtube)
+* Arduino Software Installation
+  * [Arduino Software Installation](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install/_edit)
 * Router Adapter
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
