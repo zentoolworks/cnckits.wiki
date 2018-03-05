@@ -1,6 +1,6 @@
-Wood
-ABS Plastics
-Acrylics
-Aluminum
-Nylon
-Metals
+* Wood
+* ABS Plastics
+* Acrylics
+* Aluminum
+* Nylon
+* Metals
