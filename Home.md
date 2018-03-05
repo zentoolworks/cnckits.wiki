@@ -42,6 +42,9 @@
   * [ArtCam Tutorial Youtube](https://github.com/zentoolworks/cnckits/wiki/ArtCAM-Tutorial-Youtube)
 * Installation
   * [Arduino Software Installation](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install/_edit)
+  * [Linus and EMC2 Software Installation](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install/_edit)
+
+https://github.com/zentoolworks/cnckits/wiki/Linux-and-EMC2-Installation-and-Configuration-Guide
 * Router Adapter
   * [Bosch Colt Palm Router](https://github.com/zentoolworks/cnckits/wiki/Bosch-Colt-Palm-Router-Adapter-Instruction)
   * [Makita Router](https://github.com/zentoolworks/cnckits/wiki/Making-Makita-RT0700C-Router-Mount)
