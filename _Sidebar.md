@@ -8,6 +8,7 @@
     * [(3D) F8 Leadscrew](https://github.com/zentoolworks/cnckits/wiki/12x12-3D-F8)
 * Aluminum Frame
   * 7x7
+  * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * Custom Size
 * Electronic Control
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
