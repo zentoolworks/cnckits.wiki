@@ -1,6 +1,13 @@
 ### What type of material can your machine cut?
 It is not possible for us to test all kinds of material for carving, milling, etc. In general, as long as you can use Dremel tool with a proper cutting or grinding bit(burr) to cut the material, you should be able to use our CNC machine to automate the process. CNC machine will just provide you to a mean to hold the tool firmly and precisely. And how well the cut would be will be depending on many factors, such as spindle rpm, feed rate, cutting depth and etc, but those operational data can be collected during actual cutting with try and error.
 
+* Wood
+* ABS Plastics
+* Acrylics
+* Aluminum
+* Nylon
+* Metals
+
 ### Does Vision One fully assembled package come with Zen Motion Software installed?
 Vison One machine is fully assembled. But we do take the gantry and control back board off for easy shipping. You will just need to put it one with a few screws to get the machine ready.
 Zen Motion Software is still in experimental phase, which you can download it from our github website. We are continiously updating it. 
