@@ -19,7 +19,7 @@
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
   * [Mach3 Using Zen Toolworks Pre Configured Profile](https://github.com/zentoolworks/cnckits/wiki/Mach3-Using-Zen-Toolworks-Pre-Configured-Profile/_edit)
 
-
+https://github.com/zentoolworks/cnckits/wiki/How-To-Download-Mach3-Software
 
 * __Spindle & Control__ - *(Use and Control of Spindle Motor)*
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
