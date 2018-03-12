@@ -6,6 +6,11 @@ STEP 1:
 1.	Please go to www.machsupport.com 
 2.	Under Software & Downloads, please select MACH3 and click
 
+## STEP Y-04 
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/7x7_STEP_Y-04.jpg)
+
+STEP Y-04: 
+A close up on far motor side. 
 
 
 
