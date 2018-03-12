@@ -2,7 +2,14 @@
 
 ![Alt text](http://full/path/to/img.jpg "Optional title")
 
+|Step Number|Image|Description|
+|:---:|:---:|---|
+|1-1|![alt text](http://archive.zencnc.com/images/3LYaVOdE/WOeR4Lit_rnylmUQ5.jpg "Logo Title Text 1")|After install, you <br>should see Mach3 <br>Shortcuts created on <br>your desktop. We are <br>going to use Mach3Load <br>to start the program. |
 
+
+|Step Number|Image|Description|
+|:---:|:---:|---|
+|1-1|![alt text](http://archive.zencnc.com/images/3LYaVOdE/Mach3#1Origtest.jpg "Logo Title Text 1")|After install, you <br>should see Mach3 <br>Shortcuts created on <br>your desktop. We are <br>going to use Mach3Load <br>to start the program. |
 
 
 ### STEP 1 
