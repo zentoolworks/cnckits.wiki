@@ -1,6 +1,12 @@
 **How to Download Mach3 Software**
+
+![Alt text](http://full/path/to/img.jpg "Optional title")
+
+
+
+
 ### STEP 1 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3#1.JPG)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3#1Modify.JPG)
 
 STEP 1:
 1.	Please go to www.machsupport.com 
