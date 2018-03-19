@@ -2,7 +2,7 @@
 
 
 ### STEP 1 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3#1.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_1.jpg)
 
 STEP 1:
 1.	Please go to www.machsupport.com 
