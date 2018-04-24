@@ -47,7 +47,7 @@ STEP 4:
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino5.jpg)
 
 STEP 5:
-1. Go to Windows explorer, under Downloads directory look for grbl_v1.1f.20170801.hex 
+Go to Windows explorer, under Downloads directory look for grbl_v1.1f.20170801.hex 
 
 
 
