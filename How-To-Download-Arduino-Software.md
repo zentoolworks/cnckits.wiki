@@ -2,77 +2,84 @@
 
 
 ### STEP 1 
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_1.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino1.jpg)
 
 STEP 1:
-1.	Please go to www.machsupport.com 
-2.	Under Software & Downloads, please select MACH3 and click
+1.	Please go to www.google.com 
+2.	Search "github grbl"
+3.      Click https://github.com/grbl/grbl
+
 
  
 
 
 
 ### STEP 2
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_2.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino2.jpg)
 
 STEP 2:
-Under Mach3, Click the red button of “Download Page”
+Scroll down and click "here"
 
 
 
 
 
 ### STEP 3
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_3.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino3.jpg)
 
 STEP 3:
-Scroll down and click the button of “Mach3 R.043.066” under Mach3
+Under the most recent release version -- v1.1f(2017-08-01)
+click grbl_v1.1f.20170801.hex
 
 
 
 
 
 ### STEP 4
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_4.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino4.jpg)
 
 STEP 4:
-You will see the “Mach3Version3.04….exe” on the bottom of the left corner on your computer screen.  Then, wait a couple of seconds.
+You will see the “grbl_v1.1f201708....hex” on the bottom of the left corner on your computer screen.  Then, wait a couple of seconds.
 
 
 ### STEP 5
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_5.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino5.jpg)
 
 STEP 5:
-It’s done.  Click “Mach3Version3.04….exe”. 
+go to Windows explorer, under Downloads look for grbl_v1.1f.20170801.hex 
 
 
 
 
 
 ### STEP 6
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_6.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino6.jpg)
 
 STEP 6:
-You will see the screen of User Account Control.  Please select “Yes”.
+Go to XLoader, click XLoader
 
 
 
 
 
 ### STEP 7
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_7.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino7.jpg)
 
 STEP 7:
-Welcome and select “Next”.
+Click XLoader.exe
 
 
 
 
 ### STEP 8
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Mach3_8.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino8.jpg)
 
 STEP 8:
-Select “I agree to the terms of this license agreement” and click “Next”
+1. Under Hex file, click the button with three dot.  
+2. Look for the right directory under Downloads (please refer to Step 5)
+3. Under Device, choose "Uno(ATmega328)
+4. Under COM port, 
+5. Under Baud rate, 
 
 
 
