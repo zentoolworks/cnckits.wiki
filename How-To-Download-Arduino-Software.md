@@ -28,8 +28,8 @@ Scroll down and click "here"
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino3.jpg)
 
 STEP 3:
-Under the most recent release version -- v1.1f(2017-08-01)
-click grbl_v1.1f.20170801.hex
+1.    Under the most recent release version -- v1.1f(2017-08-01)
+2.    Click grbl_v1.1f.20170801.hex
 
 
 
@@ -39,14 +39,15 @@ click grbl_v1.1f.20170801.hex
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino4.jpg)
 
 STEP 4:
-You will see the “grbl_v1.1f201708....hex” on the bottom of the left corner on your computer screen.  Then, wait a couple of seconds.
+1.    You will see the “grbl_v1.1f201708....hex” on the bottom of the left corner on your computer screen
+2.    Wait a couple of seconds
 
 
 ### STEP 5
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino5.jpg)
 
 STEP 5:
-go to Windows explorer, under Downloads look for grbl_v1.1f.20170801.hex 
+1. Go to Windows explorer, under Downloads directory look for grbl_v1.1f.20170801.hex 
 
 
 
@@ -75,11 +76,11 @@ Click XLoader.exe
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Arduino8.jpg)
 
 STEP 8:
-1. Under Hex file, click the button with three dot.  
-2. Look for the right directory under Downloads (please refer to Step 5)
-3. Under Device, choose "Uno(ATmega328)
-4. Under COM port, 
-5. Under Baud rate, 
+1.    Under Hex file, click the button with three dot.  
+2.    Look for the right directory under Downloads (please refer to Step 5)
+3.    Under Device, choose "Uno(ATmega328)
+4.    Under COM port, 
+5.    Under Baud rate, 
 
 
 
