@@ -11,6 +11,7 @@
   * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * Custom Size
 * Electronic Control
+  * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
   * [Mach3 Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Mach3-Assembled-Control-Package-(5-Axis-Output))
