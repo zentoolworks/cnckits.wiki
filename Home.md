@@ -42,7 +42,7 @@
 * ArtCam Tutorial Youtube
   * [ArtCam Tutorial Youtube](https://github.com/zentoolworks/cnckits/wiki/ArtCAM-Tutorial-Youtube)
 * Installation
-  * [Arduino Software Installation](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install/_edit)
+  * [Arduino Software Installation](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
   * [Linus and EMC2 Software Installation](https://github.com/zentoolworks/cnckits/wiki/Linux-and-EMC2-Installation-and-Configuration-Guide)
 
 
