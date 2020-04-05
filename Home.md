@@ -14,6 +14,8 @@
   * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * __Custom Size__ *(Please contact us with your requirement)*
 * Electronic Control *(Control Components for your CNC Machine)*
+How-to-download-64-Bit-Jave-Software
+  * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/How-to-download-64-Bit-Jave-Software)
   * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
@@ -21,7 +23,6 @@
   * [How To Download Mach3 Software](https://github.com/zentoolworks/cnckits/wiki/How-To-Download-Mach3-Software)
   * [Mach3 Using Zen Toolworks Pre Configured Profile - Type 1](https://github.com/zentoolworks/cnckits/blob/master/ztw_mach3_preconfig01.xml)
    * [Mach3 Using Zen Toolworks Pre Configured Profile - Type 2](https://github.com/zentoolworks/cnckits/blob/master/ztw_mach3_preconfig02.xml)
-
 * __Spindle & Control__ - *(Use and Control of Spindle Motor)*
   * [36V DC Spindle Kit](https://github.com/zentoolworks/cnckits/wiki/ER11-DC-Spindle-with-36V-Power-Supply)
   * [400W Brushless DC Spindle Motor](https://github.com/zentoolworks/cnckits/wiki/400W-Burshless-DC-Spindle-Motor-Kit)
