@@ -7,7 +7,7 @@
 
 
 # ArduinoControl 001
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Ard-1.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/Ard-1.jpg)
 
 ArduinoControl 001:
 Go to Google, and type "java download" then hit enter
@@ -16,7 +16,7 @@ Go to Google, and type "java download" then hit enter
 
 
 # ArduinoControl 002
-![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Ard-1.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/Ard-1.1.jpg)
 
 ArduinoControl 002:
 Click "All Java Downloads"
