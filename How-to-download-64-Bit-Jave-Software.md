@@ -1,11 +1,4 @@
 
-
-
-
-
-
-
-
 # Java64Software 001
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-1.jpg)
 
@@ -15,11 +8,13 @@ Go to Google, and type "java download" then hit enter
 
 
 
+
 # Java64Software 002
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-2.jpg)
 
 Java64Software 002
-Click "All Java Downloads"
+When you find the page, click the link of "Download Java Software"
+
 
 
 
@@ -28,7 +23,9 @@ Click "All Java Downloads"
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-3.jpg)
 
 Java64Software 003
-Drag down and choose "Windows Office (64-bit)"
+Click "All Java Downloads"
+
+
 
 
 
@@ -36,7 +33,9 @@ Drag down and choose "Windows Office (64-bit)"
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-4.jpg)
 
 Java64Software 004
-Downloading
+Drag down and choose "Windows Office (64-bit)"
+
+
 
 
 
@@ -44,7 +43,8 @@ Downloading
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-5.jpg)
 
 Java64Software 005
-Click the file
+Downloading
+
 
 
 
@@ -53,8 +53,10 @@ Click the file
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-6.jpg)
 
 Java64Software 006
-Do you want to allow this app to make changes to your device?
-Choose "Yes"
+When it's done, right-click the file of jre-8u241-window....exe and choose "Open"
+or double click the file of jre-8u241-window....exe 
+
+
 
 
 
@@ -62,8 +64,8 @@ Choose "Yes"
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-7.jpg)
 
 Java64Software 007
-Welcome to Java - Updated License Terms
-Click "Install"
+Do you want to allow this app to make changes to your device?
+Choose "Yes"
 
 
 
@@ -73,7 +75,9 @@ Click "Install"
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-8.jpg)
 
 Java64Software 008
-Installing
+Welcome to Java - Updated License Terms
+Click "Install"
+
 
 
 
@@ -82,17 +86,20 @@ Installing
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-9.jpg)
 
 Java64Software 009
+Installing
+
+
+
+
+
+# Java64Software 010
+![](https://github.com/zentoolworks/cnckits/blob/master/Ard-10.jpg)
+
+Java64Software 010
 You have successfully installed Java
 Click "Close"
 
 
-------------------------------
-
-# ArduinoControl 010
-![](https://github.com/zentoolworks/cnckits/blob/master/Ard-9.jpg)
-
-ArduinoControl 010:
-Choose the destination where you would like to extract the Arduino folder and click extract.
 
 
 
