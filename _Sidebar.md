@@ -11,7 +11,7 @@
   * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * Custom Size
 * Electronic Control
-  * [How To Download Java Software](https://github.com/zentoolworks/cnckits/wiki/Java-Software-Install)
+  * [How To Download Java Software](https://github.com/zentoolworks/cnckits/wiki/How-to-download-64-Bit-Jave-Software)
   * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
