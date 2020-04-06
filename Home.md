@@ -14,8 +14,7 @@
   * [Vision One](https://github.com/zentoolworks/cnckits/wiki/Aluminum-Frame-Vision-One-Package)
   * __Custom Size__ *(Please contact us with your requirement)*
 * Electronic Control *(Control Components for your CNC Machine)*
-How-to-download-64-Bit-Jave-Software
-  * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/How-to-download-64-Bit-Jave-Software)
+  * [How To Download 64 Bit Java Software](https://github.com/zentoolworks/cnckits/wiki/How-to-download-64-Bit-Jave-Software)
   * [How To Download Arduino Grbl Software](https://github.com/zentoolworks/cnckits/wiki/Arduino-Software-Install)
   * [Arduino Grbl Assembled Pkg](https://github.com/zentoolworks/cnckits/wiki/Arduino-Control-Package)
   * [Mach3 Driver Board](https://github.com/zentoolworks/cnckits/wiki/Mach3-Breakout-Board-(5-Axis-Output))
