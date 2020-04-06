@@ -56,7 +56,7 @@ Java64Software 005:
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-6.jpg)
 
 Java64Software 006:
-* **right-click** 
+* **Right-click** 
 * Choose "**Open**"
 
 
@@ -68,8 +68,7 @@ Java64Software 006:
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-7.jpg)
 
 Java64Software 007:
-Do you want to allow this app to make changes to your device?
-Choose "Yes**"**
+Choose "**Yes**"
 
 
 
@@ -79,7 +78,6 @@ Choose "Yes**"**
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-8.jpg)
 
 Java64Software 008:
-Welcome to Java - Updated License Terms
 Click "**Install**"
 
 
@@ -100,7 +98,6 @@ Java64Software 009:
 ![](https://github.com/zentoolworks/cnckits/blob/master/Ard-10.jpg)
 
 Java64Software 010:
-You have successfully installed Java
 Click "**Close**"
 
 
