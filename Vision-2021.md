@@ -72,7 +72,7 @@ On another side, use a washer and nut.
 
 
 ## STEP Y-13
- ![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-13.jpg)
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-13.jpg)
 STEP Y-13:
 Put all of them on, leave them loose but holding the board in position.
 
