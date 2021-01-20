@@ -130,3 +130,358 @@ Match four installation holes between the backboard and power supply.
 ![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-23.jpg)
 STEP Y-23:
 Use Philip Round Head M4x8 screws and washers.
+
+
+## STEP Y-24
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-23.jpg)
+STEP Y-24:
+Use Philip Round Head M4x8 screws and washers.
+
+
+## STEP Y-25
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-25.jpg)
+STEP Y-25:
+First, put Washer on to screw.
+
+
+## STEP Y-26
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-26.jpg)
+STEP Y-26:
+Use the screw to connect the board to the power supply.
+
+
+## STEP Y-27
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-27.jpg)
+STEP Y-27:
+Install all four screws.
+
+
+## STEP Y-28
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-28.jpg)
+STEP Y-28:
+Then tighten them up.
+
+
+## STEP Y-29
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-29.jpg)
+STEP Y-29:
+The power supply and control board are both installed.
+
+
+## STEP Y-30
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-30.jpg)
+STEP Y-30:
+Now we can install the assembled backboard onto the machine gantry.  Use for Philip Round Head M4x8 screw and washers.
+
+
+## STEP Y-31
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-31.jpg)
+STEP Y-31:
+
+
+## STEP Y-32
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-32.jpg)
+STEP Y-32:
+To make the job easier, install the upper right corner first.  From the backside of the gantry.
+
+
+## STEP Y-33
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-33.jpg)
+STEP Y-33:
+Connect them but don't make it tight yet.
+
+
+## STEP Y-34
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-34.jpg)
+STEP Y-34:
+Then upper left corner.
+
+
+## STEP Y-35
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-35.jpg)
+STEP Y-35:
+Just loosely connect them.  We will align them properly before tightening them up.
+
+
+## STEP Y-36
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-36.jpg)
+STEP Y-36:
+Lower right corner
+
+
+## STEP Y-37
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-37.jpg)
+STEP Y-37:
+Lower left Corner
+
+
+## STEP Y-38
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-38.jpg)
+STEP Y-38:
+Don't tighten it yet.
+
+
+## STEP Y-39
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-39.jpg)
+STEP Y-39:
+While the screws are loose, properly align the board.
+
+
+## STEP Y-40
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-40.jpg)
+STEP Y-40:
+While keeping the board aligned, tighten the screw.
+
+
+## STEP Y-41
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-41.jpg)
+STEP Y-41:
+All four screws are now tight and the board is also aligned on the back of the machine gantry.
+
+### Wiring
+## STEP Y-42
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-42.jpg)
+STEP Y-42:
+Power cord for power supply.
+
+
+## STEP Y-43
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-43.jpg)
+STEP Y-43:
+Use a stripping tool to expose the wire.
+
+
+## STEP Y-44
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-44.jpg)
+STEP Y-44:
+Connect to L and N terminals on the power supply.
+
+
+## STEP Y-45
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-45.jpg)
+STEP Y-45:
+Be careful, not to let the wire be exposed outside of the connector.
+
+
+## STEP Y-46
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-46.jpg)
+STEP Y-46:
+Tightening the connector screw.
+
+
+## STEP Y-47
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-47.jpg)
+STEP Y-47:
+Power wire from power supply to control board.
+
+
+## STEP Y-48
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-48.jpg)
+STEP Y-48:
+From power supply -V and +V terminals.
+
+
+## STEP Y-48-A
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-48.jpg)
+STEP Y-48-A:
++V will be connected to the red wire.
+
+## STEP Y-49
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-49.jpg)
+STEP Y-49:
+Connecting red wire, make sure it is securely connected.
+
+
+## STEP Y-50
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-50.jpg)
+STEP Y-50:
+Connect the black wire.
+
+
+## STEP Y-50-A
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-50.jpg)
+STEP Y-50-A:
+Cover it with the protection cover after all wires to the power supply have been connected.
+
+## STEP Y-51
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-51.jpg)
+STEP Y-51:
+Connect the 24V power cable to the control board power inlet.
+
+
+## STEP Y-52
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-52.jpg)
+STEP Y-52:
+Plug it in 
+
+
+## STEP Y-52-A
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-52-A.jpg)
+STEP Y-52-A:
+The Control board power cable has been connected. 
+
+## STEP Y-53
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-53.jpg)
+STEP Y-53:
+Zip ties: You can use them after the wiring is done and organize all wires.
+
+
+## STEP Y-54
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-54.jpg)
+STEP Y-54:
+Those holes are pre-drilled for installing zip ties.
+
+
+## STEP Y-55
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-55.jpg)
+STEP Y-55:
+Zip tie demonstration.
+
+
+## STEP Y-56
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-56.jpg)
+STEP Y-56:
+Zip tie demonstration 2.
+
+
+## STEP Y-57
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-57.jpg)
+STEP Y-57:
+Zip tie demonstration 3.
+
+
+## STEP Y-58
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-58.jpg)
+STEP Y-58:
+Stepper motor connector, one side has 4 pins and another side has 6 pins.
+
+## STEP Y-59
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-59.jpg)
+STEP Y-59:
+The 4-pin connector is for connecting to the control board.
+
+
+## STEP Y-60
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-60.jpg)
+STEP Y-60:
+Control board Z axis connected.
+
+
+## STEP Y-61
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-61.jpg)
+STEP Y-61:
+Now connect the 6-pin connector to the Z stepper motor.
+
+
+## STEP Y-62
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-62.jpg)
+STEP Y-62:
+Z stepper motor connected.
+
+
+## STEP Y-63
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-63.jpg)
+STEP Y-63:
+Now, it's for X axis.
+
+
+## STEP Y-64
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-64.jpg)
+STEP Y-64:
+X axis connected to control board.
+
+
+## STEP Y-65
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-65.jpg)
+STEP Y-65:
+Connect X axis stepper motor.
+
+### Gantry Installation
+## STEP Y-66
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-66.jpg)
+STEP Y-66:
+The base, Y-axis.
+
+
+## STEP Y-67
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-67.jpg)
+STEP Y-67:
+4x M6 threaded holes for installing machine gantry to the base (Y-axis).
+
+
+## STEP Y-68
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-68.jpg)
+STEP Y-68:
+Holes on another side of the base.
+
+
+## STEP Y-69
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-69.jpg)
+STEP Y-69:
+8x M6x15 Hex Socket Head screw.
+
+
+## STEP Y-70
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-70.jpg)
+STEP Y-70:
+M6 lock washers.
+
+
+## STEP Y-71
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-71.jpg)
+STEP Y-71:
+M6 washers.
+
+
+## STEP Y-72
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-72.jpg)
+STEP Y-72:
+First, put the locker washer on.
+
+
+## STEP Y-73
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-73.jpg)
+STEP Y-73:
+Then put the washer on.
+
+
+## STEP Y-74
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-74.jpg)
+STEP Y-74:
+Put the gantry in position, align the holes.
+
+
+## STEP Y-75
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-75.jpg)
+STEP Y-75:
+Use a 5mm hex key.
+
+
+## STEP Y-76
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-76.jpg)
+STEP Y-76:
+Put the screw on, don't tighten it yet.
+
+
+## STEP Y-77
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-77.jpg)
+STEP Y-77:
+Same on the other side.
+
+
+## STEP Y-78
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-78.jpg)
+STEP Y-78:
+Notice the oval shape on the gantry hole, it is for fine-tuning the alignment for squareness of the machine.
+
+
+## STEP Y-79
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-79.jpg)
+STEP Y-79:
+After putting the gantry on, now we can connect the wire for & axis (on the base).
+
+
+## STEP Y-80
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-80.jpg)
+STEP Y-80:
+Y-axis connector on the control board.
