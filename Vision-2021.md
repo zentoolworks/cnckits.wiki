@@ -485,3 +485,158 @@ After putting the gantry on, now we can connect the wire for & axis (on the base
 ![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-80.jpg)
 STEP Y-80:
 Y-axis connector on the control board.
+
+
+## STEP Y-81
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-81.jpg)
+STEP Y-81:
+Connect the wire to the base stepper motor.
+
+
+## STEP Y-82
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-82-0.jpg)
+STEP Y-82-0:
+
+
+## STEP Y-82
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-82.jpg)
+STEP Y-82:
+
+
+## STEP Y-83
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-83.jpg)
+STEP Y-83:
+You can also start using a zip tie to organize the wire, but we will suggest do this after you figured out what will be the best way to organize them.
+
+### Spindle Installation
+## STEP Y-84
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-84.jpg)
+STEP Y-84:
+This aluminum bracket and screw are for spindle installation.
+
+
+## STEP Y-85
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-85.jpg)
+STEP Y-85:
+Connect the bracket to the Z-axis moving block with the M6x70 screw.
+
+
+## STEP Y-86
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-86.jpg)
+STEP Y-86:
+Leave the screws loose for now for final alignment.
+
+
+## STEP Y-87
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-87.jpg)
+STEP Y-87:
+Use 5mm hex key.
+
+
+## STEP Y-87-0
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-87.jpg)
+STEP Y-87-0:
+Keep them loose.
+
+
+## STEP Y-88
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-88.jpg)
+STEP Y-88:
+On right-hand side, install screws.
+
+
+## STEP Y-88-0
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-88.jpg)
+STEP Y-88-0:
+Keep them loose.
+
+
+## STEP Y-89
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-89.jpg)
+STEP Y-89:
+Carefully put the spindle motor into the bracket, make sure not to drop it while screws are loose.
+
+
+## STEP Y-90
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-90.jpg)
+STEP Y-90:
+One handhold the motor, use the other hand to tighten the screw.  Before fully tightened, adjust the alignment, you can use the Z-axis moving block as a reference.
+
+
+## STEP Y-91
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-91.jpg)
+STEP Y-91:
+When properly aligned, tighten up all four screws.
+
+
+## STEP Y-92
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-92.jpg)
+STEP Y-92:
+Spindle power wire.
+
+
+## STEP Y-93
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-93.jpg)
+STEP Y-93:
+Strip the wire, and twist them individually.
+
+
+## STEP Y-94
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-94.jpg)
+STEP Y-94:
+Connect one end to the control board spindle terminals, red to + and black to -.
+
+
+## STEP Y-94-0
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-93.jpg)
+STEP Y-94-0:
+Another end will be connected to the spindle motor.
+
+
+## STEP Y-95
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-95.jpg)
+STEP Y-95:
+The quick connector on the spindle.
+
+
+## STEP Y-96
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-96.jpg)
+STEP Y-96:
+Make sure the color-matched on both sides.
+
+
+## STEP Y-97
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-97.jpg)
+STEP Y-97:
+Use a zip tie to secure the spindle and Z-axis wires.  
+Make sure to leave enough wire for Z-axis movement.
+
+
+## STEP Y-98
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-98.jpg)
+STEP Y-98:
+The switch on the control board is for turning spindle power on and off, but spindle speed will be controlled through the grbl command, when start, the speed is set to 0 rpm.
+
+
+## STEP Y-99
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-99.jpg)
+STEP Y-99:
+Use this USB cable to connect between the control board and the computer.
+
+
+## STEP Y-100
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-100.jpg)
+STEP Y-100:
+Connect the USB cable to the control board.
+
+
+## STEP Y-101
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-101.jpg)
+STEP Y-100:
+Control board USB cable connected.
+
+###Testing
+## STEP Y-102
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-102.jpg)
+STEP Y-102:
+Connect the power supply cord to the 110AC wall outlet or extension.
