@@ -618,6 +618,7 @@ STEP Y-98:
 The switch on the control board is for turning spindle power on and off, but spindle speed will be controlled through the grbl command, when start, the speed is set to 0 rpm.
 
 
+### Computer Connection
 ## STEP Y-99
 ![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-99.jpg)
 STEP Y-99:
