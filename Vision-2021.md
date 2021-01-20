@@ -1,7 +1,7 @@
 ### Gantry Back Board Installation 
 ## STEP Y-01 
 ![](https://github.com/zentoolworks/cnckits/blob/master/doc/images/Vision 2021-1.jpg)
-
+![](https://github.com/zentoolworks/cnckits/blob/master/Vision%202021-1.jpg)
 STEP Y-01:
 The gantry backboard with holes pre-drilled for installing the control board and power supply. 
 
